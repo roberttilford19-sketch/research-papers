@@ -1,0 +1,2657 @@
+Clear English Bible — Numbers (Chapters 1–36): A Clear English Translation
+
+COMPLETE — This book of the Clear English Bible is complete. This is a fresh translation made directly from the Hebrew: the Masoretic text of the Westminster Leningrad Codex, verified letter by letter against the Mechon Mamre edition. It was inserted into this edition on 23 November 2026, under the editor's ruling that the Torah of this Bible rests on the Hebrew, replacing the clear-English modernization of the World English Bible Classic that stood here before. This text was prepared with AI assistance. Robert Tilford is the editor.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Draft history — 25 October 2026. Numbers chapters 1–36 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Insertion record — 23 November 2026. The text of Numbers in this file was replaced by the fresh translation from the Hebrew described above (36 chapters, 1288 verses), in the master-insertion carried out under the editor's rulings of 22–23 November 2026. The text it replaced stands in the repository history. The differences between the two texts, each with its Hebrew ground stated, are recorded in the translation's working papers.
+
+Numbers 1
+
+1 Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,
+
+2 “Take the sum of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, head by head,
+
+3 from twenty years old and upward, all who go out to the host in Israel. You and Aaron shall count them by their hosts.
+
+4 And with you there shall be a man of every tribe, each man the head of his fathers’ house.
+
+5 And these are the names of the men who shall stand with you: Of Reuben: Elizur the son of Shedeur.
+
+6 Of Simeon: Shelumiel the son of Zurishaddai.
+
+7 Of Judah: Nahshon the son of Amminadab.
+
+8 Of Issachar: Nethanel the son of Zuar.
+
+9 Of Zebulun: Eliab the son of Helon.
+
+10 Of the children of Joseph: of Ephraim: Elishama the son of Ammihud; of Manasseh: Gamaliel the son of Pedahzur.
+
+11 Of Benjamin: Abidan the son of Gideoni.
+
+12 Of Dan: Ahiezer the son of Ammishaddai.
+
+13 Of Asher: Pagiel the son of Ochran.
+
+14 Of Gad: Eliasaph the son of Deuel.
+
+15 Of Naphtali: Ahira the son of Enan.”
+
+16 These are the summoned ones of the congregation, the princes of the tribes of their fathers; they are the heads of the thousands of Israel.
+
+17 And Moses and Aaron took these men who were designated by name.
+
+18 And they assembled all the congregation together on the first day of the second month, and they registered their descent by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, head by head.
+
+19 As Yahweh commanded Moses, so he counted them in the wilderness of Sinai.
+
+20 And the children of Reuben, Israel’s firstborn, were these: their generations, by their families, by their fathers’ houses, according to the number of the names, head by head, every male from twenty years old and upward, all who go out to the host:
+
+21 those who were counted of them, of the tribe of Reuben, were forty-six thousand five hundred.
+
+22 Of the children of Simeon, their generations, by their families, by their fathers’ houses, those who were counted of it, according to the number of the names, head by head, every male from twenty years old and upward, all who go out to the host:
+
+23 those who were counted of them, of the tribe of Simeon, were fifty-nine thousand three hundred.
+
+24 Of the children of Gad, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+25 those who were counted of them, of the tribe of Gad, were forty-five thousand six hundred and fifty.
+
+26 Of the children of Judah, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+27 those who were counted of them, of the tribe of Judah, were seventy-four thousand six hundred.
+
+28 Of the children of Issachar, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+29 those who were counted of them, of the tribe of Issachar, were fifty-four thousand four hundred.
+
+30 Of the children of Zebulun, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+31 those who were counted of them, of the tribe of Zebulun, were fifty-seven thousand four hundred.
+
+32 Of the children of Joseph, of the children of Ephraim, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+33 those who were counted of them, of the tribe of Ephraim, were forty thousand five hundred.
+
+34 Of the children of Manasseh, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+35 those who were counted of them, of the tribe of Manasseh, were thirty-two thousand two hundred.
+
+36 Of the children of Benjamin, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+37 those who were counted of them, of the tribe of Benjamin, were thirty-five thousand four hundred.
+
+38 Of the children of Dan, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+39 those who were counted of them, of the tribe of Dan, were sixty-two thousand seven hundred.
+
+40 Of the children of Asher, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+41 those who were counted of them, of the tribe of Asher, were forty-one thousand five hundred.
+
+42 The children of Naphtali, their generations, by their families, by their fathers’ houses, according to the number of the names, from twenty years old and upward, all who go out to the host:
+
+43 those who were counted of them, of the tribe of Naphtali, were fifty-three thousand four hundred.
+
+44 These are those who were counted, whom Moses and Aaron counted, and the princes of Israel, twelve men; each one was for his fathers’ house.
+
+45 And all those who were counted of the children of Israel by their fathers’ houses, from twenty years old and upward, all who go out to the host in Israel, were—
+
+46 all those who were counted were six hundred and three thousand five hundred and fifty.
+
+47 But the Levites, by the tribe of their fathers, were not counted among them.
+
+48 And Yahweh spoke to Moses, saying,
+
+49 “Only the tribe of Levi you shall not count, and their sum you shall not take among the children of Israel;
+
+50 but you shall appoint the Levites over the tabernacle of the testimony, and over all its vessels, and over all that belongs to it. They shall carry the tabernacle and all its vessels, and they shall minister to it, and they shall encamp around the tabernacle.
+
+51 And when the tabernacle sets out, the Levites shall take it down; and when the tabernacle encamps, the Levites shall set it up. And the outsider who comes near shall be put to death.
+
+52 And the children of Israel shall encamp, every man by his own camp, and every man by his own standard, by their hosts.
+
+53 But the Levites shall encamp around the tabernacle of the testimony, so that there shall be no wrath on the congregation of the children of Israel. And the Levites shall keep the charge of the tabernacle of the testimony.”
+
+54 And the children of Israel did so. According to all that Yahweh commanded Moses, so they did.
+
+Numbers 2
+
+1 And Yahweh spoke to Moses and to Aaron, saying,
+
+2 “The children of Israel shall encamp, every man by his own standard, with the signs of their fathers’ houses. Opposite, around the Tent of Meeting, they shall encamp.
+
+3 And those who encamp in front, eastward, shall be the standard of the camp of Judah, by their hosts. And the prince of the children of Judah is Nahshon the son of Amminadab.
+
+4 And his host, and those who were counted of them, were seventy-four thousand six hundred.
+
+5 And those who encamp next to him are the tribe of Issachar. And the prince of the children of Issachar is Nethanel the son of Zuar.
+
+6 And his host, and those who were counted of it, were fifty-four thousand four hundred.
+
+7 The tribe of Zebulun: and the prince of the children of Zebulun is Eliab the son of Helon.
+
+8 And his host, and those who were counted of it, were fifty-seven thousand four hundred.
+
+9 All who were counted of the camp of Judah were one hundred and eighty-six thousand four hundred, by their hosts. They shall set out first.
+
+10 The standard of the camp of Reuben shall be southward, by their hosts. And the prince of the children of Reuben is Elizur the son of Shedeur.
+
+11 And his host, and those who were counted of it, were forty-six thousand five hundred.
+
+12 And those who encamp next to him are the tribe of Simeon. And the prince of the children of Simeon is Shelumiel the son of Zurishaddai.
+
+13 And his host, and those who were counted of them, were fifty-nine thousand three hundred.
+
+14 And the tribe of Gad: and the prince of the children of Gad is Eliasaph the son of Reuel.
+
+15 And his host, and those who were counted of them, were forty-five thousand six hundred and fifty.
+
+16 All who were counted of the camp of Reuben were one hundred and fifty-one thousand four hundred and fifty, by their hosts. And they shall set out second.
+
+17 Then the Tent of Meeting shall set out, with the camp of the Levites in the middle of the camps. As they encamp, so they shall set out, every man in his place, by their standards.
+
+18 The standard of the camp of Ephraim shall be westward, by their hosts. And the prince of the children of Ephraim is Elishama the son of Ammihud.
+
+19 And his host, and those who were counted of them, were forty thousand five hundred.
+
+20 And next to him is the tribe of Manasseh. And the prince of the children of Manasseh is Gamaliel the son of Pedahzur.
+
+21 And his host, and those who were counted of them, were thirty-two thousand two hundred.
+
+22 And the tribe of Benjamin: and the prince of the children of Benjamin is Abidan the son of Gideoni.
+
+23 And his host, and those who were counted of them, were thirty-five thousand four hundred.
+
+24 All who were counted of the camp of Ephraim were one hundred and eight thousand one hundred, by their hosts. And they shall set out third.
+
+25 The standard of the camp of Dan shall be northward, by their hosts. And the prince of the children of Dan is Ahiezer the son of Ammishaddai.
+
+26 And his host, and those who were counted of them, were sixty-two thousand seven hundred.
+
+27 And those who encamp next to him are the tribe of Asher. And the prince of the children of Asher is Pagiel the son of Ochran.
+
+28 And his host, and those who were counted of them, were forty-one thousand five hundred.
+
+29 And the tribe of Naphtali: and the prince of the children of Naphtali is Ahira the son of Enan.
+
+30 And his host, and those who were counted of them, were fifty-three thousand four hundred.
+
+31 All who were counted of the camp of Dan were one hundred and fifty-seven thousand six hundred. They shall set out last, by their standards.”
+
+32 These are those who were counted of the children of Israel by their fathers’ houses. All who were counted of the camps, by their hosts, were six hundred and three thousand five hundred and fifty.
+
+33 But the Levites were not counted among the children of Israel, as Yahweh commanded Moses.
+
+34 And the children of Israel did so. According to all that Yahweh commanded Moses, so they encamped by their standards, and so they set out, every man by his families, according to his fathers’ house.
+
+Numbers 3
+
+1 And these are the generations of Aaron and Moses on the day Yahweh spoke with Moses on Mount Sinai.
+
+2 And these are the names of the sons of Aaron: Nadab the firstborn, and Abihu, Eleazar, and Ithamar.
+
+3 These are the names of the sons of Aaron, the anointed priests, whose hand he filled to serve as priests.
+
+4 And Nadab and Abihu died before Yahweh when they brought near strange fire before Yahweh in the wilderness of Sinai, and they had no children. And Eleazar and Ithamar served as priests before Aaron their father.
+
+5 And Yahweh spoke to Moses, saying,
+
+6 “Bring the tribe of Levi near, and you shall make them stand before Aaron the priest, and they shall minister to him.
+
+7 And they shall keep his charge and the charge of the whole congregation before the Tent of Meeting, to do the service of the tabernacle.
+
+8 And they shall keep all the vessels of the Tent of Meeting and the charge of the children of Israel, to do the service of the tabernacle.
+
+9 And you shall give the Levites to Aaron and to his sons. They are given, wholly given to him from the children of Israel.
+
+10 And Aaron and his sons you shall appoint, and they shall keep their priesthood. And the outsider who comes near shall be put to death.”
+
+11 And Yahweh spoke to Moses, saying,
+
+12 “And I, behold, I have taken the Levites from among the children of Israel in place of every firstborn who opens the womb among the children of Israel, and the Levites shall be mine,
+
+13 for every firstborn is mine. On the day I struck every firstborn in the land of Egypt, I made holy to me every firstborn in Israel, from man to animal. They shall be mine. I am Yahweh.”
+
+14 And Yahweh spoke to Moses in the wilderness of Sinai, saying,
+
+15 “Count the children of Levi by their fathers’ houses, by their families. Every male from a month old and upward you shall count.”
+
+16 And Moses counted them at the mouth of Yahweh, as he was commanded.
+
+17 And these were the sons of Levi by their names: Gershon, and Kohath, and Merari.
+
+18 And these are the names of the sons of Gershon by their families: Libni and Shimei.
+
+19 And the sons of Kohath by their families: Amram, and Izhar, Hebron, and Uzziel.
+
+20 And the sons of Merari by their families: Mahli and Mushi. These are the families of the Levites by their fathers’ houses.
+
+21 Of Gershon: the family of the Libnites and the family of the Shimeites. These are the families of the Gershonites.
+
+22 Those who were counted of them, in the number of every male from a month old and upward, those who were counted of them were seven thousand five hundred.
+
+23 The families of the Gershonites shall encamp behind the tabernacle, westward.
+
+24 And the prince of the fathers’ house of the Gershonites is Eliasaph the son of Lael.
+
+25 And the charge of the sons of Gershon in the Tent of Meeting is the tabernacle and the tent, its covering, and the screen for the entrance of the Tent of Meeting,
+
+26 and the hangings of the court, and the screen for the entrance of the court, which is around the tabernacle and around the altar, and its cords, for all its service.
+
+27 And of Kohath: the family of the Amramites, and the family of the Izharites, and the family of the Hebronites, and the family of the Uzzielites. These are the families of the Kohathites.
+
+28 In the number of every male from a month old and upward, eight thousand six hundred, keeping the charge of the sanctuary.
+
+29 The families of the sons of Kohath shall encamp on the side of the tabernacle, southward.
+
+30 And the prince of the fathers’ house of the families of the Kohathites is Elizaphan the son of Uzziel.
+
+31 And their charge is the ark, and the table, and the lampstand, and the altars, and the vessels of the sanctuary with which they minister, and the screen, and all its service.
+
+32 And the prince of the princes of the Levites is Eleazar the son of Aaron the priest, appointed over those who keep the charge of the sanctuary.
+
+33 Of Merari: the family of the Mahlites and the family of the Mushites. These are the families of Merari.
+
+34 And those who were counted of them, in the number of every male from a month old and upward, were six thousand two hundred.
+
+35 And the prince of the fathers’ house of the families of Merari is Zuriel the son of Abihail. On the side of the tabernacle they shall encamp, northward.
+
+36 And the appointed charge of the sons of Merari is the boards of the tabernacle, and its bars, and its pillars, and its sockets, and all its vessels, and all its service,
+
+37 and the pillars of the court around, and their sockets, and their pins, and their cords.
+
+38 And those who encamp before the tabernacle, in front, before the Tent of Meeting eastward, are Moses, and Aaron, and his sons, keeping the charge of the sanctuary for the charge of the children of Israel. And the outsider who comes near shall be put to death.
+
+39 All who were counted of the Levites, whom Moses and Aaron counted at the mouth of Yahweh, by their families, every male from a month old and upward, were twenty-two thousand.
+
+40 And Yahweh said to Moses, “Count every firstborn male of the children of Israel from a month old and upward, and take the number of their names.
+
+41 And you shall take the Levites for me—I am Yahweh—in place of every firstborn among the children of Israel, and the animals of the Levites in place of every firstborn among the animals of the children of Israel.”
+
+42 And Moses counted, as Yahweh commanded him, every firstborn among the children of Israel.
+
+43 And every firstborn male, in the number of names from a month old and upward, of those who were counted of them, was twenty-two thousand two hundred and seventy-three.
+
+44 And Yahweh spoke to Moses, saying,
+
+45 “Take the Levites in place of every firstborn among the children of Israel, and the animals of the Levites in place of their animals, and the Levites shall be mine. I am Yahweh.
+
+46 And for the redeemed of the two hundred and seventy-three who are over and above the Levites, from the firstborn of the children of Israel,
+
+47 you shall take five shekels for each head; by the shekel of the sanctuary you shall take it—twenty gerahs is the shekel.
+
+48 And you shall give the silver to Aaron and to his sons, the redeemed of those who are over among them.”
+
+49 And Moses took the silver of the redemption from those who were over and above those redeemed by the Levites;
+
+50 from the firstborn of the children of Israel he took the silver, one thousand three hundred and sixty-five, by the shekel of the sanctuary;
+
+51 and Moses gave the silver of the redeemed to Aaron and to his sons, at the mouth of Yahweh, as Yahweh commanded Moses.
+
+Numbers 4
+
+1 And Yahweh spoke to Moses and to Aaron, saying,
+
+2 “Take the sum of the sons of Kohath from among the sons of Levi, by their families, by their fathers’ houses,
+
+3 from thirty years old and upward, and until fifty years old, everyone who comes to the host, to do work in the Tent of Meeting.
+
+4 This is the service of the sons of Kohath in the Tent of Meeting: the most holy things.
+
+5 And Aaron and his sons shall come, when the camp sets out, and they shall take down the veil, the screen, and they shall cover the ark of the testimony with it,
+
+6 and they shall put on it a covering of tachash skin, and they shall spread a cloth wholly of blue above, and they shall set its poles.
+
+7 And on the table of the Presence they shall spread a cloth of blue, and they shall put on it the dishes, and the spoons, and the bowls, and the jars for pouring out, and the continual bread shall be on it.
+
+8 And they shall spread on them a cloth of scarlet worm, and they shall cover it with a covering of tachash skin, and they shall set its poles.
+
+9 And they shall take a cloth of blue and cover the lampstand of the light, and its lamps, and its tongs, and its trays, and all its oil vessels with which they minister to it.
+
+10 And they shall put it and all its vessels into a covering of tachash skin, and they shall put it on the carrying bar.
+
+11 And on the golden altar they shall spread a cloth of blue, and they shall cover it with a covering of tachash skin, and they shall set its poles.
+
+12 And they shall take all the vessels of ministry with which they minister in the sanctuary, and they shall put them into a cloth of blue, and they shall cover them with a covering of tachash skin, and they shall put them on the carrying bar.
+
+13 And they shall remove the fat ashes from the altar, and they shall spread on it a cloth of purple.
+
+14 And they shall put on it all its vessels with which they minister on it—the trays, the forks, and the shovels, and the basins, all the vessels of the altar—and they shall spread on it a covering of tachash skin, and they shall set its poles.
+
+15 And when Aaron and his sons have finished covering the sanctuary and all the vessels of the sanctuary, when the camp sets out, after that the sons of Kohath shall come to carry, and they shall not touch the sanctuary, lest they die. These are the burden of the sons of Kohath in the Tent of Meeting.
+
+16 And the charge of Eleazar the son of Aaron the priest is the oil for the light, and the incense of spices, and the continual grain offering, and the anointing oil—the charge of the whole tabernacle and all that is in it, in the sanctuary and in its vessels.”
+
+17 And Yahweh spoke to Moses and to Aaron, saying,
+
+18 “Do not cut off the tribe of the families of the Kohathites from among the Levites;
+
+19 but do this for them, and they shall live and not die, when they come near the most holy things: Aaron and his sons shall come and set them, every man to his service and to his burden;
+
+20 and they shall not come in to see, as the sanctuary is swallowed up, and die.”
+
+21 And Yahweh spoke to Moses, saying,
+
+22 “Take the sum of the sons of Gershon also, by their fathers’ houses, by their families;
+
+23 from thirty years old and upward until fifty years old you shall count them, everyone who comes to serve the service, to do service in the Tent of Meeting.
+
+24 This is the service of the families of the Gershonites, to serve and to bear burdens:
+
+25 they shall carry the curtains of the tabernacle, and the Tent of Meeting, its covering, and the covering of tachash that is on it above, and the screen for the entrance of the Tent of Meeting,
+
+26 and the hangings of the court, and the screen for the entrance of the gate of the court, which is around the tabernacle and around the altar, and their cords, and all the vessels of their service, and all that is done for them, and they shall serve.
+
+27 At the mouth of Aaron and his sons shall be all the service of the sons of the Gershonites, for all their burden and for all their service; and you shall appoint over them, as a charge, all their burden.
+
+28 This is the service of the families of the sons of the Gershonites in the Tent of Meeting, and their charge is under the hand of Ithamar the son of Aaron the priest.”
+
+29 “The sons of Merari, by their families, by their fathers’ houses, you shall count them;
+
+30 from thirty years old and upward and until fifty years old you shall count them, everyone who comes to the host, to do the service of the Tent of Meeting.
+
+31 And this is the charge of their burden, for all their service in the Tent of Meeting: the boards of the tabernacle, and its bars, and its pillars, and its sockets,
+
+32 and the pillars of the court around, and their sockets, and their pins, and their cords, for all their vessels and for all their service. And by names you shall appoint the vessels of the charge of their burden.
+
+33 This is the service of the families of the sons of Merari, for all their service in the Tent of Meeting, under the hand of Ithamar the son of Aaron the priest.”
+
+34 And Moses and Aaron and the princes of the congregation counted the sons of the Kohathites, by their families and by their fathers’ houses,
+
+35 from thirty years old and upward and until fifty years old, everyone who comes to the host, to do service in the Tent of Meeting.
+
+36 And those who were counted of them, by their families, were two thousand seven hundred and fifty.
+
+37 These are those who were counted of the families of the Kohathites, everyone who serves in the Tent of Meeting, whom Moses and Aaron counted at the mouth of Yahweh, by the hand of Moses.
+
+38 And those who were counted of the sons of Gershon, by their families and by their fathers’ houses,
+
+39 from thirty years old and upward and until fifty years old, everyone who comes to the host, to do service in the Tent of Meeting,
+
+40 those who were counted of them, by their families, by their fathers’ houses, were two thousand six hundred and thirty.
+
+41 These are those who were counted of the families of the sons of Gershon, everyone who serves in the Tent of Meeting, whom Moses and Aaron counted at the mouth of Yahweh.
+
+42 And those who were counted of the families of the sons of Merari, by their families, by their fathers’ houses,
+
+43 from thirty years old and upward and until fifty years old, everyone who comes to the host, to do service in the Tent of Meeting,
+
+44 those who were counted of them, by their families, were three thousand two hundred.
+
+45 These are those who were counted of the families of the sons of Merari, whom Moses and Aaron counted at the mouth of Yahweh, by the hand of Moses.
+
+46 All those who were counted, whom Moses and Aaron and the princes of Israel counted—the Levites—by their families and by their fathers’ houses,
+
+47 from thirty years old and upward and until fifty years old, everyone who comes to do the work of service and the work of bearing burdens in the Tent of Meeting,
+
+48 those who were counted of them were eight thousand five hundred and eighty.
+
+49 At the mouth of Yahweh they counted them, by the hand of Moses, every man to his service and to his burden, and so they were counted, as Yahweh commanded Moses.
+
+Numbers 5
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Command the children of Israel, and they shall send out from the camp everyone who has a scaly skin disease, and everyone who has a discharge, and everyone who is unclean by a dead person.
+
+3 From male to female you shall send them out; to outside the camp you shall send them, so that they do not defile their camp, in the midst of which I dwell.”
+
+4 And the children of Israel did so, and sent them out to outside the camp; as Yahweh spoke to Moses, so the children of Israel did.
+
+5 And Yahweh spoke to Moses, saying,
+
+6 “Speak to the children of Israel: When a man or a woman commits any of all the sins of mankind, acting unfaithfully against Yahweh, and that person is guilty,
+
+7 then they shall confess their sin that they have done, and he shall make restitution for his guilt in full, and shall add a fifth of it to it, and shall give it to the one against whom he has been guilty.
+
+8 But if the man has no redeemer to whom restitution may be made for the guilt, the restitution for guilt that is restored to Yahweh shall be the priest’s, besides the ram of the atonement, by which atonement shall be made for him.
+
+9 And every contribution of all the holy things of the children of Israel, which they bring near to the priest, shall be his.
+
+10 And a man’s holy things shall be his; whatever a man gives to the priest, it shall be his.”
+
+11 And Yahweh spoke to Moses, saying,
+
+12 “Speak to the children of Israel, and say to them: If any man’s wife goes astray, and acts unfaithfully against him,
+
+13 and a man lies with her, a lying of seed, and it is hidden from the eyes of her husband, and she is concealed, and she has been defiled, and there is no witness against her, and she has not been caught,
+
+14 and a spirit of jealousy passes over him, and he is jealous of his wife, and she has been defiled; or a spirit of jealousy passes over him, and he is jealous of his wife, and she has not been defiled;
+
+15 then the man shall bring his wife to the priest, and shall bring her offering for her: a tenth of an ephah of barley flour. He shall pour no oil on it, and shall put no frankincense on it, for it is a grain offering of jealousy, a grain offering of remembrance, bringing iniquity to remembrance.
+
+16 And the priest shall bring her near, and shall set her before Yahweh.
+
+17 And the priest shall take holy water in an earthen vessel; and from the dust that is on the floor of the tabernacle the priest shall take, and shall put it into the water.
+
+18 And the priest shall set the woman before Yahweh, and shall loosen the hair of the woman’s head, and shall put into her hands the grain offering of remembrance, which is the grain offering of jealousy. And in the priest’s hand shall be the bitter water that brings the curse.
+
+19 And the priest shall make her swear, and shall say to the woman, ‘If no man has lain with you, and if you have not gone astray into uncleanness under your husband, be clear from this bitter water that brings the curse.
+
+20 But you, if you have gone astray under your husband, and if you have been defiled, and a man has given his lying with you, besides your husband—’
+
+21 then the priest shall make the woman swear with the oath of the curse, and the priest shall say to the woman, ‘Yahweh shall make you a curse and an oath among your people, when Yahweh makes your thigh fall away and your belly swell;
+
+22 and this water that brings the curse shall go into your inward parts, to make the belly swell and the thigh fall away.’ And the woman shall say, ‘Amen, Amen.’
+
+23 ‘And the priest shall write these curses in the book, and shall wipe them out into the bitter water.
+
+24 And he shall make the woman drink the bitter water that brings the curse; and the water that brings the curse shall enter into her, and become bitter.
+
+25 And the priest shall take the grain offering of jealousy from the woman’s hand, and shall wave the grain offering before Yahweh, and shall bring it near to the altar.
+
+26 And the priest shall take a handful from the grain offering, its remembrance portion, and shall burn it on the altar, and afterwards shall make the woman drink the water.
+
+27 And when he has made her drink the water, then it shall be, if she has been defiled and has acted unfaithfully against her husband, that the water that brings the curse shall enter into her and become bitter, and her belly shall swell, and her thigh shall fall away; and the woman shall be a curse in the midst of her people.
+
+28 And if the woman has not been defiled, but is clean, then she shall be clear, and shall be sown with seed.
+
+29 ‘This is the law of jealousy, when a wife goes astray under her husband, and has been defiled,
+
+30 or when a spirit of jealousy passes over a man, and he is jealous of his wife; then he shall set the woman before Yahweh, and the priest shall do to her all this law.
+
+31 And the man shall be clear from iniquity, and that woman shall bear her iniquity.’”
+
+Numbers 6
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Speak to the children of Israel, and say to them: When a man or a woman makes a special vow, the vow of a Nazirite, to consecrate himself to Yahweh,
+
+3 he shall abstain from wine and strong drink. He shall drink no vinegar of wine and no vinegar of strong drink, and he shall drink no liquor of grapes, and he shall eat no grapes, fresh or dried.
+
+4 All the days of his Nazirite vow he shall eat nothing that is made from the vine of the wine, from the kernels to the skin.
+
+5 ‘All the days of the vow of his Nazirite consecration no razor shall pass over his head; until the days are fulfilled in which he consecrates himself to Yahweh, he shall be holy; he shall let the locks of the hair of his head grow long.
+
+6 ‘All the days of his consecrating himself to Yahweh he shall not come near a dead person.
+
+7 For his father and for his mother, for his brother and for his sister, he shall not defile himself for them when they die, because the consecration of his God is on his head.
+
+8 All the days of his Nazirite vow he is holy to Yahweh.
+
+9 ‘And if someone dies beside him very suddenly, and he defiles his consecrated head, then he shall shave his head on the day of his cleansing; on the seventh day he shall shave it.
+
+10 And on the eighth day he shall bring two turtledoves or two young pigeons to the priest, to the entrance of the Tent of Meeting.
+
+11 And the priest shall prepare one for a sin offering and one for a burnt offering, and shall make atonement for him for what he sinned by the dead person, and shall sanctify his head on that same day.
+
+12 And he shall consecrate to Yahweh the days of his Nazirite vow, and shall bring a lamb in its first year for a guilt offering; and the former days shall fall away, because his consecration was defiled.
+
+13 ‘And this is the law of the Nazirite: on the day the days of his Nazirite vow are fulfilled, he shall bring him to the entrance of the Tent of Meeting,
+
+14 and he shall bring near his offering to Yahweh: one lamb in its first year without defect for a burnt offering, and one ewe lamb in its first year without defect for a sin offering, and one ram without defect for peace offerings,
+
+15 and a basket of unleavened bread, cakes of fine flour mixed with oil, and unleavened wafers anointed with oil, and their grain offering and their drink offerings.
+
+16 And the priest shall bring them near before Yahweh, and shall prepare his sin offering and his burnt offering.
+
+17 And the ram he shall prepare as a sacrifice of peace offerings to Yahweh, with the basket of unleavened bread; and the priest shall prepare its grain offering and its drink offering.
+
+18 And the Nazirite shall shave, at the entrance of the Tent of Meeting, the head of his consecration, and shall take the hair of the head of his consecration and put it on the fire that is under the sacrifice of the peace offerings.
+
+19 And the priest shall take the boiled shoulder from the ram, and one unleavened cake from the basket, and one unleavened wafer, and shall put them into the hands of the Nazirite after his shaving of his consecration;
+
+20 and the priest shall wave them as a wave offering before Yahweh. It is holy for the priest, together with the breast of the wave offering and together with the thigh of the contribution. And afterwards the Nazirite may drink wine.
+
+21 ‘This is the law of the Nazirite who vows, his offering to Yahweh for his Nazirite vow, besides what his hand can reach. According to his vow that he vows, so shall he do, according to the law of his Nazirite vow.’”
+
+22 And Yahweh spoke to Moses, saying,
+
+23 “Speak to Aaron and to his sons, saying, ‘Thus you shall bless the children of Israel.’ Say to them,
+
+24 ‘Yahweh bless you and keep you.
+
+25 Yahweh make his face shine on you and be gracious to you.
+
+26 Yahweh lift up his face to you and set peace for you.’
+
+27 “And they shall put my name on the children of Israel, and I shall bless them.”
+
+Numbers 7
+
+1 And it came to pass on the day that Moses finished setting up the tabernacle, he anointed it and sanctified it and all its vessels, and the altar and all its vessels, and he anointed them and sanctified them.
+
+2 And the princes of Israel, the heads of their fathers’ houses, offered. They were the princes of the tribes; they were those who stood over those who were counted.
+
+3 And they brought their offering before Yahweh: six covered wagons and twelve oxen — a wagon for two of the princes, and an ox for each one — and they brought them near before the tabernacle.
+
+4 And Yahweh spoke to Moses, saying,
+
+5 “Take them from them, and they shall be for doing the service of the Tent of Meeting; and you shall give them to the Levites, to each man according to his service.”
+
+6 And Moses took the wagons and the oxen, and gave them to the Levites.
+
+7 The two wagons and the four oxen he gave to the sons of Gershon, according to their service.
+
+8 And the four wagons and the eight oxen he gave to the sons of Merari, according to their service, under the hand of Ithamar the son of Aaron the priest.
+
+9 And to the sons of Kohath he gave none, because the service of the holy things was on them; they shall bear them on the shoulder.
+
+10 And the princes brought near the dedication offering of the altar on the day that it was anointed, and the princes brought their offering near before the altar.
+
+11 And Yahweh said to Moses, “One prince for the day, one prince for the day, shall present their offering for the dedication of the altar.”
+
+12 And the one who offered his offering on the first day was Nahshon the son of Amminadab, of the tribe of Judah,
+
+13 and his offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+14 one golden ladle of ten shekels, full of incense;
+
+15 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+16 one male goat for a sin offering;
+
+17 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Nahshon the son of Amminadab.
+
+18 On the second day Nethanel the son of Zuar, prince of Issachar, offered:
+
+19 He offered his offering: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+20 one golden ladle of ten shekels, full of incense;
+
+21 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+22 one male goat for a sin offering;
+
+23 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Nethanel the son of Zuar.
+
+24 On the third day Eliab the son of Helon, prince of the children of Zebulun,
+
+25 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+26 one golden ladle of ten shekels, full of incense;
+
+27 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+28 one male goat for a sin offering;
+
+29 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Eliab the son of Helon.
+
+30 On the fourth day Elizur the son of Shedeur, prince of the children of Reuben,
+
+31 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+32 one golden ladle of ten shekels, full of incense;
+
+33 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+34 one male goat for a sin offering;
+
+35 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Elizur the son of Shedeur.
+
+36 On the fifth day Shelumiel the son of Zurishaddai, prince of the children of Simeon,
+
+37 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+38 one golden ladle of ten shekels, full of incense;
+
+39 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+40 one male goat for a sin offering;
+
+41 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Shelumiel the son of Zurishaddai.
+
+42 On the sixth day Eliasaph the son of Deuel, prince of the children of Gad,
+
+43 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+44 one golden ladle of ten shekels, full of incense;
+
+45 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+46 one male goat for a sin offering;
+
+47 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Eliasaph the son of Deuel.
+
+48 On the seventh day Elishama the son of Ammihud, prince of the children of Ephraim,
+
+49 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+50 one golden ladle of ten shekels, full of incense;
+
+51 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+52 one male goat for a sin offering;
+
+53 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Elishama the son of Ammihud.
+
+54 On the eighth day Gamaliel the son of Pedahzur, prince of the children of Manasseh,
+
+55 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+56 one golden ladle of ten shekels, full of incense;
+
+57 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+58 one male goat for a sin offering;
+
+59 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Gamaliel the son of Pedahzur.
+
+60 On the ninth day Abidan the son of Gideoni, prince of the children of Benjamin,
+
+61 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+62 one golden ladle of ten shekels, full of incense;
+
+63 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+64 one male goat for a sin offering;
+
+65 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Abidan the son of Gideoni.
+
+66 On the tenth day Ahiezer the son of Ammishaddai, prince of the children of Dan,
+
+67 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+68 one golden ladle of ten shekels, full of incense;
+
+69 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+70 one male goat for a sin offering;
+
+71 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Ahiezer the son of Ammishaddai.
+
+72 On the eleventh day Pagiel the son of Ochran, prince of the children of Asher,
+
+73 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+74 one golden ladle of ten shekels, full of incense;
+
+75 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+76 one male goat for a sin offering;
+
+77 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Pagiel the son of Ochran.
+
+78 On the twelfth day Ahira the son of Enan, prince of the children of Naphtali,
+
+79 His offering was: one silver platter, its weight one hundred and thirty shekels, one silver basin of seventy shekels, by the shekel of the sanctuary; both of them full of fine flour mixed with oil for a grain offering;
+
+80 one golden ladle of ten shekels, full of incense;
+
+81 one young bull, one ram, one lamb in its first year, for a burnt offering;
+
+82 one male goat for a sin offering;
+
+83 and for the sacrifice of peace offerings, two oxen, five rams, five male goats, five lambs in their first year. This was the offering of Ahira the son of Enan.
+
+84 This was the dedication offering of the altar on the day that it was anointed, from the princes of Israel: twelve silver platters, twelve silver basins, twelve golden ladles;
+
+85 One hundred and thirty was the one platter, silver, and seventy the one basin; all the silver of the vessels was two thousand and four hundred, by the shekel of the sanctuary;
+
+86 Twelve golden ladles, full of incense, ten shekels apiece for the ladle, by the shekel of the sanctuary; all the gold of the ladles was one hundred and twenty.
+
+87 All the oxen for the burnt offering were twelve bulls, twelve rams, twelve lambs in their first year, and their grain offering; and twelve male goats for a sin offering;
+
+88 And all the oxen of the sacrifice of the peace offerings were twenty-four bulls, sixty rams, sixty male goats, sixty lambs in their first year. This was the dedication offering of the altar after it was anointed.
+
+89 And when Moses went into the Tent of Meeting to speak with him, he heard the voice speaking to him from above the cover that was on the ark of the testimony, from between the two cherubim; and he spoke to him.
+
+Numbers 8
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Speak to Aaron, and say to him: ‘When you raise the lamps, the seven lamps shall give light toward the front of the lampstand.’”
+
+3 And Aaron did so: toward the front of the lampstand he raised its lamps, as Yahweh commanded Moses.
+
+4 And this was the work of the lampstand: beaten work of gold; from its base to its flower it was beaten work. According to the pattern that Yahweh showed Moses, so he made the lampstand.
+
+5 And Yahweh spoke to Moses, saying,
+
+6 “Take the Levites from among the children of Israel, and cleanse them.
+
+7 And thus you shall do to them, to cleanse them: sprinkle on them the water of purification, and they shall pass a razor over all their flesh, and shall wash their clothes, and shall cleanse themselves.
+
+8 And they shall take a young bull and its grain offering, fine flour mixed with oil; and a second young bull you shall take for a sin offering.
+
+9 And you shall bring the Levites near before the Tent of Meeting, and you shall assemble the whole congregation of the children of Israel.
+
+10 And you shall bring the Levites near before Yahweh, and the children of Israel shall lay their hands on the Levites,
+
+11 and Aaron shall wave the Levites as a wave offering before Yahweh, from the children of Israel, and they shall be to do the service of Yahweh.
+
+12 “And the Levites shall lay their hands on the heads of the bulls; and you shall prepare the one as a sin offering and the one as a burnt offering to Yahweh, to make atonement for the Levites.
+
+13 And you shall set the Levites before Aaron and before his sons, and shall wave them as a wave offering to Yahweh.
+
+14 And you shall separate the Levites from among the children of Israel, and the Levites shall be mine.
+
+15 “And after that the Levites shall come to serve the Tent of Meeting; and you shall cleanse them, and shall wave them as a wave offering.
+
+16 For they are given, given to me from among the children of Israel; in place of every first issue of the womb, the firstborn of all from the children of Israel, I have taken them to myself.
+
+17 For mine is every firstborn among the children of Israel, among man and among beast. On the day I struck every firstborn in the land of Egypt, I sanctified them to myself.
+
+18 And I have taken the Levites in place of every firstborn among the children of Israel.
+
+19 And I have given the Levites, given to Aaron and to his sons, from among the children of Israel, to do the service of the children of Israel in the Tent of Meeting, and to make atonement for the children of Israel; and there shall be no plague among the children of Israel when the children of Israel come near to the sanctuary.”
+
+20 And Moses and Aaron and the whole congregation of the children of Israel did so to the Levites: according to all that Yahweh commanded Moses about the Levites, so the children of Israel did to them.
+
+21 And the Levites purified themselves, and washed their clothes; and Aaron waved them as a wave offering before Yahweh, and Aaron made atonement for them, to cleanse them.
+
+22 And after that the Levites came to do their service in the Tent of Meeting before Aaron and before his sons: as Yahweh commanded Moses about the Levites, so they did to them.
+
+23 And Yahweh spoke to Moses, saying,
+
+24 “This is what is for the Levites: from twenty-five years old and upward he shall come to serve in the service-host in the work of the Tent of Meeting;
+
+25 and from fifty years old he shall return from the service-host of the work, and shall serve no more,
+
+26 but he shall minister with his brothers in the Tent of Meeting, to keep the charge, and service he shall not do. So you shall do to the Levites in their charges.”
+
+Numbers 9
+
+1 Yahweh spoke to Moses in the wilderness of Sinai, in the second year after they came out of the land of Egypt, in the first month, saying,
+
+2 “And the children of Israel shall keep the Passover at its appointed time.
+
+3 On the fourteenth day in this month, between the evenings, you shall keep it at its appointed time; according to all its statutes and according to all its ordinances you shall keep it.”
+
+4 And Moses spoke to the children of Israel to keep the Passover.
+
+5 And they kept the Passover in the first month, on the fourteenth day of the month, between the evenings, in the wilderness of Sinai; according to all that Yahweh commanded Moses, so the children of Israel did.
+
+6 And there were men who were unclean by a dead person, and they could not keep the Passover on that day; and they came near before Moses and before Aaron on that day.
+
+7 And those men said to him, “We are unclean by a dead person. Why shall we be kept back, so as not to bring near the offering of Yahweh at its appointed time among the children of Israel?”
+
+8 And Moses said to them, “Stand, and I will hear what Yahweh will command concerning you.”
+
+9 And Yahweh spoke to Moses, saying,
+
+10 “Speak to the children of Israel, saying, ‘Any man, any man who is unclean by a dead person, or is on a far journey, for you or for your generations, he shall keep a Passover to Yahweh.
+
+11 In the second month, on the fourteenth day, between the evenings, they shall keep it; with unleavened bread and bitter herbs they shall eat it.
+
+12 They shall leave none of it until morning, and they shall not break a bone in it; according to all the statute of the Passover they shall keep it.
+
+13 And the man who is clean, and was not on a journey, and refrains from keeping the Passover, that person shall be cut off from his people, because he did not bring near the offering of Yahweh at its appointed time; that man shall bear his sin.
+
+14 And when a sojourner sojourns with you and keeps a Passover to Yahweh, according to the statute of the Passover and according to its ordinance, so he shall do; one statute shall be for you, and for the sojourner, and for the native of the land.’ ”
+
+15 And on the day the tabernacle was raised up, the cloud covered the tabernacle, for the Tent of the Testimony; and in the evening it was on the tabernacle like the appearance of fire until morning.
+
+16 So it shall be always: the cloud shall cover it, and the appearance of fire by night.
+
+17 And according to the lifting up of the cloud from over the Tent, after that the children of Israel journeyed; and in the place where the cloud dwelt, there the children of Israel encamped.
+
+18 At the mouth of Yahweh the children of Israel journeyed, and at the mouth of Yahweh they encamped; all the days that the cloud dwelt on the tabernacle they encamped.
+
+19 And when the cloud prolonged on the tabernacle many days, the children of Israel kept the charge of Yahweh and did not journey.
+
+20 And there were times when the cloud was a number of days on the tabernacle; at the mouth of Yahweh they encamped, and at the mouth of Yahweh they journeyed.
+
+21 And there were times when the cloud was from evening until morning, and the cloud was lifted up in the morning, and they journeyed; or a day and a night, and the cloud was lifted up, and they journeyed.
+
+22 Or two days, or a month, or a year, when the cloud prolonged on the tabernacle, dwelling on it, the children of Israel encamped and did not journey; and when it was lifted up, they journeyed.
+
+23 At the mouth of Yahweh they encamped, and at the mouth of Yahweh they journeyed; they kept the charge of Yahweh, at the mouth of Yahweh by the hand of Moses.
+
+Numbers 10
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Make for yourself two trumpets of silver; of beaten work you shall make them, and they shall be for you for calling the congregation and for causing the camps to journey.
+
+3 And when they blow with them, all the congregation shall gather to you at the entrance of the Tent of Meeting.
+
+4 And if they blow with one, the princes, the heads of the thousands of Israel, shall gather to you.
+
+5 And when you blow a blast, the camps encamped on the east shall journey.
+
+6 And when you blow a blast a second time, the camps encamped on the south shall journey; a blast they shall blow for their journeys.
+
+7 And when the assembly is gathered, you shall blow, but you shall not sound a blast.
+
+8 And the sons of Aaron, the priests, shall blow with the trumpets, and they shall be for you as a statute forever, for your generations.
+
+9 And when you go to war in your land against the adversary who oppresses you, you shall sound a blast with the trumpets, and you shall be remembered before Yahweh your God, and you shall be saved from your enemies.
+
+10 And on the day of your gladness, and at your appointed times, and at the heads of your months, you shall blow with the trumpets over your burnt offerings and over the sacrifices of your peace offerings, and they shall be for you as a memorial before your God; I am Yahweh your God.”
+
+11 And it happened in the second year, in the second month, on the twentieth of the month, the cloud was lifted up from over the tabernacle of the Testimony.
+
+12 And the children of Israel journeyed by their journeys from the wilderness of Sinai, and the cloud dwelt in the wilderness of Paran.
+
+13 And they journeyed first, at the mouth of Yahweh by the hand of Moses.
+
+14 And the standard of the camp of the children of Judah journeyed first, by their hosts, and over his host was Nahshon son of Amminadab.
+
+15 And over the host of the tribe of the children of Issachar was Nethanel son of Zuar.
+
+16 And over the host of the tribe of the children of Zebulun was Eliab son of Helon.
+
+17 And the tabernacle was taken down, and the sons of Gershon and the sons of Merari, bearers of the tabernacle, journeyed.
+
+18 And the standard of the camp of Reuben journeyed by their hosts, and over his host was Elizur son of Shedeur.
+
+19 And over the host of the tribe of the children of Simeon was Shelumiel son of Zurishaddai.
+
+20 And over the host of the tribe of the children of Gad was Eliasaph son of Deuel.
+
+21 And the Kohathites journeyed, bearers of the sanctuary, and they set up the tabernacle before they came.
+
+22 And the standard of the camp of the children of Ephraim journeyed by their hosts, and over his host was Elishama son of Ammihud.
+
+23 And over the host of the tribe of the children of Manasseh was Gamaliel son of Pedahzur.
+
+24 And over the host of the tribe of the children of Benjamin was Abidan son of Gideoni.
+
+25 And the standard of the camp of the children of Dan, gatherer for all the camps, journeyed by their hosts, and over his host was Ahiezer son of Ammishaddai.
+
+26 And over the host of the tribe of the children of Asher was Pagiel son of Ochran.
+
+27 And over the host of the tribe of the children of Naphtali was Ahira son of Enan.
+
+28 These are the journeys of the children of Israel by their hosts, and they journeyed.
+
+29 And Moses said to Hobab son of Reuel the Midianite, Moses’ father-in-law, “We are journeying to the place of which Yahweh said, ‘I will give it to you.’ Come with us, and we will do good to you, for Yahweh has spoken good concerning Israel.”
+
+30 And he said to him, “I will not go, but I will go to my land and to my birthplace.”
+
+31 And he said, “Please do not leave us, because you know our encamping in the wilderness, and you will be eyes for us.
+
+32 And it shall be, if you go with us, it shall be that the good that Yahweh will do for us, we will do for you.”
+
+33 And they journeyed from the mountain of Yahweh a journey of three days, and the ark of the covenant of Yahweh journeyed before them a journey of three days, to seek out a resting place for them.
+
+34 And the cloud of Yahweh was over them by day when they journeyed from the camp.
+
+35 And it happened when the ark journeyed, Moses said, “Rise, Yahweh, and let your enemies be scattered, and let those who hate you flee from before you.”
+
+36 And when it rested, he said, “Return, Yahweh, to the ten thousands of the thousands of Israel.”
+
+Numbers 11
+
+1 And the people were as complainers, evil in the ears of Yahweh; and Yahweh heard, and his anger burned, and the fire of Yahweh burned among them and consumed at the edge of the camp.
+
+2 And the people cried out to Moses, and Moses prayed to Yahweh, and the fire sank down.
+
+3 And he called the name of that place Taberah, because the fire of Yahweh burned among them.
+
+4 And the mixed crowd that was among them craved a craving, and the children of Israel also wept again and said, “Who will feed us meat?
+
+5 We remember the fish that we ate in Egypt for nothing, the cucumbers and the melons and the leeks and the onions and the garlic;
+
+6 and now our soul is dried up; there is nothing at all; only to the manna are our eyes.”
+
+7 And the manna was like coriander seed, and its appearance was like the appearance of bdellium.
+
+8 The people went about and gathered and ground in the mills, or crushed in the mortar, and boiled in the pot, and made it into cakes, and its taste was like the taste of a cake of oil.
+
+9 And when the dew came down on the camp at night, the manna came down on it.
+
+10 And Moses heard the people weeping by their families, each man at the entrance of his tent, and Yahweh’s anger burned greatly, and in Moses’ eyes it was evil.
+
+11 And Moses said to Yahweh, “Why have you done evil to your slave, and why have I not found favour in your eyes, to put the burden of all this people on me?
+
+12 Did I conceive all this people? Did I give birth to him, that you say to me, ‘Carry him in your bosom, as the nurse carries the sucking child,’ to the ground that you swore to their fathers?
+
+13 From where have I meat to give to all this people? For they weep against me, saying, ‘Give us meat, and let us eat.’
+
+14 I alone cannot carry all this people, because it is too heavy for me.
+
+15 And if you are doing thus to me, please kill me outright, if I have found favour in your eyes, and let me not see my evil.”
+
+16 And Yahweh said to Moses, “Gather for me seventy men from the elders of Israel, whom you know that they are elders of the people and its officers, and take them to the Tent of Meeting, and they shall stand there with you.
+
+17 And I will come down and speak with you there, and I will take from the spirit that is on you and put on them, and they will bear with you the burden of the people, and you will not bear it, you alone.
+
+18 And to the people you shall say, ‘Sanctify yourselves for tomorrow, and you shall eat meat, for you wept in the ears of Yahweh, saying, “Who will feed us meat? For it was good for us in Egypt.” And Yahweh will give you meat, and you shall eat.
+
+19 You shall not eat one day, and not two days, and not five days, and not ten days, and not twenty days,
+
+20 but a month of days, until it comes out from your nostrils and becomes loathsome to you, because you rejected Yahweh who is among you and wept before him, saying, ‘Why did we come out of Egypt?’ ”
+
+21 And Moses said, “Six hundred thousand on foot are the people among whom I am, and you have said, ‘I will give meat to them, and they shall eat a month of days.’
+
+22 Shall flocks and herds be slaughtered for them and suffice for them? Or shall all the fish of the sea be gathered for them and suffice for them?”
+
+23 And Yahweh said to Moses, “Is Yahweh’s hand short? Now you shall see whether my word happens to you or not.”
+
+24 And Moses went out and spoke to the people the words of Yahweh, and he gathered seventy men from the elders of the people and set them around the Tent.
+
+25 And Yahweh came down in the cloud and spoke to him, and took from the spirit that was on him and gave on the seventy men, the elders; and when the spirit rested on them, they prophesied, and did not continue.
+
+26 And two men remained in the camp; the name of the one was Eldad, and the name of the second was Medad, and the spirit rested on them — and they were among those written, but they had not gone out to the Tent — and they prophesied in the camp.
+
+27 And the young man ran and told Moses and said, “Eldad and Medad are prophesying in the camp.”
+
+28 And Joshua son of Nun, Moses’ attendant from his youth, answered and said, “My lord Moses, restrain them.”
+
+29 And Moses said to him, “Are you jealous for me? Would that all Yahweh’s people were prophets, that Yahweh would put his spirit on them!”
+
+30 And Moses was gathered to the camp, he and the elders of Israel.
+
+31 And a wind went out from Yahweh and drove quails from the sea and let them fall on the camp, about a day’s journey this way and about a day’s journey that way, around the camp, and about two cubits over the face of the ground.
+
+32 And the people rose all that day and all the night and all the next day and gathered the quails; the one who gathered least gathered ten homers, and they spread them out for themselves, spreading them out, around the camp.
+
+33 The meat was still between their teeth, before it was cut off, and Yahweh’s anger burned against the people, and Yahweh struck the people with a very great blow.
+
+34 And he called the name of that place Kibroth Hattaavah, because there they buried the people who craved.
+
+35 From Kibroth Hattaavah the people journeyed to Hazeroth, and they were at Hazeroth.
+
+Numbers 12
+
+1 And Miriam and Aaron spoke against Moses concerning the Cushite woman whom he had taken, for he had taken a Cushite woman.
+
+2 And they said, “Has Yahweh indeed spoken only through Moses? Has he not spoken also through us?” And Yahweh heard.
+
+3 And the man Moses was very humble, more than any man who was on the face of the ground.
+
+4 And Yahweh said suddenly to Moses and to Aaron and to Miriam, “Come out, you three, to the Tent of Meeting.” And the three of them went out.
+
+5 And Yahweh came down in a pillar of cloud and stood at the entrance of the Tent and called Aaron and Miriam, and the two of them went out.
+
+6 And he said, “Hear, please, my words: If there is a prophet among you, I, Yahweh, make myself known to him in a vision; in a dream I speak with him.
+
+7 Not so my slave Moses; in all my house he is faithful.
+
+8 Mouth to mouth I speak with him, and plainly, and not in riddles, and he looks at the form of Yahweh. And why were you not afraid to speak against my slave, against Moses?”
+
+9 And Yahweh’s anger burned against them, and he went.
+
+10 And the cloud turned away from over the Tent, and behold, Miriam was leprous like snow; and Aaron turned to Miriam, and behold, she was leprous.
+
+11 And Aaron said to Moses, “Please, my lord, please do not lay on us the sin in which we acted foolishly and in which we sinned.
+
+12 Please let her not be like the dead, whose flesh is half consumed when he comes out from his mother’s womb.”
+
+13 And Moses cried out to Yahweh, saying, “God, please, heal her, please.”
+
+14 And Yahweh said to Moses, “And if her father had actually spit in her face, would she not be ashamed seven days? She shall be shut up seven days outside the camp, and afterwards she shall be gathered in.”
+
+15 And Miriam was shut up outside the camp seven days, and the people did not journey until Miriam was gathered in.
+
+16 And afterwards the people journeyed from Hazeroth and encamped in the wilderness of Paran.
+
+Numbers 13
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Send men for yourself, and they shall explore the land of Canaan, which I am giving to the children of Israel. You shall send one man, one man for the tribe of his fathers, every one a prince among them.”
+
+3 And Moses sent them from the wilderness of Paran at the mouth of Yahweh. All of them were men, heads of the children of Israel.
+
+4 And these are their names: for the tribe of Reuben, Shammua son of Zaccur.
+
+5 For the tribe of Simeon, Shaphat son of Hori.
+
+6 For the tribe of Judah, Caleb son of Jephunneh.
+
+7 For the tribe of Issachar, Igal son of Joseph.
+
+8 For the tribe of Ephraim, Hoshea son of Nun.
+
+9 For the tribe of Benjamin, Palti son of Raphu.
+
+10 For the tribe of Zebulun, Gaddiel son of Sodi.
+
+11 For the tribe of Joseph, for the tribe of Manasseh, Gaddi son of Susi.
+
+12 For the tribe of Dan, Ammiel son of Gemalli.
+
+13 For the tribe of Asher, Sethur son of Michael.
+
+14 For the tribe of Naphtali, Nahbi son of Vophsi.
+
+15 For the tribe of Gad, Geuel son of Machi.
+
+16 These are the names of the men whom Moses sent to explore the land. And Moses called Hoshea son of Nun Joshua.
+
+17 And Moses sent them to explore the land of Canaan, and said to them, “Go up this way in the Negev, and go up into the hill country.
+
+18 And see the land, what it is, and the people who dwell on it — is he strong or weak, is he few or many?
+
+19 And what is the land in which he dwells — is it good or bad? And what are the cities in which he dwells — in camps, or in strongholds?
+
+20 And what is the land — is it fat or lean? Is there a tree in it, or not? And you shall strengthen yourselves, and take from the fruit of the land.” And the days were the days of the first-ripe grapes.
+
+21 And they went up and explored the land from the wilderness of Zin to Rehob, at the entrance to Hamath.
+
+22 And they went up in the Negev and came to Hebron, and there were Ahiman, Sheshai, and Talmai, the offspring of Anak. And Hebron was built seven years before Zoan in Egypt.
+
+23 And they came to the valley of Eshcol and cut down from there a branch and one cluster of grapes, and they carried it on a pole between two, and some of the pomegranates and of the figs.
+
+24 That place was called the valley of Eshcol, because of the cluster which the children of Israel cut down from there.
+
+25 And they returned from exploring the land at the end of forty days.
+
+26 And they went and came to Moses and to Aaron and to all the congregation of the children of Israel, to the wilderness of Paran, to Kadesh, and they brought back word to them and to all the congregation, and showed them the fruit of the land.
+
+27 And they told him and said, “We came to the land to which you sent us, and it also flows with milk and honey, and this is its fruit.
+
+28 But the people who dwell in the land are strong, and the cities are fortified, very large; and we also saw the offspring of Anak there.
+
+29 Amalek dwells in the land of the Negev, and the Hittite and the Jebusite and the Amorite dwell in the hill country, and the Canaanite dwells by the sea and beside the Jordan.”
+
+30 And Caleb stilled the people toward Moses and said, “We shall surely go up and possess it, for we are surely able to overcome it.”
+
+31 But the men who went up with him said, “We are not able to go up against the people, for he is stronger than we.”
+
+32 And they brought out a report of the land which they had explored to the children of Israel, saying, “The land through which we passed to explore it is a land that eats its inhabitants, and all the people whom we saw in its midst are men of great stature.
+
+33 And there we saw the Nephilim, the sons of Anak, from the Nephilim; and we were in our own eyes as grasshoppers, and so we were in their eyes.”
+
+Numbers 14
+
+1 And all the congregation lifted up and gave their voice, and the people wept that night.
+
+2 And all the children of Israel murmured against Moses and against Aaron, and the whole congregation said to them, “Would that we had died in the land of Egypt, or in this wilderness would that we had died!
+
+3 And why is Yahweh bringing us to this land, to fall by the sword? Our wives and our little ones will be prey. Is it not better for us to return to Egypt?”
+
+4 And they said, a man to his brother, “Let us appoint a head, and let us return to Egypt.”
+
+5 And Moses and Aaron fell on their faces before all the assembly of the congregation of the children of Israel.
+
+6 And Joshua son of Nun and Caleb son of Jephunneh, of those who explored the land, tore their clothes.
+
+7 And they said to all the congregation of the children of Israel, saying, “The land through which we passed to explore it — the land is very, very good.
+
+8 If Yahweh delights in us, he will bring us to this land and give it to us, a land which flows with milk and honey.
+
+9 Only do not rebel against Yahweh, and you, do not fear the people of the land, for they are our bread. Their shadow has turned away from over them, and Yahweh is with us. Do not fear them.”
+
+10 And all the congregation said to stone them with stones. And the glory of Yahweh appeared in the Tent of Meeting to all the children of Israel.
+
+11 And Yahweh said to Moses, “How long will this people despise me? And how long will they not believe in me, for all the signs which I did in their midst?
+
+12 I shall strike him with pestilence and dispossess him, and I shall make you into a nation greater and mightier than he.”
+
+13 And Moses said to Yahweh, “And Egypt will hear, for you brought up this people in your strength from their midst,
+
+14 and they will say to the inhabitant of this land — they have heard that you, Yahweh, are in the midst of this people, that eye to eye you are seen, you Yahweh, and your cloud stands over them, and in a pillar of cloud you go before them by day, and in a pillar of fire by night —
+
+15 and you put this people to death as one man, then the nations who have heard your fame will say, saying,
+
+16 ‘From Yahweh's inability to bring this people into the land which he swore to them, he slaughtered them in the wilderness.’
+
+17 And now, let the strength of the Lord be great, please, as you have spoken, saying,
+
+18 ‘Yahweh is slow of anger and great in kindness, bearing sin and transgression, and he will by no means clear the guilty, visiting the sin of the fathers on the children, on the third and on the fourth generation.’
+
+19 Pardon, please, the sin of this people according to the greatness of your kindness, and as you have borne with this people from Egypt until now.”
+
+20 And Yahweh said, “I have pardoned, according to your word.
+
+21 But indeed, as I live, the glory of Yahweh will fill all the earth:
+
+22 for all the men who see my glory and my signs which I did in Egypt and in the wilderness, and test me these ten times and do not listen to my voice,
+
+23 they shall not see the land which I swore to their fathers, and all who despise me shall not see it.
+
+24 But my slave Caleb, because there was another spirit with him and he followed fully after me, I will bring him into the land to which he came, and his offspring will possess it.
+
+25 And the Amalekite and the Canaanite dwell in the valley. Tomorrow turn and journey for yourselves into the wilderness by the way of the Sea of Reeds.”
+
+26 And Yahweh spoke to Moses and to Aaron, saying,
+
+27 “How long for this evil congregation, who are causing complaint against me? The complaints of the children of Israel, which they complain against me, I have heard.
+
+28 Say to them, ‘As I live, declares Yahweh, surely as you have spoken in my ears, so I will do to you.
+
+29 In this wilderness your corpses will fall, and all your counted ones, by all your number, from twenty years old and upward, who complained against me,
+
+30 you shall not come into the land concerning which I lifted my hand to make you dwell in it, except Caleb son of Jephunneh and Joshua son of Nun.
+
+31 And your little ones, of whom you said they would be prey, I will bring them in, and they will know the land which you rejected.
+
+32 And you, your corpses will fall in this wilderness.
+
+33 And your children will be shepherds in the wilderness forty years, and will bear your strayings, until your corpses are finished in the wilderness.
+
+34 By the number of the days in which you explored the land, forty days, a day for a year, a day for a year, you will bear your sins forty years, and you will know my opposition.
+
+35 I, Yahweh, have spoken: surely this I will do to all this evil congregation who are assembled against me. In this wilderness they will be finished, and there they will die.”
+
+36 And the men whom Moses sent to explore the land returned and made all the congregation complain against him, to bring out a report against the land;
+
+37 and those men who brought out an evil report of the land died by the plague before Yahweh.
+
+38 And Joshua son of Nun and Caleb son of Jephunneh lived, of those men who went to explore the land.
+
+39 And Moses spoke these words to all the children of Israel, and the people mourned greatly.
+
+40 And they rose early in the morning and went up to the top of the hill country, saying, “Here we are, and we will go up to the place of which Yahweh spoke, for we have sinned.”
+
+41 And Moses said, “Why is this — you are transgressing the mouth of Yahweh? And it will not succeed.
+
+42 Do not go up, for Yahweh is not in your midst, and you will not be struck down before your enemies.
+
+43 For the Amalekite and the Canaanite are there before you, and you will fall by the sword, for on this account you have turned back from after Yahweh, and Yahweh will not be with you.”
+
+44 And they presumed to go up to the top of the hill country, and the ark of the covenant of Yahweh and Moses did not move from the midst of the camp.
+
+45 And the Amalekite and the Canaanite who dwelt in that hill country came down and struck them and crushed them as far as Hormah.
+
+Numbers 15
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Speak to the children of Israel and say to them, ‘When you come into the land of your dwellings, which I am giving to you,
+
+3 and you make a fire offering to Yahweh, a burnt offering or a sacrifice, to make special a vow, or in freewill, or at your appointed times, to make a soothing aroma to Yahweh, from the herd or from the flock,
+
+4 then the one who brings his offering to Yahweh shall bring a grain offering of fine flour, a tenth, mixed with a quarter of a hin of oil.
+
+5 And wine for a drink offering, a quarter of a hin, you shall make with the burnt offering or with the sacrifice, for the one lamb.
+
+6 Or for a ram, you shall make a grain offering of fine flour, two tenths, mixed with oil, a third of a hin,
+
+7 and wine for the drink offering, a third of a hin, you shall bring, a soothing aroma to Yahweh.
+
+8 And when you make a son of the herd a burnt offering or a sacrifice, to make special a vow, or peace offerings to Yahweh,
+
+9 then he shall bring with the son of the herd a grain offering of fine flour, three tenths, mixed with oil, half a hin,
+
+10 and wine you shall bring for a drink offering, half a hin, a fire offering, a soothing aroma to Yahweh.
+
+11 So it shall be done for the one ox, or for the one ram, or for one of the flock, among the sheep or among the goats.
+
+12 By the number that you make, so you shall do for each one, by their number.
+
+13 Every native shall do these things in this way, to bring a fire offering, a soothing aroma to Yahweh.
+
+14 And when a sojourner sojourns with you, or whoever is in your midst, throughout your generations, and makes a fire offering, a soothing aroma to Yahweh, as you do, so he shall do.
+
+15 The assembly: one statute for you and for the sojourner who sojourns, a statute forever throughout your generations; as you are, so the sojourner shall be before Yahweh.
+
+16 One law and one ordinance shall be for you and for the sojourner who sojourns with you.’ ”
+
+17 And Yahweh spoke to Moses, saying,
+
+18 “Speak to the children of Israel and say to them, ‘When you come into the land to which I am bringing you there,
+
+19 then it shall be, when you eat from the bread of the land, you shall lift up a contribution to Yahweh.
+
+20 The first of your dough, a cake, you shall lift up as a contribution; as the contribution of the threshing floor, so you shall lift it up.
+
+21 From the first of your dough you shall give to Yahweh a contribution throughout your generations.’
+
+22 “And when you err and do not do all these commandments which Yahweh spoke to Moses —
+
+23 all that Yahweh commanded you by the hand of Moses, from the day Yahweh commanded and onward, throughout your generations —
+
+24 then it shall be, if it was done in error, away from the eyes of the congregation, all the congregation shall make one bull, a son of the herd, for a burnt offering, for a soothing aroma to Yahweh, and its grain offering and its drink offering according to the ordinance, and one male goat for a sin offering.
+
+25 And the priest shall make atonement for all the congregation of the children of Israel, and it shall be forgiven them, for it is an error, and they have brought their offering, a fire offering to Yahweh, and their sin offering before Yahweh, for their error.
+
+26 And it shall be forgiven all the congregation of the children of Israel and the sojourner who sojourns in their midst, for for all the people it was in error.
+
+27 “And if one person sins in error, she shall bring a female goat, a daughter of her year, for a sin offering.
+
+28 And the priest shall make atonement for the person who errs, when he sins in error before Yahweh, to make atonement for him, and it shall be forgiven him.
+
+29 The native among the children of Israel and the sojourner who sojourns in their midst — one law shall be for you, for the one who acts in error.
+
+30 “But the person who acts with a high hand, from the native and from the sojourner, he blasphemes Yahweh, and that person shall be cut off from the midst of her people.
+
+31 For he has despised the word of Yahweh and broken his commandment; that person shall surely be cut off; her sin is on her.’ ”
+
+32 And the children of Israel were in the wilderness, and they found a man gathering wood on the Sabbath day.
+
+33 And those who found him gathering wood brought him to Moses and to Aaron and to all the congregation.
+
+34 And they put him in custody, for it had not been made clear what should be done to him.
+
+35 And Yahweh said to Moses, “The man shall surely be put to death. All the congregation shall stone him with stones outside the camp.”
+
+36 And all the congregation brought him out outside the camp and stoned him with stones, and he died, as Yahweh commanded Moses.
+
+37 And Yahweh said to Moses, saying,
+
+38 “Speak to the children of Israel and say to them, ‘And they shall make for themselves a fringe on the corners of their garments throughout their generations, and they shall put on the fringe of the corner a cord of blue.
+
+39 And it shall be for you as a fringe, and you shall see it and remember all the commandments of Yahweh and do them, and you shall not explore after your heart and after your eyes, after which you stray in unfaithfulness.
+
+40 So that you remember and do all my commandments, and are holy to your God.
+
+41 I am Yahweh your God, who brought you out of the land of Egypt to be God to you. I am Yahweh your God.’ ”
+
+Numbers 16
+
+1 And Korah son of Izhar son of Kohath son of Levi took — and Dathan and Abiram sons of Eliab, and On son of Peleth, sons of Reuben —
+
+2 and they rose before Moses, and men from the children of Israel, two hundred and fifty, princes of the congregation, summoned ones of the assembly, men of name.
+
+3 And they assembled against Moses and against Aaron and said to them, “It is too much for you, for all the congregation, all of them, are holy, and Yahweh is in their midst. And why do you lift yourselves up over the assembly of Yahweh?”
+
+4 And Moses heard and fell on his face.
+
+5 And he spoke to Korah and to all his company, saying, “In the morning Yahweh will make known who is his and who is holy, and will bring him near to himself; and the one whom he chooses, he will bring near to himself.
+
+6 This do: take for yourselves censers, Korah and all his company,
+
+7 and put fire in them and put incense on them before Yahweh tomorrow, and it shall be that the man whom Yahweh chooses, he is the holy one. It is too much for you, sons of Levi!”
+
+8 And Moses said to Korah, “Hear, please, sons of Levi.
+
+9 Is it too little for you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do the service of the tabernacle of Yahweh and to stand before the congregation to serve them,
+
+10 and he has brought you near, and all your brothers the sons of Levi with you — and you seek the priesthood also?
+
+11 Therefore you and all your company are the ones assembled against Yahweh. And Aaron, what is he, that you murmur against him?”
+
+12 And Moses sent to call Dathan and Abiram, the sons of Eliab, and they said, “We will not come up.
+
+13 Is it too little that you brought us up from a land flowing with milk and honey to put us to death in the wilderness, that you also surely make yourself a ruler over us?
+
+14 Moreover, you have not brought us into a land flowing with milk and honey and given us an inheritance of field and vineyard. Will you gouge out the eyes of these men? We will not come up.”
+
+15 And Moses was very angry and said to Yahweh, “Do not turn to their grain offering. I have not taken one donkey from them, and I have not harmed one of them.”
+
+16 And Moses said to Korah, “You and all your company, be before Yahweh — you and they and Aaron — tomorrow.
+
+17 And take, each man his censer, and put incense on them and bring near before Yahweh, each man his censer, two hundred and fifty censers, and you and Aaron, each man his censer.”
+
+18 And they took, each man his censer, and put fire on them and put incense on them, and they stood at the entrance of the Tent of Meeting, and Moses and Aaron.
+
+19 And Korah assembled all the congregation against them at the entrance of the Tent of Meeting, and the glory of Yahweh appeared to all the congregation.
+
+20 And Yahweh spoke to Moses and to Aaron, saying,
+
+21 “Separate yourselves from the midst of this congregation, and I will finish them in a moment.”
+
+22 And they fell on their faces and said, “God, God of the spirits of all flesh — will one man sin, and will you be angry with all the congregation?”
+
+23 And Yahweh spoke to Moses, saying,
+
+24 “Speak to the congregation, saying, ‘Go up from around the dwelling of Korah, Dathan, and Abiram.’ ”
+
+25 And Moses rose and went to Dathan and Abiram, and the elders of Israel went after him.
+
+26 And he spoke to the congregation, saying, “Turn aside, please, from the tents of these wicked men, and do not touch anything that is theirs, lest you be swept away in all their sins.”
+
+27 And they went up from the dwelling of Korah, Dathan, and Abiram, from all around, and Dathan and Abiram came out, standing at the entrance of their tents, and their wives and their sons and their little ones.
+
+28 And Moses said, “By this you will know that Yahweh sent me to do all these works, for it is not from my heart.
+
+29 If these die as the death of all mankind, and the visitation of all mankind is visited on them, Yahweh has not sent me.
+
+30 But if Yahweh creates a creation, and the ground opens its mouth and swallows them and all that is theirs, and they go down alive to Sheol, then you will know that these men have despised Yahweh.”
+
+31 And it was, as he finished speaking all these words, the ground that was under them split.
+
+32 And the earth opened its mouth and swallowed them and their households, and all the men who were Korah's, and all the property.
+
+33 And they went down, they and all that was theirs, alive to Sheol, and the earth covered over them, and they perished from the midst of the assembly.
+
+34 And all Israel who were around them fled at their voice, for they said, “Lest the earth swallow us.”
+
+35 And fire came out from Yahweh and consumed the two hundred and fifty men who brought the incense near.
+
+36 And Yahweh spoke to Moses, saying,
+
+37 “Say to Eleazar son of Aaron the priest, and he shall lift up the censers from among the burning, and scatter the fire far away, for they have become holy —
+
+38 the censers of these sinners at the cost of their lives — and they shall make them beaten plates, a covering for the altar, for they brought them near before Yahweh and they became holy, and they shall be a sign to the children of Israel.”
+
+39 And Eleazar the priest took the bronze censers which those who were burned had brought near, and they beat them out as a covering for the altar,
+
+40 a memorial to the children of Israel, so that no stranger who is not of the offspring of Aaron shall come near to burn incense before Yahweh, and shall not be as Korah and as his company, as Yahweh spoke by the hand of Moses to him.
+
+41 And all the congregation of the children of Israel murmured on the next day against Moses and against Aaron, saying, “You have put to death the people of Yahweh.”
+
+42 And it was, when the congregation assembled against Moses and against Aaron, they turned toward the Tent of Meeting, and see, the cloud had covered it, and the glory of Yahweh appeared.
+
+43 And Moses and Aaron came to the front of the Tent of Meeting.
+
+44 And Yahweh spoke to Moses, saying,
+
+45 “Lift yourselves up from the midst of this congregation, and I will finish them in a moment.” And they fell on their faces.
+
+46 And Moses said to Aaron, “Take the censer and put fire on it from the altar and put incense, and go quickly to the congregation and make atonement for them, for the wrath has gone out from before Yahweh; the plague has begun.”
+
+47 And Aaron took, as Moses had spoken, and ran into the midst of the assembly, and see, the plague had begun among the people, and he put the incense and made atonement for the people.
+
+48 And he stood between the dead and the living, and the plague was restrained.
+
+49 And those who died in the plague were fourteen thousand and seven hundred, besides those who died over the matter of Korah.
+
+50 And Aaron returned to Moses at the entrance of the Tent of Meeting, and the plague had been restrained.
+
+Numbers 17
+
+1 And Yahweh spoke to Moses, saying,
+
+2 "Speak to the children of Israel, and take from them a staff, a staff for a father's house, from all their princes according to their fathers' houses, twelve staffs. You shall write each man's name on his staff.
+
+3 And you shall write Aaron's name on the staff of Levi, for there is one staff for the head of their fathers' house.
+
+4 And you shall lay them in the Tent of Meeting before the Testimony, where I meet with you.
+
+5 And it shall be that the man whom I choose, his staff shall sprout, and I shall make the complaints of the children of Israel, which they complain against you, cease from upon me."
+
+6 And Moses spoke to the children of Israel, and all their princes gave to him a staff for each prince, a staff for each prince, according to their fathers' houses, twelve staffs, and the staff of Aaron was among their staffs.
+
+7 And Moses laid the staffs before Yahweh in the Tent of the Testimony.
+
+8 And it was on the next day that Moses came to the Tent of the Testimony, and behold, the staff of Aaron for the house of Levi had sprouted, and it put out a sprout and blossomed with blossoms and ripened almonds.
+
+9 And Moses brought out all the staffs from before Yahweh to all the children of Israel, and they saw, and each man took his staff.
+
+10 And Yahweh said to Moses, "Put back the staff of Aaron before the Testimony, to be kept as a sign for the children of rebellion, and you shall make an end of their complaints from upon me, so that they do not die."
+
+11 And Moses did so; as Yahweh commanded him, so he did.
+
+12 And the children of Israel said to Moses, saying, "Behold, we are dying! We are lost! We are all lost!
+
+13 Everyone who comes near, who comes near to the tabernacle of Yahweh, shall die. Shall we all perish?"
+
+Numbers 18
+
+1 And Yahweh said to Aaron, "You and your sons and your father's house with you shall bear the iniquity of the sanctuary, and you and your sons with you shall bear the iniquity of your priesthood.
+
+2 And also bring near with you your brothers, the tribe of Levi, the tribe of your father, and they shall be joined to you and shall serve you, and you and your sons with you shall be before the Tent of the Testimony.
+
+3 And they shall keep your charge and the charge of all the Tent, but they shall not come near to the vessels of the holy place and to the altar, so that they do not die, neither they nor you.
+
+4 And they shall be joined to you and shall keep the charge of the Tent of Meeting, for all the service of the Tent, and an outsider shall not come near to you.
+
+5 And you shall keep the charge of the holy place and the charge of the altar, so that there is no more wrath upon the children of Israel.
+
+6 And I, behold, I have taken your brothers the Levites from among the children of Israel; to you they are given as a gift to Yahweh, to serve the service of the Tent of Meeting.
+
+7 And you and your sons with you shall keep your priesthood for every matter of the altar and for inside the veil, and you shall serve. I give your priesthood as a service of gift, and the outsider who comes near shall be put to death."
+
+8 And Yahweh spoke to Aaron, "And I, behold, I have given to you the charge of my contributions, for all the holy things of the children of Israel; to you I have given them as a consecrated portion, and to your sons, as a statute forever.
+
+9 This shall be yours from the most holy things, from the fire: all their offering, for all their grain offering and for all their sin offering and for all their guilt offering, which they render to me, shall be most holy for you and for your sons.
+
+10 In the most holy place you shall eat it; every male shall eat it; it shall be holy to you.
+
+11 And this is yours: the contribution of their gift, for all the wave offerings of the children of Israel; to you I have given them, and to your sons and to your daughters with you, as a statute forever. Everyone who is clean in your house shall eat it.
+
+12 All the best of the oil and all the best of the new wine and of the grain, the first of them which they give to Yahweh, to you I have given them.
+
+13 The firstfruits of all that is in their land, which they bring to Yahweh, shall be yours. Everyone who is clean in your house shall eat it.
+
+14 Everything devoted in Israel shall be yours.
+
+15 Everything that opens the womb, of all flesh which they bring near to Yahweh, in man and in animal, shall be yours. But you shall surely redeem the firstborn of man, and the firstborn of the unclean animal you shall redeem.
+
+16 And those of them to be redeemed, from a month old you shall redeem, according to your valuation, five shekels of silver, by the shekel of the sanctuary, which is twenty gerahs.
+
+17 But the firstborn of an ox, or the firstborn of a sheep, or the firstborn of a goat, you shall not redeem; they are holy. You shall dash their blood on the altar, and you shall burn their fat as an offering by fire, for a soothing aroma to Yahweh.
+
+18 And their flesh shall be yours; as the breast of the wave offering and as the right thigh, it shall be yours.
+
+19 All the contributions of the holy things which the children of Israel lift up to Yahweh I have given to you, and to your sons and to your daughters with you, as a statute forever. It is a covenant of salt forever before Yahweh, for you and for your offspring with you."
+
+20 And Yahweh said to Aaron, "In their land you shall have no inheritance, and you shall have no portion among them. I am your portion and your inheritance among the children of Israel.
+
+21 And to the children of Levi, behold, I have given all the tithe in Israel as an inheritance, in exchange for their service which they serve, the service of the Tent of Meeting.
+
+22 And the children of Israel shall no more come near to the Tent of Meeting, to bear sin and die.
+
+23 And the Levite himself shall serve the service of the Tent of Meeting, and they shall bear their iniquity. It is a statute forever throughout your generations, and among the children of Israel they shall have no inheritance.
+
+24 For the tithe of the children of Israel, which they lift up to Yahweh as a contribution, I have given to the Levites as an inheritance. Therefore I have said to them, 'Among the children of Israel they shall have no inheritance.'"
+
+25 And Yahweh spoke to Moses, saying,
+
+26 "And to the Levites you shall speak, and you shall say to them, 'When you take from the children of Israel the tithe which I have given to you from them as your inheritance, then you shall lift up from it a contribution to Yahweh, a tithe from the tithe.
+
+27 And your contribution shall be reckoned to you as the grain from the threshing floor and as the fullness from the winepress.
+
+28 So you also shall lift up a contribution to Yahweh from all your tithes which you take from the children of Israel, and you shall give from it Yahweh's contribution to Aaron the priest.
+
+29 From all your gifts you shall lift up the whole of Yahweh's contribution — from all its best part, its holy part taken from it.'
+
+30 And you shall say to them, 'When you have lifted up its best part from it, then it shall be reckoned to the Levites as the produce of the threshing floor and as the produce of the winepress.
+
+31 And you shall eat it in every place, you and your households, for it is wages for you in exchange for your service in the Tent of Meeting.
+
+32 And you shall bear no sin concerning it when you have lifted up its best part from it, and you shall not profane the holy things of the children of Israel, so that you do not die.'"
+
+Numbers 19
+
+1 And Yahweh spoke to Moses and to Aaron, saying,
+
+2 "This is the statute of the teaching which Yahweh has commanded, saying: Speak to the children of Israel, and they shall take to you a red cow without defect, in which there is no defect, upon which no yoke has come.
+
+3 And you shall give her to Eleazar the priest, and he shall bring her out outside the camp, and she shall be slaughtered before him.
+
+4 And Eleazar the priest shall take from her blood with his finger, and shall sprinkle from her blood toward the front of the Tent of Meeting seven times.
+
+5 And he shall burn the cow in his sight; her skin and her flesh and her blood, with her dung, he shall burn.
+
+6 And the priest shall take cedar wood and hyssop and scarlet of worm, and shall cast it into the midst of the burning of the cow.
+
+7 And the priest shall wash his garments and shall bathe his flesh in water, and afterwards he shall come into the camp, and the priest shall be unclean until the evening.
+
+8 And the one who burns her shall wash his garments in water and shall bathe his flesh in water, and shall be unclean until the evening.
+
+9 And a clean man shall gather the ashes of the cow and shall lay them outside the camp in a clean place, and it shall be kept for the congregation of the children of Israel for the water of impurity; it is a sin offering.
+
+10 And the one who gathers the ashes of the cow shall wash his garments and shall be unclean until the evening, and it shall be for the children of Israel and for the sojourner who sojourns among them as a statute forever.
+
+11 The one who touches a dead person, any human life, shall be unclean seven days.
+
+12 He shall purify himself with it on the third day, and on the seventh day he shall be clean. And if he does not purify himself on the third day and on the seventh day, he shall not be clean.
+
+13 Everyone who touches a dead person, the life of the man who has died, and does not purify himself, has defiled the tabernacle of Yahweh, and that person shall be cut off from Israel, because the water of impurity was not dashed on him; he shall be unclean; his uncleanness is still on him.
+
+14 This is the teaching when a man dies in a tent: everyone who comes into the tent and everything that is in the tent shall be unclean seven days.
+
+15 And every open vessel on which there is no tied covering is unclean.
+
+16 And everyone who in the open field touches one slain by the sword, or a dead person, or a bone of a man, or a grave, shall be unclean seven days.
+
+17 And for the unclean they shall take from the dust of the burning of the sin offering, and he shall put on it living water in a vessel.
+
+18 And a clean man shall take hyssop and dip it in the water and sprinkle on the tent and on all the vessels and on the persons who were there, and on the one who touched the bone, or the slain, or the dead, or the grave.
+
+19 And the clean one shall sprinkle on the unclean on the third day and on the seventh day, and he shall purify him on the seventh day, and he shall wash his garments and bathe in water and shall be clean in the evening.
+
+20 And a man who is unclean and does not purify himself, that person shall be cut off from the midst of the assembly, because he has defiled the sanctuary of Yahweh; the water of impurity was not dashed on him; he is unclean.
+
+21 And it shall be for them as a statute forever, and the one who sprinkles the water of impurity shall wash his garments, and the one who touches the water of impurity shall be unclean until the evening.
+
+22 And everything that the unclean person touches shall be unclean, and the person who touches it shall be unclean until the evening."
+
+Numbers 20
+
+1 And the children of Israel, the whole congregation, came to the wilderness of Zin in the first month, and the people stayed in Kadesh, and Miriam died there and was buried there.
+
+2 And there was no water for the congregation, and they assembled against Moses and against Aaron.
+
+3 And the people quarrelled with Moses, and they said, saying, "Would that we had perished when our brothers perished before Yahweh!
+
+4 And why have you brought Yahweh's assembly into this wilderness, to die there, we and our livestock?
+
+5 And why have you brought us up from Egypt to bring us to this evil place? It is not a place of seed, or fig, or vine, or pomegranate, and there is no water to drink."
+
+6 And Moses and Aaron came from before the assembly to the entrance of the Tent of Meeting and fell on their faces, and the glory of Yahweh appeared to them.
+
+7 And Yahweh spoke to Moses, saying,
+
+8 "Take the staff, and assemble the congregation, you and Aaron your brother, and you shall speak to the rock before their eyes, and it shall give its water, and you shall bring out water for them from the rock, and you shall give the congregation and their livestock to drink."
+
+9 And Moses took the staff from before Yahweh, as he commanded him.
+
+10 And Moses and Aaron assembled the assembly before the rock, and he said to them, "Hear now, you rebels! Shall we bring out water for you from this rock?"
+
+11 And Moses lifted his hand and struck the rock with his staff twice, and much water came out, and the congregation drank, and their livestock.
+
+12 And Yahweh said to Moses and to Aaron, "Because you did not believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given to them."
+
+13 These are the waters of Meribah, where the children of Israel quarrelled with Yahweh, and he was sanctified among them.
+
+14 And Moses sent messengers from Kadesh to the king of Edom: "Thus says your brother Israel: You know all the hardship that has found us;
+
+15 and our fathers went down to Egypt, and we lived in Egypt many days, and Egypt did evil to us and to our fathers.
+
+16 And we cried to Yahweh, and he heard our voice, and he sent a messenger and brought us out from Egypt. And behold, we are in Kadesh, a city at the edge of your border.
+
+17 Let us pass, please, through your land. We shall not pass through field or vineyard, and we shall not drink water from a well. We shall go by the king's highway; we shall not turn to the right or to the left, until we have passed your border."
+
+18 And Edom said to him, "You shall not pass through me, lest I come out to meet you with the sword."
+
+19 And the children of Israel said to him, "We shall go up by the highway, and if we drink your water, I and my livestock, then I shall give its price. Only, there is nothing; let me pass through on my feet."
+
+20 And he said, "You shall not pass through." And Edom came out to meet him with a heavy people and with a strong hand.
+
+21 And Edom refused to give Israel passage through his border, and Israel turned away from him.
+
+22 And they journeyed from Kadesh, and the children of Israel, the whole congregation, came to Mount Hor.
+
+23 And Yahweh said to Moses and to Aaron at Mount Hor, on the border of the land of Edom, saying,
+
+24 "Aaron shall be gathered to his people, for he shall not come into the land which I have given to the children of Israel, because you rebelled against my word at the waters of Meribah.
+
+25 Take Aaron and Eleazar his son, and bring them up to Mount Hor,
+
+26 and strip Aaron of his garments and put them on Eleazar his son, and Aaron shall be gathered and shall die there."
+
+27 And Moses did as Yahweh commanded, and they went up to Mount Hor in the eyes of all the congregation.
+
+28 And Moses stripped Aaron of his garments and put them on Eleazar his son, and Aaron died there on the top of the mountain, and Moses and Eleazar came down from the mountain.
+
+29 And all the congregation saw that Aaron had perished, and all the house of Israel wept for Aaron thirty days.
+
+Numbers 21
+
+1 And the Canaanite, the king of Arad, who lived in the South, heard that Israel had come by the way of Atharim, and he fought against Israel, and took some of them captive.
+
+2 Israel vowed a vow to Yahweh, and said, “If you will indeed deliver this people into my hand, then I will utterly destroy their cities.”
+
+3 Yahweh listened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities. The name of the place was called Hormah.
+
+4 They travelled from Mount Hor by the way to the Red Sea, to go around the land of Edom, and the soul of the people grew impatient because of the way.
+
+5 The people spoke against God and against Moses: “Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, and there is no water, and our soul loathes this worthless bread.”
+
+6 Yahweh sent the fiery serpents among the people, and they bit the people, and many people of Israel died.
+
+7 The people came to Moses, and said, “We have sinned, because we have spoken against Yahweh and against you. Pray to Yahweh, that he take away the serpent from us.” Moses prayed for the people.
+
+8 Yahweh said to Moses, “Make a fiery serpent for yourself, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.”
+
+9 Moses made a serpent of bronze, and set it on the pole. It happened that if a serpent had bitten any man, when he looked at the serpent of bronze, he lived.
+
+10 The children of Israel travelled, and encamped in Oboth.
+
+11 They travelled from Oboth, and encamped at Iyeabarim, in the wilderness which is before Moab, toward the sunrise.
+
+12 From there they travelled, and encamped in the valley of Zered.
+
+13 From there they travelled, and encamped on the other side of the Arnon, which is in the wilderness that comes out of the border of the Amorites; for the Arnon is the border of Moab, between Moab and the Amorites.
+
+14 Therefore it is said in the Book of the Wars of Yahweh, “Vaheb in Suphah, and the valleys of the Arnon,
+
+15 and the slope of the valleys that inclines toward the dwelling of Ar, and leans on the border of Moab.”
+
+16 From there they travelled to Beer; that is the well of which Yahweh said to Moses, “Gather the people together, and I will give them water.”
+
+17 Then Israel sang this song: “Spring up, well! Sing to it,
+
+18 the well, which the princes dug, which the nobles of the people dug, with the sceptre, and with their staffs.” From the wilderness they travelled to Mattanah;
+
+19 and from Mattanah to Nahaliel; and from Nahaliel to Bamoth;
+
+20 and from Bamoth to the valley that is in the field of Moab, to the top of Pisgah, which looks down on the desert.
+
+21 Israel sent messengers to Sihon king of the Amorites, saying,
+
+22 “Let me pass through your land. We will not turn away into field or vineyard. We will not drink of the water of the well. We will go by the king’s highway, until we have passed your border.”
+
+23 Sihon would not allow Israel to pass through his border, but Sihon gathered all his people together, and went out against Israel into the wilderness, and came to Jahaz. He fought against Israel.
+
+24 Israel struck him with the edge of the sword, and possessed his land from the Arnon to the Jabbok, even to the children of Ammon; for the border of the children of Ammon was strong.
+
+25 Israel took all these cities. Israel lived in all the cities of the Amorites, in Heshbon, and in all its daughter towns.
+
+26 For Heshbon was the city of Sihon the king of the Amorites, who had fought against the former king of Moab, and taken all his land out of his hand, even to the Arnon.
+
+27 Therefore those who speak in proverbs say, “Come to Heshbon. Let the city of Sihon be built and established;
+
+28 for a fire has gone out of Heshbon, a flame from the city of Sihon. It has devoured Ar of Moab, the lords of the high places of the Arnon.
+
+29 Woe to you, Moab! You are undone, people of Chemosh! He has given his sons as fugitives, and his daughters into captivity, to Sihon king of the Amorites.
+
+30 We have shot at them. Heshbon has perished even to Dibon. We have laid waste even to Nophah, which reaches to Medeba.”
+
+31 Thus Israel lived in the land of the Amorites.
+
+32 Moses sent to spy out Jazer. They took its daughter towns, and drove out the Amorites who were there.
+
+33 They turned and went up by the way of Bashan. Og the king of Bashan went out against them, he and all his people, to battle at Edrei.
+
+34 Yahweh said to Moses, “Do not fear him, for I have delivered him into your hand, with all his people, and his land. You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.”
+
+35 So they struck him, with his sons and all his people, until he had no survivor left; and they possessed his land.
+
+Numbers 22
+
+1 The children of Israel travelled, and encamped in the plains of Moab beyond the Jordan at Jericho.
+
+2 Balak the son of Zippor saw all that Israel had done to the Amorites.
+
+3 Moab was very afraid of the people, because they were many, and Moab was in dread because of the children of Israel.
+
+4 Moab said to the elders of Midian, “Now this assembly will lick up all that is around us, as the ox licks up the grass of the field.” Balak the son of Zippor was king of Moab at that time.
+
+5 He sent messengers to Balaam the son of Beor, to Pethor, which is by the River, to the land of the children of his people, to call him, saying, “See, there is a people who came out of Egypt. See, they cover the surface of the earth, and they are staying opposite me.
+
+6 Please come now, and curse this people for me; for they are too mighty for me. Perhaps I will prevail, that we may strike him, and I shall drive him out of the land; for I know that he whom you bless is blessed, and he whom you curse is cursed.”
+
+7 The elders of Moab and the elders of Midian departed with the rewards of divination in their hand. They came to Balaam, and spoke to him the words of Balak.
+
+8 He said to them, “Lodge here this night, and I will bring you word again, as Yahweh will speak to me.” The princes of Moab stayed with Balaam.
+
+9 God came to Balaam, and said, “Who are these men with you?”
+
+10 Balaam said to God, “Balak the son of Zippor, king of Moab, has sent to me,
+
+11 ‘See, the people that has come out of Egypt covers the surface of the earth. Now, come curse them for me. Perhaps I will be able to fight against them, and will drive them out.’ ”
+
+12 God said to Balaam, “You shall not go with them. You shall not curse the people, for they are blessed.”
+
+13 Balaam rose up in the morning, and said to the princes of Balak, “Go to your land; for Yahweh refuses to permit me to go with you.”
+
+14 The princes of Moab rose up, and they went to Balak, and said, “Balaam refuses to come with us.”
+
+15 Balak again sent princes, more, and more honourable than they.
+
+16 They came to Balaam, and said to him, “Balak the son of Zippor says, ‘Please let nothing hinder you from coming to me,
+
+17 for I will surely honour you very greatly, and whatever you say to me I will do. Please come, and curse this people for me.’ ”
+
+18 Balaam answered the servants of Balak, “If Balak would give me his house full of silver and gold, I cannot go beyond the mouth of Yahweh my God, to do a small thing or a great thing.
+
+19 Now therefore please stay here tonight as well, that I may know what else Yahweh will speak to me.”
+
+20 God came to Balaam at night, and said to him, “If the men have come to call you, rise up, go with them; but only the word which I speak to you, that you shall do.”
+
+21 Balaam rose up in the morning, and saddled his donkey, and went with the princes of Moab.
+
+22 God’s anger burned because he went; and Yahweh’s angel placed himself in the way as an adversary against him. Now he was riding on his donkey, and his two servants were with him.
+
+23 The donkey saw Yahweh’s angel standing in the way, with his sword drawn in his hand; and the donkey turned out of the way, and went into the field. Balaam struck the donkey, to turn her into the way.
+
+24 Then Yahweh’s angel stood in a narrow path between the vineyards, a wall being on this side, and a wall on that side.
+
+25 The donkey saw Yahweh’s angel, and she thrust herself to the wall, and crushed Balaam’s foot against the wall. He struck her again.
+
+26 Yahweh’s angel went further, and stood in a narrow place, where there was no way to turn either to the right hand or to the left.
+
+27 The donkey saw Yahweh’s angel, and she lay down under Balaam. Balaam’s anger burned, and he struck the donkey with his staff.
+
+28 Yahweh opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”
+
+29 Balaam said to the donkey, “Because you have mocked me, I wish there were a sword in my hand, for now I would have killed you.”
+
+30 The donkey said to Balaam, “Am I not your donkey, on which you have ridden all your life long until today? Was I ever in the habit of doing so to you?” He said, “No.”
+
+31 Then Yahweh opened the eyes of Balaam, and he saw Yahweh’s angel standing in the way, with his sword drawn in his hand; and he bowed his head, and fell on his face.
+
+32 Yahweh’s angel said to him, “Why have you struck your donkey these three times? See, I have come out as an adversary, because your way is perverse before me.
+
+33 The donkey saw me, and turned away before me these three times. Unless she had turned away from me, surely now I would have killed you, and saved her alive.”
+
+34 Balaam said to Yahweh’s angel, “I have sinned; for I didn’t know that you stood in the way against me. Now therefore, if it is displeasing in your eyes, I will go back again.”
+
+35 Yahweh’s angel said to Balaam, “Go with the men; but you shall only speak the word that I will speak to you.” So Balaam went with the princes of Balak.
+
+36 When Balak heard that Balaam had come, he went out to meet him to the City of Moab, which is on the border of the Arnon, which is in the utmost part of the border.
+
+37 Balak said to Balaam, “Didn’t I earnestly send for you to summon you? Why didn’t you come to me? Am I not able indeed to promote you to honour?”
+
+38 Balaam said to Balak, “See, I have come to you. Have I now any power at all to speak anything? I will speak the word that God puts in my mouth.”
+
+39 Balaam went with Balak, and they came to Kiriath Huzoth.
+
+40 Balak sacrificed cattle and sheep, and sent to Balaam, and to the princes who were with him.
+
+41 In the morning, Balak took Balaam, and brought him up into the high places of Baal; and he saw from there part of the people.
+
+Numbers 23
+
+1 Balaam said to Balak, “Build here seven altars for me, and prepare here seven bulls and seven rams for me.”
+
+2 Balak did as Balaam had spoken; and Balak and Balaam offered a bull and a ram on the altar.
+
+3 Balaam said to Balak, “Stand by your burnt offering, and I will go. Perhaps Yahweh will come to meet me. Whatever he shows me I will tell you.” He went to a bare height.
+
+4 God met Balaam, and he said to him, “I have prepared the seven altars, and I have offered up a bull and a ram on the altar.”
+
+5 Yahweh put a word in Balaam’s mouth, and said, “Return to Balak, and thus you shall speak.”
+
+6 He returned to him, and see, he was standing by his burnt offering, he, and all the princes of Moab.
+
+7 He took up his oracle, and said, “From Aram has Balak brought me, the king of Moab from the mountains of the East. Come, curse Jacob for me. Come, defy Israel.
+
+8 How shall I curse whom God has not cursed? How shall I defy whom Yahweh has not defied?
+
+9 For from the top of the rocks I see him. From the hills I see him. See, it is a people that dwells alone, and shall not be reckoned among the nations.
+
+10 Who can count the dust of Jacob, or number the fourth part of Israel? Let me die the death of the righteous! Let my last end be like his!”
+
+11 Balak said to Balaam, “What have you done to me? I took you to curse my enemies, and see, you have surely blessed them.”
+
+12 He answered and said, “Must I not take heed to speak that which Yahweh puts in my mouth?”
+
+13 Balak said to him, “Please come with me to another place, where you may see them. You will see just part of them, and will not see them all. Curse them from there for me.”
+
+14 He took him into the field of Zophim, to the top of Pisgah, and built seven altars, and offered up a bull and a ram on the altar.
+
+15 He said to Balak, “Stand here by your burnt offering, while I meet over there.”
+
+16 Yahweh met Balaam, and put a word in his mouth, and said, “Return to Balak, and say this.”
+
+17 He came to him, and see, he was standing by his burnt offering, and the princes of Moab with him. Balak said to him, “What has Yahweh spoken?”
+
+18 He took up his oracle, and said, “Rise up, Balak, and hear! Listen to me, you son of Zippor.
+
+19 God is not a man, that he should lie, nor the son of man, that he should change his mind. Has he said, and shall he not do it? Or has he spoken, and shall he not make it good?
+
+20 See, I have received to bless. He has blessed, and I cannot reverse it.
+
+21 He has not seen iniquity in Jacob, and he has not seen trouble in Israel. Yahweh his God is with him. The shout of a king is among them.
+
+22 God brings them out of Egypt. He is for them like the lofty horns of the wild ox.
+
+23 Surely there is no enchantment with Jacob; neither is there any divination with Israel. Now it will be said of Jacob and of Israel, ‘What has God done!’
+
+24 See, a people rises up as a lioness. As a lion he lifts himself up. He shall not lie down until he eats of the prey, and drinks the blood of the slain.”
+
+25 Balak said to Balaam, “Neither curse them at all, nor bless them at all.”
+
+26 But Balaam answered Balak, “Didn’t I tell you, saying, ‘All that Yahweh speaks, that I must do’?”
+
+27 Balak said to Balaam, “Come now, I will take you to another place; perhaps it will please God that you may curse them for me from there.”
+
+28 Balak took Balaam to the top of Peor, that looks down on the desert.
+
+29 Balaam said to Balak, “Build seven altars for me here, and prepare seven bulls and seven rams for me here.”
+
+30 Balak did as Balaam had said, and offered up a bull and a ram on the altar.
+
+Numbers 24
+
+1 When Balaam saw that it pleased Yahweh to bless Israel, he didn’t go, as at the other times, to seek omens, but he set his face toward the wilderness.
+
+2 Balaam lifted up his eyes, and he saw Israel dwelling according to their tribes; and the Spirit of God came on him.
+
+3 He took up his oracle, and said, “Balaam the son of Beor says, the man whose eye is open says;
+
+4 he says, who hears the words of God, who sees the vision of the Almighty, falling down, and having his eyes open:
+
+5 How good are your tents, Jacob, and your dwellings, Israel!
+
+6 As valleys they are spread out, as gardens by the riverside, as aloes which Yahweh has planted, as cedar trees beside the waters.
+
+7 Water shall flow from his buckets. His offspring shall be in many waters. His king shall be higher than Agag. His kingdom shall be exalted.
+
+8 God brings him out of Egypt. He is for him like the lofty horns of the wild ox. He shall consume the nations his adversaries, shall gnaw their bones, and strike them through with his arrows.
+
+9 He couched, he lay down as a lion, as a lioness; who will rouse him up? Everyone who blesses you is blessed. Everyone who curses you is cursed.”
+
+10 Balak’s anger burned against Balaam, and he struck his hands together. Balak said to Balaam, “I called you to curse my enemies, and, see, you have surely blessed them these three times.
+
+11 Therefore, flee to your place, now! I said I would surely honour you; but, see, Yahweh has kept you back from honour.”
+
+12 Balaam said to Balak, “Didn’t I also tell your messengers whom you sent to me, saying,
+
+13 ‘If Balak would give me his house full of silver and gold, I can’t go beyond the mouth of Yahweh, to do either good or bad from my own mind. I will say what Yahweh says’?
+
+14 Now, see, I go to my people. Come, I will inform you what this people will do to your people in the end of days.”
+
+15 He took up his oracle, and said, “Balaam the son of Beor says, the man whose eye is open says;
+
+16 he says, who hears the words of God, knows the knowledge of the Most High, and who sees the vision of the Almighty, falling down, and having his eyes open:
+
+17 I see him, but not now. I see him, but not near. A star shall come out of Jacob. A sceptre shall rise out of Israel, and shall strike through the corners of Moab, and break down all the sons of Seth.
+
+18 Edom shall be a possession. Seir, his enemy, also shall be a possession, while Israel does valiantly.
+
+19 Out of Jacob shall one have dominion, and shall destroy the remnant from the city.”
+
+20 He looked at Amalek, and took up his oracle, and said, “Amalek was the first of the nations, but his end shall be destruction.”
+
+21 He looked at the Kenite, and took up his oracle, and said, “Your dwelling place is strong. Your nest is set in the rock.
+
+22 Nevertheless Kain shall be wasted. How long until Asshur carries you away captive?”
+
+23 He took up his oracle, and said, “Alas, who will live when God does this?
+
+24 But ships shall come from the coast of Kittim. They shall afflict Asshur, and shall afflict Eber. He also shall come to destruction.”
+
+25 Balaam rose up, and went and returned to his place; and Balak also went his way.
+
+Numbers 25
+
+1 Israel stayed in Shittim, and the people began to commit harlotry with the daughters of Moab.
+
+2 And they called the people to the sacrifices of their gods, and the people ate and bowed down to their gods.
+
+3 And Israel joined himself to Baal Peor, and Yahweh's anger burned against Israel.
+
+4 And Yahweh said to Moses, “Take all the heads of the people, and hang them up to Yahweh before the sun, so that the burning of Yahweh's anger may turn away from Israel.”
+
+5 And Moses said to the judges of Israel, “Kill, each man, his men who have joined themselves to Baal Peor.”
+
+6 And behold, a man of the children of Israel came and brought the Midianite woman near to his brothers, before the eyes of Moses and before the eyes of all the congregation of the children of Israel, while they were weeping at the entrance of the Tent of Meeting.
+
+7 And Phinehas, the son of Eleazar, the son of Aaron the priest, saw it, and he rose from the midst of the congregation and took a spear in his hand.
+
+8 And he went after the man of Israel into the chamber, and pierced both of them through — the man of Israel, and the woman through her belly. And the plague was restrained from the children of Israel.
+
+9 And those who died in the plague were twenty-four thousand.
+
+10 And Yahweh spoke to Moses, saying,
+
+11 “Phinehas, the son of Eleazar, the son of Aaron the priest, has turned back my wrath from the children of Israel, in that he was jealous with my jealousy among them, and I did not consume the children of Israel in my jealousy.
+
+12 Therefore say: Behold, I give him my covenant of peace.
+
+13 And it shall be to him and to his offspring after him a covenant of everlasting priesthood, because he was jealous for his God and made atonement for the children of Israel.”
+
+14 And the name of the man of Israel who was struck, who was struck with the Midianite woman, was Zimri, the son of Salu, a prince of a fathers' house among the Simeonites.
+
+15 And the name of the woman who was struck, the Midianite woman, was Cozbi, the daughter of Zur; he was head of the peoples of a fathers' house in Midian.
+
+16 And Yahweh spoke to Moses, saying,
+
+17 “Be hostile to the Midianites, and strike them,
+
+18 for they are hostile to you with their wiles, with which they beguiled you in the matter of Peor and in the matter of Cozbi, the daughter of a prince of Midian, their sister, who was struck on the day of the plague in the matter of Peor.”
+
+Numbers 26
+
+1 And it was after the plague, and Yahweh said to Moses and to Eleazar the son of Aaron the priest, saying,
+
+2 “Take the sum of all the congregation of the children of Israel, from twenty years old and upward, by their fathers' houses, all who go out to the army in Israel.”
+
+3 And Moses and Eleazar the priest spoke with them in the plains of Moab by the Jordan at Jericho, saying,
+
+4 “From twenty years old and upward, as Yahweh commanded Moses and the children of Israel who came out of the land of Egypt.”
+
+5 Reuben, the firstborn of Israel; the sons of Reuben: of Hanoch, the family of the Hanochites; of Pallu, the family of the Palluites;
+
+6 of Hezron, the family of the Hezronites; of Carmi, the family of the Carmites.
+
+7 These are the families of the Reubenites; and those who were counted of them were forty-three thousand seven hundred thirty.
+
+8 And the sons of Pallu: Eliab.
+
+9 And the sons of Eliab: Nemuel, and Dathan, and Abiram. This is that Dathan and Abiram, the called ones of the congregation, who strove against Moses and against Aaron in the company of Korah, when they strove against Yahweh,
+
+10 and the earth opened its mouth and swallowed them, and Korah, when the company died, when the fire ate two hundred and fifty men, and they became a sign.
+
+11 And the sons of Korah did not die.
+
+12 The sons of Simeon after their families: of Nemuel, the family of the Nemuelites; of Jamin, the family of the Jaminites; of Jachin, the family of the Jachinites;
+
+13 of Zerah, the family of the Zerahites; of Shaul, the family of the Shaulites.
+
+14 These are the families of the Simeonites, twenty-two thousand two hundred.
+
+15 The sons of Gad after their families: of Zephon, the family of the Zephonites; of Haggi, the family of the Haggites; of Shuni, the family of the Shunites;
+
+16 of Ozni, the family of the Oznites; of Eri, the family of the Erites;
+
+17 of Arod, the family of the Arodites; of Areli, the family of the Arelites.
+
+18 These are the families of the sons of Gad according to those who were counted of them, forty thousand and five hundred.
+
+19 The sons of Judah: Er and Onan. Er and Onan died in the land of Canaan.
+
+20 The sons of Judah after their families were: of Shelah, the family of the Shelanites; of Perez, the family of the Perezites; of Zerah, the family of the Zerahites.
+
+21 The sons of Perez were: of Hezron, the family of the Hezronites; of Hamul, the family of the Hamulites.
+
+22 These are the families of Judah according to those who were counted of them, seventy-six thousand five hundred.
+
+23 The sons of Issachar after their families: of Tola, the family of the Tolaites; of Puvah, the family of the Punites;
+
+24 of Jashub, the family of the Jashubites; of Shimron, the family of the Shimronites.
+
+25 These are the families of Issachar according to those who were counted of them, sixty-four thousand three hundred.
+
+26 The sons of Zebulun after their families: of Sered, the family of the Seredites; of Elon, the family of the Elonites; of Jahleel, the family of the Jahleelites.
+
+27 These are the families of the Zebulunites according to those who were counted of them, sixty thousand five hundred.
+
+28 The sons of Joseph after their families: Manasseh and Ephraim.
+
+29 The sons of Manasseh: of Machir, the family of the Machirites; and Machir became the father of Gilead; of Gilead, the family of the Gileadites.
+
+30 These are the sons of Gilead: of Iezer, the family of the Iezerites; of Helek, the family of the Helekites;
+
+31 and Asriel, the family of the Asrielites; and Shechem, the family of the Shechemites;
+
+32 and Shemida, the family of the Shemidaites; and Hepher, the family of the Hepherites.
+
+33 Zelophehad the son of Hepher had no sons, but daughters: and the names of the daughters of Zelophehad were Mahlah, Noah, Hoglah, Milcah, and Tirzah.
+
+34 These are the families of Manasseh. Those who were counted of them were fifty-two thousand seven hundred.
+
+35 These are the sons of Ephraim after their families: of Shuthelah, the family of the Shuthelahites; of Becher, the family of the Becherites; of Tahan, the family of the Tahanites.
+
+36 These are the sons of Shuthelah: of Eran, the family of the Eranites.
+
+37 These are the families of the sons of Ephraim according to those who were counted of them, thirty-two thousand five hundred. These are the sons of Joseph after their families.
+
+38 The sons of Benjamin after their families: of Bela, the family of the Belaites; of Ashbel, the family of the Ashbelites; of Ahiram, the family of the Ahiramites;
+
+39 of Shephupham, the family of the Shuphamites; of Hupham, the family of the Huphamites.
+
+40 The sons of Bela were Ard and Naaman: the family of the Ardites; and of Naaman, the family of the Naamites.
+
+41 These are the sons of Benjamin after their families; and those who were counted of them were forty-five thousand six hundred.
+
+42 These are the sons of Dan after their families: of Shuham, the family of the Shuhamites. These are the families of Dan after their families.
+
+43 All the families of the Shuhamites, according to those who were counted of them, were sixty-four thousand four hundred.
+
+44 The sons of Asher after their families: of Imnah, the family of the Imnites; of Ishvi, the family of the Ishvites; of Beriah, the family of the Berites.
+
+45 Of the sons of Beriah: of Heber, the family of the Heberites; of Malchiel, the family of the Malchielites.
+
+46 The name of the daughter of Asher was Serah.
+
+47 These are the families of the sons of Asher according to those who were counted of them, fifty-three thousand four hundred.
+
+48 The sons of Naphtali after their families: of Jahzeel, the family of the Jahzeelites; of Guni, the family of the Gunites;
+
+49 of Jezer, the family of the Jezerites; of Shillem, the family of the Shillemites.
+
+50 These are the families of Naphtali according to their families; and those who were counted of them were forty-five thousand four hundred.
+
+51 These are those counted of the children of Israel: six hundred and one thousand, seven hundred and thirty.
+
+52 And Yahweh spoke to Moses, saying,
+
+53 “To these the land shall be divided as an inheritance, according to the number of names.
+
+54 To the many you shall increase their inheritance, and to the few you shall lessen their inheritance; to each man according to those counted of him shall his inheritance be given.
+
+55 Only by lot shall the land be divided; according to the names of the tribes of their fathers they shall inherit.
+
+56 According to the lot its inheritance shall be divided, between the many and the few.”
+
+57 These are those who were counted of the Levites after their families: of Gershon, the family of the Gershonites; of Kohath, the family of the Kohathites; of Merari, the family of the Merarites.
+
+58 These are the families of Levi: the family of the Libnites, the family of the Hebronites, the family of the Mahlites, the family of the Mushites, the family of the Korahites. And Kohath fathered Amram.
+
+59 And the name of Amram's wife was Jochebed, the daughter of Levi, whom one bore to Levi in Egypt; and she bore to Amram Aaron and Moses, and Miriam their sister.
+
+60 And to Aaron were born Nadab and Abihu, Eleazar and Ithamar.
+
+61 And Nadab and Abihu died when they brought near strange fire before Yahweh.
+
+62 And those counted of them were twenty-three thousand, every male from a month old and upward, for they were not counted among the children of Israel, because no inheritance was given to them among the children of Israel.
+
+63 These are those counted by Moses and Eleazar the priest, who counted the children of Israel in the plains of Moab by the Jordan at Jericho.
+
+64 And among these there was no man from those counted by Moses and Aaron the priest, who counted the children of Israel in the wilderness of Sinai,
+
+65 for Yahweh had said of them, “They shall surely die in the wilderness.” And there was not left a man of them, except Caleb the son of Jephunneh and Joshua the son of Nun.
+
+Numbers 27
+
+1 And the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph, came near; and these are the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah.
+
+2 And they stood before Moses, and before Eleazar the priest, and before the princes and all the congregation, at the entrance of the Tent of Meeting, saying,
+
+3 “Our father died in the wilderness, and he was not among the company of those who gathered together against Yahweh in the company of Korah, but he died in his own sin, and he had no sons.
+
+4 Why shall the name of our father be taken away from the midst of his family, because he has no son? Give us a possession among the brothers of our father.”
+
+5 And Moses brought their case near before Yahweh.
+
+6 And Yahweh said to Moses, saying,
+
+7 “Rightly do the daughters of Zelophehad speak. You shall surely give them a possession of inheritance among their father's brothers, and you shall cause the inheritance of their father to pass over to them.
+
+8 And to the children of Israel you shall speak, saying: If a man dies and he has no son, then you shall cause his inheritance to pass over to his daughter.
+
+9 And if he has no daughter, then you shall give his inheritance to his brothers.
+
+10 And if he has no brothers, then you shall give his inheritance to his father's brothers.
+
+11 And if his father has no brothers, then you shall give his inheritance to his kinsman who is near to him from his family, and he shall possess it. And it shall be to the children of Israel a statute of ordinance, as Yahweh commanded Moses.”
+
+12 And Yahweh said to Moses, “Go up to this mountain of Abarim, and see the land that I have given to the children of Israel.
+
+13 And you shall see it, and you also shall be gathered to your people, as Aaron your brother was gathered,
+
+14 because you rebelled against my mouth in the wilderness of Zin, in the strife of the congregation, to make me holy at the waters before their eyes.” These are the waters of Meribah of Kadesh, in the wilderness of Zin.
+
+15 And Moses spoke to Yahweh, saying,
+
+16 “Let Yahweh, the God of the spirits of all flesh, appoint a man over the congregation,
+
+17 who shall go out before them and who shall come in before them, and who shall lead them out and who shall bring them in, so that the congregation of Yahweh shall not be as sheep that have no shepherd.”
+
+18 And Yahweh said to Moses, “Take for yourself Joshua the son of Nun, a man in whom is spirit, and lay your hand on him,
+
+19 and cause him to stand before Eleazar the priest and before all the congregation, and you shall commission him before their eyes.
+
+20 And you shall put some of your splendour on him, so that all the congregation of the children of Israel shall listen.
+
+21 And he shall stand before Eleazar the priest, who shall ask for him by the ordinance of the Urim before Yahweh. At his mouth they shall go out, and at his mouth they shall come in — he, and all the children of Israel with him, and all the congregation.”
+
+22 And Moses did as Yahweh commanded him, and he took Joshua and caused him to stand before Eleazar the priest and before all the congregation.
+
+23 And he laid his hands on him and commissioned him, as Yahweh had spoken by the hand of Moses.
+
+Numbers 28
+
+1 And Yahweh spoke to Moses, saying,
+
+2 “Command the children of Israel, and you shall say to them: My offering, my food for my fire offerings, my soothing aroma — you shall guard to bring near to me at its appointed time.
+
+3 And you shall say to them: This is the fire offering that you shall bring near to Yahweh: lambs a year old, without defect, two for the day, a continual burnt offering.
+
+4 The one lamb you shall offer in the morning, and the second lamb you shall offer between the evenings,
+
+5 and a tenth of an ephah of fine flour for a grain offering, mixed with a fourth of a hin of beaten oil.
+
+6 A continual burnt offering, the one made at Mount Sinai, for a soothing aroma, a fire offering to Yahweh.
+
+7 And its drink offering shall be a fourth of a hin for the one lamb; in the holy place you shall pour out a drink offering of strong drink to Yahweh.
+
+8 And the second lamb you shall offer between the evenings; as the grain offering of the morning and as its drink offering you shall offer it, a fire offering of a soothing aroma to Yahweh.
+
+9 And on the Sabbath day: two lambs a year old, without defect, and two tenths of fine flour for a grain offering mixed with oil, and its drink offering.
+
+10 The burnt offering of a Sabbath on its Sabbath, besides the continual burnt offering and its drink offering.
+
+11 And at the beginnings of your months you shall bring near a burnt offering to Yahweh: two young bulls of the herd, and one ram, seven lambs a year old, without defect,
+
+12 and three tenths of fine flour for a grain offering mixed with oil for the one bull, and two tenths of fine flour for a grain offering mixed with oil for the one ram,
+
+13 and a tenth, a tenth, of fine flour for a grain offering mixed with oil for the one lamb — a burnt offering, a soothing aroma, a fire offering to Yahweh.
+
+14 And their drink offerings: half a hin shall be for the bull, and a third of a hin for the ram, and a fourth of a hin for the lamb, of wine. This is the burnt offering of a month in its month, for the months of the year.
+
+15 And one male goat of the goats for a sin offering to Yahweh; besides the continual burnt offering it shall be offered, and its drink offering.
+
+16 And in the first month, on the fourteenth day of the month, is a Passover to Yahweh.
+
+17 And on the fifteenth day of this month is a feast; seven days unleavened bread shall be eaten.
+
+18 On the first day shall be a holy convocation; all work of service you shall not do.
+
+19 And you shall bring near a fire offering, a burnt offering to Yahweh: two young bulls of the herd, and one ram, and seven lambs a year old; without defect they shall be to you,
+
+20 and their grain offering: fine flour mixed with oil — three tenths for the bull and two tenths for the ram you shall offer,
+
+21 a tenth, a tenth, you shall offer for the one lamb, for the seven lambs,
+
+22 and one male goat for a sin offering, to make atonement for you.
+
+23 Besides the burnt offering of the morning, which is for a continual burnt offering, you shall offer these.
+
+24 Like these you shall offer for the day, seven days — the food of a fire offering, a soothing aroma to Yahweh; besides the continual burnt offering it shall be offered, and its drink offering.
+
+25 And on the seventh day a holy convocation shall be to you; all work of service you shall not do.
+
+26 And on the day of the firstfruits, when you bring near a new grain offering to Yahweh, in your Weeks, a holy convocation shall be to you; all work of service you shall not do.
+
+27 And you shall bring near a burnt offering for a soothing aroma to Yahweh: two young bulls of the herd, one ram, seven lambs a year old,
+
+28 and their grain offering: fine flour mixed with oil — three tenths for the one bull, two tenths for the one ram,
+
+29 a tenth, a tenth, for the one lamb, for the seven lambs,
+
+30 one male goat of the goats, to make atonement for you.
+
+31 Besides the continual burnt offering and its grain offering you shall offer them — without defect they shall be to you — and their drink offerings.
+
+Numbers 29
+
+1 And in the seventh month, on the first day of the month, you shall have a holy convocation. You shall do no work of service. It shall be a day of a trumpet blast for you.
+
+2 And you shall prepare a burnt offering for a soothing aroma to Yahweh: one young bull, one ram, seven lambs a year old without defect,
+
+3 and their grain offering, fine flour mixed with oil: three tenth-parts for the young bull, two tenth-parts for the ram,
+
+4 and one tenth-part for the one lamb, for the seven lambs,
+
+5 and one male goat for a sin offering, to make atonement for you,
+
+6 besides the burnt offering of the new moon and its grain offering, and the continual burnt offering and its grain offering, and their drink offerings, according to their ordinance, for a soothing aroma, an offering made by fire to Yahweh.
+
+7 And on the tenth day of this seventh month you shall have a holy convocation, and you shall afflict yourselves. You shall do no work.
+
+8 And you shall present a burnt offering to Yahweh for a soothing aroma: one young bull, one ram, seven lambs a year old; they shall be without defect for you.
+
+9 And their grain offering, fine flour mixed with oil: three tenth-parts for the young bull, two tenth-parts for the one ram,
+
+10 a tenth-part, a tenth-part, for the one lamb, for the seven lambs,
+
+11 one male goat for a sin offering, besides the sin offering of atonement, and the continual burnt offering, and its grain offering, and their drink offerings.
+
+12 And on the fifteenth day of the seventh month you shall have a holy convocation. You shall do no work of service, and you shall keep a feast to Yahweh seven days.
+
+13 And you shall present a burnt offering, an offering made by fire, for a soothing aroma to Yahweh: thirteen young bulls, two rams, fourteen lambs a year old; they shall be without defect.
+
+14 And their grain offering, fine flour mixed with oil: three tenth-parts for the one young bull, for the thirteen young bulls, two tenth-parts for the one ram, for the two rams,
+
+15 and a tenth-part, a tenth-part, for the one lamb, for the fourteen lambs,
+
+16 and one male goat for a sin offering, besides the continual burnt offering, its grain offering, and its drink offering.
+
+17 And on the second day: twelve young bulls, two rams, fourteen lambs a year old without defect,
+
+18 and their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to the ordinance,
+
+19 and one male goat for a sin offering, besides the continual burnt offering, and its grain offering, and their drink offerings.
+
+20 And on the third day: eleven young bulls, two rams, fourteen lambs a year old without defect,
+
+21 and their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to the ordinance,
+
+22 and one male goat for a sin offering, besides the continual burnt offering, and its grain offering, and its drink offering.
+
+23 And on the fourth day: ten young bulls, two rams, fourteen lambs a year old without defect,
+
+24 their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to the ordinance,
+
+25 and one male goat for a sin offering, besides the continual burnt offering, its grain offering, and its drink offering.
+
+26 And on the fifth day: nine young bulls, two rams, fourteen lambs a year old without defect,
+
+27 and their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to the ordinance,
+
+28 and one male goat for a sin offering, besides the continual burnt offering, and its grain offering, and its drink offering.
+
+29 And on the sixth day: eight young bulls, two rams, fourteen lambs a year old without defect,
+
+30 and their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to the ordinance,
+
+31 and one male goat for a sin offering, besides the continual burnt offering, its grain offering, and its drink offerings.
+
+32 And on the seventh day: seven young bulls, two rams, fourteen lambs a year old without defect,
+
+33 and their grain offering and their drink offerings for the young bulls, for the rams, and for the lambs, according to their number, according to their ordinance,
+
+34 and one male goat for a sin offering, besides the continual burnt offering, its grain offering, and its drink offering.
+
+35 On the eighth day you shall have a solemn assembly. You shall do no work of service.
+
+36 And you shall present a burnt offering, an offering made by fire, for a soothing aroma to Yahweh: one bull, one ram, seven lambs a year old without defect,
+
+37 their grain offering and their drink offerings for the young bull, for the ram, and for the lambs, according to their number, according to the ordinance,
+
+38 and one male goat for a sin offering, besides the continual burnt offering, and its grain offering, and its drink offering.
+
+39 These you shall prepare for Yahweh at your appointed times, besides your vows and your freewill offerings, for your burnt offerings, and for your grain offerings, and for your drink offerings, and for your peace offerings."
+
+40 And Moses told the children of Israel according to all that Yahweh commanded Moses.
+
+Numbers 30
+
+1 Moses spoke to the heads of the tribes of the children of Israel, saying, "This is the thing that Yahweh has commanded.
+
+2 When a man vows a vow to Yahweh, or swears an oath to bind a bond on himself, he shall not break his word. He shall do according to all that goes out of his mouth.
+
+3 And when a woman vows a vow to Yahweh and binds a bond in her father's house, in her youth,
+
+4 and her father hears her vow and her bond with which she has bound herself, and her father keeps silent to her, then all her vows shall stand, and every bond with which she has bound herself shall stand.
+
+5 But if her father forbids her on the day he hears, none of her vows or her bonds with which she has bound herself shall stand. And Yahweh shall forgive her, because her father has forbidden her.
+
+6 And if she does come to be married to a husband, while her vows are on her, or the utterance of her lips with which she has bound herself,
+
+7 and her husband hears it and keeps silent to her on the day he hears it, then her vows shall stand, and her bonds with which she has bound herself shall stand.
+
+8 But if, on the day her husband hears it, he forbids her and makes void her vow that is on her, and the utterance of her lips with which she has bound herself, Yahweh shall forgive her.
+
+9 But the vow of a widow, or of a divorced woman — everything with which she has bound herself shall stand on her.
+
+10 And if she vowed in her husband's house, or bound a bond on herself with an oath,
+
+11 and her husband heard it and kept silent to her and did not forbid her, then all her vows shall stand, and every bond with which she has bound herself shall stand.
+
+12 But if her husband surely makes them void on the day he hears them, then everything that goes out of her lips, concerning her vows or concerning the bond on herself, shall not stand. Her husband has made them void, and Yahweh shall forgive her.
+
+13 Every vow, and every oath of a bond to afflict herself, her husband may let it stand, or her husband may make it void.
+
+14 But if her husband keeps altogether silent to her from day to day, then he lets all her vows stand, or all her bonds that are on her. He has let them stand, because he kept silent to her on the day he heard them.
+
+15 But if he surely makes them void after he has heard them, then he shall bear her guilt."
+
+16 These are the statutes that Yahweh commanded Moses, between a man and his wife, between a father and his daughter, in her youth, in her father's house.
+
+Numbers 31
+
+1 And Yahweh spoke to Moses, saying,
+
+2 "Take vengeance for the children of Israel on the Midianites. Afterward you shall be gathered to your people."
+
+3 Moses spoke to the people, saying, "Arm men from among you for the army, and they shall go against Midian, to give Yahweh's vengeance on Midian.
+
+4 A thousand for a tribe, a thousand for a tribe, for all the tribes of Israel, you shall send to the army."
+
+5 So there were delivered, out of the thousands of Israel, a thousand for every tribe, twelve thousand armed for the army.
+
+6 And Moses sent them, a thousand for every tribe, to the army — them, and Phinehas the son of Eleazar the priest, to the army, with the holy vessels and the trumpets of the blast in his hand.
+
+7 And they warred against Midian, as Yahweh commanded Moses, and they killed every male.
+
+8 And they killed the kings of Midian, besides their slain: Evi, and Rekem, and Zur, and Hur, and Reba, the five kings of Midian. And they killed Balaam the son of Beor with the sword.
+
+9 And the children of Israel took captive the women of Midian and their little ones, and all their cattle, and all their livestock, and all their goods they plundered.
+
+10 And all their cities in their dwelling places, and all their camps, they burned with fire.
+
+11 And they took all the spoil and all the prey, of man and of beast.
+
+12 And they brought the captives, and the prey, and the spoil to Moses, and to Eleazar the priest, and to the congregation of the children of Israel, to the camp, to the plains of Moab, which are by the Jordan at Jericho.
+
+13 And Moses, and Eleazar the priest, and all the princes of the congregation went out to meet them outside the camp.
+
+14 And Moses was angry with the officers of the army, the captains of thousands and the captains of hundreds, who came from the army of the war.
+
+15 And Moses said to them, "Have you kept all the women alive?
+
+16 Behold, these caused the children of Israel, by the word of Balaam, to commit unfaithfulness against Yahweh in the matter of Peor, and the plague was among the congregation of Yahweh.
+
+17 And now, kill every male among the little ones, and kill every woman who has known a man by lying with a male.
+
+18 And all the little ones among the women who have not known lying with a male, keep alive for yourselves.
+
+19 And you, camp outside the camp seven days. Everyone who has killed a person, and everyone who has touched a slain person, shall purify himself on the third day and on the seventh day — you and your captives.
+
+20 And every garment, and every vessel of skin, and everything made of goats' hair, and every vessel of wood, you shall purify."
+
+21 And Eleazar the priest said to the men of the army who went to the war, "This is the statute of the law that Yahweh commanded Moses.
+
+22 Only the gold, and the silver, the bronze, the iron, the tin, and the lead —
+
+23 everything that comes into the fire, you shall make go through the fire, and it shall be clean; only it shall be purified with the water of impurity. And everything that does not come into the fire, you shall make go through the water.
+
+24 And you shall wash your clothes on the seventh day, and you shall be clean, and afterward you shall come into the camp."
+
+25 And Yahweh spoke to Moses, saying,
+
+26 "Take the sum of the prey that was taken, of man and of beast — you, and Eleazar the priest, and the heads of the fathers of the congregation —
+
+27 and divide the prey between those who take hold of the war, who went out to the army, and all the congregation.
+
+28 And you shall levy a tribute for Yahweh from the men of war who went out to the army: one person out of five hundred, from the persons, and from the cattle, and from the donkeys, and from the flock.
+
+29 From their half you shall take it, and you shall give it to Eleazar the priest, as Yahweh's contribution.
+
+30 And from the half of the children of Israel you shall take one taken out of fifty, from the persons, from the cattle, from the donkeys, and from the flock, from all the beasts, and you shall give them to the Levites, who keep the charge of Yahweh's tabernacle."
+
+31 And Moses and Eleazar the priest did as Yahweh commanded Moses.
+
+32 And the prey, the rest of the spoil that the people of the army plundered, was: flock, six hundred and seventy-five thousand,
+
+33 and cattle, seventy-two thousand,
+
+34 and donkeys, sixty-one thousand,
+
+35 and persons, of the women who had not known lying with a male, all the persons were thirty-two thousand.
+
+36 And the half, the portion of those who went out to the army, was in number: of the flock, three hundred and thirty-seven thousand five hundred,
+
+37 and Yahweh's tribute from the flock was six hundred and seventy-five.
+
+38 And the cattle were thirty-six thousand, and their tribute to Yahweh was seventy-two.
+
+39 And the donkeys were thirty thousand five hundred, and their tribute to Yahweh was sixty-one.
+
+40 And the persons were sixteen thousand, and their tribute to Yahweh was thirty-two persons.
+
+41 And Moses gave the tribute, Yahweh's contribution, to Eleazar the priest, as Yahweh commanded Moses.
+
+42 And from the half of the children of Israel, which Moses divided from the men who warred —
+
+43 and the half of the congregation was: of the flock, three hundred and thirty-seven thousand five hundred,
+
+44 and cattle, thirty-six thousand,
+
+45 and donkeys, thirty thousand five hundred,
+
+46 and persons, sixteen thousand —
+
+47 Moses took, from the half of the children of Israel, the one taken out of fifty, from the persons and from the beasts, and gave them to the Levites, who keep the charge of Yahweh's tabernacle, as Yahweh commanded Moses.
+
+48 And the officers who were over the thousands of the army, the captains of thousands and the captains of hundreds, came near to Moses.
+
+49 And they said to Moses, "Your slaves have taken the sum of the men of war who are under our hand, and not a man of us is missing.
+
+50 And we have brought Yahweh's offering, what every man found of a vessel of gold: armlet, and bracelet, signet ring, earring, and pendant, to make atonement for ourselves before Yahweh."
+
+51 And Moses and Eleazar the priest took the gold from them, every worked vessel.
+
+52 And all the gold of the contribution that they lifted up to Yahweh was sixteen thousand seven hundred and fifty shekels, from the captains of thousands and from the captains of hundreds.
+
+53 The men of the army had plundered, every man for himself.
+
+54 And Moses and Eleazar the priest took the gold from the captains of thousands and of hundreds, and brought it into the Tent of Meeting, a memorial for the children of Israel before Yahweh.
+
+Numbers 32
+
+1 And the children of Reuben and the children of Gad had much livestock, very great. And they saw the land of Jazer and the land of Gilead, and behold, the place was a place for livestock.
+
+2 And the children of Gad and the children of Reuben came and spoke to Moses, and to Eleazar the priest, and to the princes of the congregation, saying,
+
+3 "Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Sebam, and Nebo, and Beon —
+
+4 the land that Yahweh struck before the congregation of Israel is a land for livestock, and your slaves have livestock."
+
+5 And they said, "If we have found favour in your eyes, let this land be given to your slaves for a possession. Do not make us cross the Jordan."
+
+6 And Moses said to the children of Gad and to the children of Reuben, "Shall your brothers go to the war, and you sit here?
+
+7 And why do you discourage the heart of the children of Israel from crossing into the land that Yahweh has given them?
+
+8 So your fathers did, when I sent them from Kadesh Barnea to see the land.
+
+9 And they went up to the valley of Eshcol and saw the land, and they discouraged the heart of the children of Israel, so that they would not go into the land that Yahweh had given them.
+
+10 And Yahweh's anger burned on that day, and he swore, saying,
+
+11 'Surely the men who came up out of Egypt, from twenty years old and upward, shall not see the land that I swore to Abraham, to Isaac, and to Jacob, because they have not wholly followed me —
+
+12 except Caleb the son of Jephunneh the Kenizzite, and Joshua the son of Nun, because they have wholly followed Yahweh.'
+
+13 And Yahweh's anger burned against Israel, and he made them wander in the wilderness forty years, until all the generation that did evil in Yahweh's eyes was finished.
+
+14 And behold, you have risen in place of your fathers, an increase of sinful men, to add still more to the burning anger of Yahweh toward Israel.
+
+15 For if you turn back from following him, he will leave him still longer in the wilderness, and you will destroy all this people."
+
+16 And they came near to him and said, "We shall build folds for the flock here for our livestock, and cities for our little ones.
+
+17 And we ourselves shall arm ourselves, hastening, before the children of Israel, until we have brought them to their place. And our little ones shall dwell in the fortified cities because of the inhabitants of the land.
+
+18 We shall not return to our houses until the children of Israel have inherited, every man his inheritance.
+
+19 For we shall not inherit with them across the Jordan and beyond, because our inheritance has come to us across the Jordan eastward."
+
+20 And Moses said to them, "If you do this thing, if you arm yourselves before Yahweh for the war,
+
+21 and every armed man of you crosses the Jordan before Yahweh, until he has driven out his enemies from before him,
+
+22 and the land is subdued before Yahweh, and afterward you return, then you shall be clear before Yahweh and before Israel, and this land shall be yours for a possession before Yahweh.
+
+23 But if you do not do so, behold, you have sinned against Yahweh. And know your sin, which will find you.
+
+24 Build cities for your little ones, and folds for your flock, and do what goes out of your mouth."
+
+25 And the children of Gad and the children of Reuben spoke to Moses, saying, "Your slaves shall do as my lord commands.
+
+26 Our little ones, our wives, our livestock, and all our beasts shall be there in the cities of Gilead,
+
+27 and your slaves shall cross, every man armed for the army, before Yahweh for the war, as my lord says."
+
+28 And Moses commanded concerning them to Eleazar the priest, and to Joshua the son of Nun, and to the heads of the fathers of the tribes of the children of Israel.
+
+29 And Moses said to them, "If the children of Gad and the children of Reuben cross the Jordan with you, every man armed for the war before Yahweh, and the land is subdued before you, then you shall give them the land of Gilead for a possession.
+
+30 But if they do not cross armed with you, then they shall have a possession among you in the land of Canaan."
+
+31 And the children of Gad and the children of Reuben answered, saying, "What Yahweh has spoken to your slaves, so we shall do.
+
+32 We shall cross armed before Yahweh into the land of Canaan, and with us the possession of our inheritance across the Jordan."
+
+33 And Moses gave to them — to the children of Gad, and to the children of Reuben, and to half the tribe of Manasseh the son of Joseph — the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land by its cities with their borders, the cities of the land all around.
+
+34 And the children of Gad built Dibon, and Ataroth, and Aroer,
+
+35 and Atroth Shophan, and Jazer, and Jogbehah,
+
+36 and Beth Nimrah, and Beth Haran — fortified cities, and folds for the flock.
+
+37 And the children of Reuben built Heshbon, and Elealeh, and Kiriathaim,
+
+38 and Nebo, and Baal Meon — their names changed — and Sibmah. And they called the names of the cities that they built by names.
+
+39 And the children of Machir the son of Manasseh went to Gilead and took it, and dispossessed the Amorites who were in it.
+
+40 And Moses gave Gilead to Machir the son of Manasseh, and he dwelt in it.
+
+41 And Jair the son of Manasseh went and took their villages, and called them Havvoth Jair.
+
+42 And Nobah went and took Kenath and its villages, and called it Nobah, by his own name.
+
+Numbers 33
+
+1 These are the journeys of the children of Israel, who went out from the land of Egypt by their armies, under the hand of Moses and Aaron.
+
+2 And Moses wrote their starting points according to their journeys, by the command of Yahweh; and these are their journeys according to their starting points.
+
+3 And they set out from Rameses in the first month, on the fifteenth day of the first month; on the day after the Passover the children of Israel went out with a high hand, in the sight of all the Egyptians,
+
+4 while the Egyptians were burying those whom Yahweh had struck among them, all the firstborn; and on their gods Yahweh executed judgments.
+
+5 And the children of Israel set out from Rameses, and encamped at Succoth.
+
+6 And they set out from Succoth, and encamped at Etham, which is at the edge of the wilderness.
+
+7 And they set out from Etham, and turned back to Pihahiroth, which is before Baal Zephon, and they encamped before Migdol.
+
+8 And they set out from before Hahiroth, and crossed through the midst of the sea into the wilderness, and they went a journey of three days in the wilderness of Etham, and encamped at Marah.
+
+9 And they set out from Marah, and came to Elim; and in Elim there were twelve springs of water and seventy palm trees, and they encamped there.
+
+10 And they set out from Elim, and encamped by the Red Sea.
+
+11 And they set out from the Red Sea, and encamped in the wilderness of Sin.
+
+12 And they set out from the wilderness of Sin, and encamped at Dophkah.
+
+13 And they set out from Dophkah, and encamped at Alush.
+
+14 And they set out from Alush, and encamped at Rephidim, and there was no water there for the people to drink.
+
+15 And they set out from Rephidim, and encamped at the wilderness of Sinai.
+
+16 And they set out from the wilderness of Sinai, and encamped at Kibroth Hattaavah.
+
+17 And they set out from Kibroth Hattaavah, and encamped at Hazeroth.
+
+18 And they set out from Hazeroth, and encamped at Rithmah.
+
+19 And they set out from Rithmah, and encamped at Rimmon Perez.
+
+20 And they set out from Rimmon Perez, and encamped at Libnah.
+
+21 And they set out from Libnah, and encamped at Rissah.
+
+22 And they set out from Rissah, and encamped at Kehelathah.
+
+23 And they set out from Kehelathah, and encamped at Mount Shepher.
+
+24 And they set out from Mount Shepher, and encamped at Haradah.
+
+25 And they set out from Haradah, and encamped at Makheloth.
+
+26 And they set out from Makheloth, and encamped at Tahath.
+
+27 And they set out from Tahath, and encamped at Terah.
+
+28 And they set out from Terah, and encamped at Mithkah.
+
+29 And they set out from Mithkah, and encamped at Hashmonah.
+
+30 And they set out from Hashmonah, and encamped at Moseroth.
+
+31 And they set out from Moseroth, and encamped at Bene Jaakan.
+
+32 And they set out from Bene Jaakan, and encamped at Hor Haggidgad.
+
+33 And they set out from Hor Haggidgad, and encamped at Jotbathah.
+
+34 And they set out from Jotbathah, and encamped at Abronah.
+
+35 And they set out from Abronah, and encamped at Ezion Geber.
+
+36 And they set out from Ezion Geber, and encamped in the wilderness of Zin — that is, Kadesh.
+
+37 And they set out from Kadesh, and encamped at Mount Hor, at the edge of the land of Edom.
+
+38 And Aaron the priest went up to Mount Hor by the command of Yahweh, and died there, in the fortieth year after the children of Israel had come out of the land of Egypt, in the fifth month, on the first of the month.
+
+39 And Aaron was a hundred and twenty-three years old when he died at Mount Hor.
+
+40 And the Canaanite, the king of Arad, who dwelt in the Negev in the land of Canaan, heard of the coming of the children of Israel.
+
+41 And they set out from Mount Hor, and encamped at Zalmonah.
+
+42 And they set out from Zalmonah, and encamped at Punon.
+
+43 And they set out from Punon, and encamped at Oboth.
+
+44 And they set out from Oboth, and encamped at Iye Abarim, in the border of Moab.
+
+45 And they set out from Iyim, and encamped at Dibon Gad.
+
+46 And they set out from Dibon Gad, and encamped at Almon Diblathaim.
+
+47 And they set out from Almon Diblathaim, and encamped in the mountains of Abarim, before Nebo.
+
+48 And they set out from the mountains of Abarim, and encamped in the plains of Moab by the Jordan at Jericho.
+
+49 And they encamped by the Jordan, from Beth Jeshimoth to Abel Shittim, in the plains of Moab.
+
+50 And Yahweh spoke to Moses in the plains of Moab by the Jordan at Jericho, saying,
+
+51 Speak to the children of Israel, and say to them: When you cross over the Jordan into the land of Canaan,
+
+52 you shall drive out all the inhabitants of the land from before you, and destroy all their carved images, and destroy all their molten images, and demolish all their high places.
+
+53 And you shall take possession of the land, and dwell in it; for I have given the land to you, to possess it.
+
+54 And you shall inherit the land by lot, according to your families: to the larger you shall give a larger inheritance, and to the smaller you shall give a smaller inheritance; wherever the lot comes out for a man, there it shall be his; according to the tribes of your fathers you shall inherit.
+
+55 But if you do not drive out the inhabitants of the land from before you, then those of them whom you let remain shall be as pricks in your eyes and as thorns in your sides, and they shall harass you in the land in which you dwell.
+
+56 And it shall be that as I thought to do to them, so I will do to you.
+
+Numbers 34
+
+1 And Yahweh spoke to Moses, saying,
+
+2 Command the children of Israel, and say to them: When you come into the land of Canaan — this is the land that shall fall to you as an inheritance, the land of Canaan according to its borders —
+
+3 your south side shall be from the wilderness of Zin beside Edom, and your south border shall be from the end of the Salt Sea, eastward.
+
+4 And the border shall turn for you from the south to the ascent of Akrabbim, and pass over to Zin, and its goings out shall be from the south of Kadesh Barnea, and it shall go out to Hazar Addar, and pass over to Azmon.
+
+5 And the border shall turn from Azmon to the Brook of Egypt, and its goings out shall be at the sea.
+
+6 And as the western border, you shall have the Great Sea for a border; this shall be your western border.
+
+7 And this shall be your north border: from the Great Sea you shall mark out for yourselves Mount Hor.
+
+8 From Mount Hor you shall mark out to the entrance of Hamath, and the goings out of the border shall be at Zedad.
+
+9 And the border shall go out to Ziphron, and its goings out shall be at Hazar Enan; this shall be your north border.
+
+10 And you shall mark out for yourselves, for the east border, from Hazar Enan to Shepham.
+
+11 And the border shall go down from Shepham to Riblah, on the east side of Ain, and the border shall go down and strike the slope of the Sea of Chinnereth, eastward.
+
+12 And the border shall go down to the Jordan, and its goings out shall be at the Salt Sea. This shall be your land, according to its borders all around.
+
+13 And Moses commanded the children of Israel, saying: This is the land that you shall inherit by lot, which Yahweh commanded to give to the nine tribes and to the half-tribe;
+
+14 for the tribe of the children of Reuben, according to their fathers' houses, and the tribe of the children of Gad, according to their fathers' houses, and the half-tribe of Manasseh, have taken their inheritance.
+
+15 The two tribes and the half-tribe have taken their inheritance beyond the Jordan at Jericho, eastward, toward the sunrise.
+
+16 And Yahweh spoke to Moses, saying,
+
+17 These are the names of the men who shall apportion the land to you as an inheritance: Eleazar the priest, and Joshua the son of Nun.
+
+18 And you shall take one prince, one prince from each tribe, to apportion the land as an inheritance.
+
+19 And these are the names of the men: for the tribe of Judah, Caleb the son of Jephunneh;
+
+20 and for the tribe of the children of Simeon, Shemuel the son of Ammihud;
+
+21 for the tribe of Benjamin, Elidad the son of Chislon;
+
+22 and for the tribe of the children of Dan, a prince, Bukki the son of Jogli;
+
+23 for the children of Joseph: for the tribe of the children of Manasseh, a prince, Hanniel the son of Ephod;
+
+24 and for the tribe of the children of Ephraim, a prince, Kemuel the son of Shiphtan;
+
+25 and for the tribe of the children of Zebulun, a prince, Elizaphan the son of Parnach;
+
+26 and for the tribe of the children of Issachar, a prince, Paltiel the son of Azzan;
+
+27 and for the tribe of the children of Asher, a prince, Ahihud the son of Shelomi;
+
+28 and for the tribe of the children of Naphtali, a prince, Pedahel the son of Ammihud.
+
+29 These are the men whom Yahweh commanded to apportion the inheritance to the children of Israel in the land of Canaan.
+
+Numbers 35
+
+1 And Yahweh spoke to Moses in the plains of Moab by the Jordan at Jericho, saying,
+
+2 Command the children of Israel, and they shall give to the Levites, from the inheritance of their possession, cities to dwell in; and pasture land around the cities you shall give to the Levites.
+
+3 And the cities shall be theirs to dwell in, and their pasture lands shall be for their cattle, and for their goods, and for all their animals.
+
+4 And the pasture lands of the cities, which you shall give to the Levites, shall be from the wall of the city and outward, a thousand cubits all around.
+
+5 And you shall measure outside the city: the east side, two thousand cubits; and the south side, two thousand cubits; and the west side, two thousand cubits; and the north side, two thousand cubits, with the city in the middle. This shall be theirs, the pasture lands of the cities.
+
+6 And the cities that you shall give to the Levites shall be the six cities of refuge, which you shall give for the manslayer to flee there; and besides them you shall give forty-two cities.
+
+7 All the cities that you shall give to the Levites shall be forty-eight cities — them, and their pasture lands.
+
+8 And the cities that you shall give from the possession of the children of Israel: from the many you shall take many, and from the few you shall take few; each man, according to his inheritance that he inherits, shall give of his cities to the Levites.
+
+9 And Yahweh spoke to Moses, saying,
+
+10 Speak to the children of Israel, and say to them: When you cross over the Jordan into the land of Canaan,
+
+11 you shall appoint for yourselves cities; they shall be cities of refuge for you, and a manslayer who strikes a person unwittingly shall flee there.
+
+12 And the cities shall be for you as a refuge from the avenger, so that the manslayer shall not die until he stands before the congregation for judgment.
+
+13 And the cities that you shall give shall be six cities of refuge for you.
+
+14 Three of the cities you shall give beyond the Jordan, and three of the cities you shall give in the land of Canaan; they shall be cities of refuge.
+
+15 For the children of Israel, and for the stranger, and for the settler in their midst, these six cities shall be for a refuge, for everyone who strikes a person unwittingly to flee there.
+
+16 And if he struck him with an instrument of iron, and he died, he is a murderer; the murderer shall surely be put to death.
+
+17 And if he struck him with a hand-stone, by which a man may die, and he died, he is a murderer; the murderer shall surely be put to death.
+
+18 Or if he struck him with a hand-weapon of wood, by which a man may die, and he died, he is a murderer; the murderer shall surely be put to death.
+
+19 The avenger of blood, he shall put the murderer to death; when he meets him, he shall put him to death.
+
+20 And if he pushed him in hatred, or hurled at him, lying in wait, and he died,
+
+21 or struck him with his hand in enmity, and he died, the one who struck him shall surely be put to death; he is a murderer; the avenger of blood shall put the murderer to death when he meets him.
+
+22 But if he pushed him suddenly, without enmity, or hurled any object at him without lying in wait,
+
+23 or with any stone, by which a man may die, without seeing him, and made it fall on him, and he died, and he was not an enemy to him and was not seeking his harm,
+
+24 then the congregation shall judge between the one who struck and the avenger of blood, according to these ordinances.
+
+25 And the congregation shall rescue the manslayer from the hand of the avenger of blood, and the congregation shall restore him to the city of his refuge, to which he had fled, and he shall dwell in it until the death of the high priest who was anointed with the holy oil.
+
+26 But if the manslayer at any time goes out beyond the border of the city of his refuge, to which he flees,
+
+27 and the avenger of blood finds him outside the border of the city of his refuge, and the avenger of blood kills the manslayer, there is no bloodguilt for him,
+
+28 because in the city of his refuge he shall remain until the death of the high priest; and after the death of the high priest the manslayer shall return to the land of his possession.
+
+29 And these things shall be for you as a statute of judgment, throughout your generations, in all your dwellings.
+
+30 Everyone who strikes a person dead: on the testimony of witnesses the murderer shall be put to death; and one witness shall not testify against a person, for him to die.
+
+31 And you shall take no ransom for the life of a murderer who is guilty of death, for he shall surely be put to death.
+
+32 And you shall take no ransom for one who has fled to the city of his refuge, to return to dwell in the land before the death of the priest.
+
+33 And you shall not pollute the land in which you are, for the blood — it pollutes the land; and no atonement shall be made for the land, for the blood that was shed in it, except by the blood of the one who shed it.
+
+34 And you shall not defile the land in which you dwell, in whose midst I dwell; for I, Yahweh, dwell in the midst of the children of Israel.
+
+Numbers 36
+
+1 And the heads of the fathers of the family of the children of Gilead, the son of Machir, the son of Manasseh, of the families of the children of Joseph, came near and spoke before Moses and before the princes, the heads of the fathers of the children of Israel,
+
+2 and they said: Yahweh commanded my lord to give the land as an inheritance by lot to the children of Israel, and my lord was commanded by Yahweh to give the inheritance of Zelophehad our brother to his daughters.
+
+3 And if they become wives to one of the sons of the tribes of the children of Israel, their inheritance shall be taken away from the inheritance of our fathers, and shall be added to the inheritance of the tribe to which they shall belong, and from the lot of our inheritance it shall be taken away.
+
+4 And when the jubilee of the children of Israel comes, their inheritance shall be added to the inheritance of the tribe to which they shall belong, and from the inheritance of the tribe of our fathers their inheritance shall be taken away.
+
+5 And Moses commanded the children of Israel by the command of Yahweh, saying: The tribe of the children of Joseph speaks rightly.
+
+6 This is the word that Yahweh commanded concerning the daughters of Zelophehad, saying: They shall become wives to one who is good in their eyes; only, to the family of the tribe of their father shall they become wives.
+
+7 And no inheritance of the children of Israel shall turn from tribe to tribe, for each man shall cleave to the inheritance of the tribe of his fathers — the children of Israel.
+
+8 And every daughter who inherits an inheritance from the tribes of the children of Israel shall become a wife to one of the family of the tribe of her father, so that the children of Israel may inherit, each man, the inheritance of his fathers.
+
+9 And no inheritance shall turn from one tribe to another tribe, for each man shall cleave to his own inheritance — the tribes of the children of Israel.
+
+10 As Yahweh commanded Moses, so the daughters of Zelophehad did:
+
+11 and Mahlah, Tirzah, and Hoglah, and Milcah, and Noah, the daughters of Zelophehad, became wives to the sons of their uncles.
+
+12 To men of the families of the children of Manasseh the son of Joseph they became wives, and their inheritance remained with the tribe of the family of their father.
+
+13 These are the commandments and the ordinances that Yahweh commanded, by the hand of Moses, to the children of Israel, in the plains of Moab by the Jordan at Jericho.

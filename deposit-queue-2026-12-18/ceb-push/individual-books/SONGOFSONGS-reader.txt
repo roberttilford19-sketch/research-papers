@@ -1,0 +1,333 @@
+Clear English Bible — Song of Songs (Chapters 1–8): A Clear English Translation
+
+This completes the Masoretic book of the Song of Songs in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic book of the Song of Songs (8 chapters, 117 verses) was inserted as a fresh translation made directly from the Masoretic Hebrew under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of the book. The block is reseated to the Masoretic numbering at the book's one seam — MT 7:1 = Eng 6:13 and MT 7:2–14 = Eng 7:1–13, so Song 6 now carries 12 verses and Song 7 carries 14 — and the block header is unchanged. The translation was built in three reviser passes (Masoretic chapters 1–3; 4–6; 7–8) from the Masoretic text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 103 of the book's 117 verses, the 14 divergences classified in the build record (3 ketiv/qere presentations, the qere printed; 9 spelling only; 1 mixed, ketiv/qere in substance; 1 Bolls initial-letter drop) — with JPS 1917 as the open control of record. Three independent checker passes that did not build the text read the draft against the Hebrew line and both controls: A (chapters 1–3) and B (chapters 4–6) returned PASS WITH CORRECTIONS, one error each, and C (chapters 7–8) returned PASS with zero errors. Checker A's error stood at 3:8, where "against fear in the night" recast the causal Hebrew as a defence aimed at the fear; corrected to "because of fear in the night" with the checker's exact replacement text. Checker B's error stood at 6:3, where the refrain's shared tail printed "he feeds among the lilies" against 2:16's settled "he grazes among the lilies" on identical Hebrew; corrected to "grazes" with the checker's exact replacement text. Both corrections were applied and the whole book re-verified by count. The divine name יהוה stands 0 times in the book and אלהים 0 times — no banked benchmark existed, so the counts were established from both witnesses before the build, the two witnesses agreeing at every verse — and no standalone יהּ seat stands in the book; at 8:6 the short form stands bound in שלהבתיה and prints "a flame of Yah", the book's one naming of God in any form, exactly as the seated text printed it and as the retained note after the draft history explains. The speaker headings (Beloved, Lover, Friends — 32 in all) follow the seated editions' practice, the Hebrew carrying none: 28 stand before their verses from the seated map, and 4 stand inside their verses at the seated speech breaks (1:4, twice; 5:1; 8:5). The adjuration refrain prints in one settled form at 2:7 and 3:5, and at 8:4 in the question form its own Hebrew dictates. The difference ledger records 103 of the book's 117 verses as differing materially from the seated text or the open control, and 31 open seats stand recorded. The directed seats stand as the commission named them: 1:1 (the superscription as the Masoretic text stands); 1:5–6 ("dark and lovely", the conjunction printed "and", JPS's "but" recorded and not printed); the adjuration seats (2:7; 3:5; 8:4); 5:9–16 (the friends' question and her praise, with 5:10 printing "radiant and ruddy" for the Hebrew's brightness word against both controls' "white"); 8:6–7 (the seal passage at full force, the שלהבתיה seat as recorded above); and 8:14 ("Flee, my beloved" as the Hebrew stands, the controls' "come away" and "make haste" recorded and not printed). Build record: PACKET-SONG.md, LEDGER-SONG.md, CHECK-REPORT-SONG.md, and OPEN-SEATS-SONG.md in the desk's working folder (.tools/fresh-song/). The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Song of Songs chapters 1–8 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+A note on the name "Yah": Yah is God's name in its short form — the same name that ends the word "Hallelujah."
+
+Song of Songs 1
+
+1 The Song of Songs, which is Solomon's.
+
+Beloved
+
+2 Let him kiss me with the kisses of his mouth, for your love is better than wine.
+
+3 Your oils have a pleasing fragrance; your name is oil poured out; therefore the young women love you.
+
+4 Draw me after you; let us run. The king has brought me into his rooms.
+
+Friends
+
+We will be glad and rejoice in you; we will praise your love more than wine.
+
+Beloved
+
+They are right to love you.
+
+5 I am dark and lovely, daughters of Jerusalem, like the tents of Kedar, like the curtains of Solomon.
+
+6 Do not stare at me because I am dark, because the sun has scorched me. My mother's sons were angry with me; they made me keeper of the vineyards, but my own vineyard I have not kept.
+
+7 Tell me, you whom my soul loves, where you graze your flock, where you rest it at noon; for why should I be like one who veils herself beside the flocks of your companions?
+
+Lover
+
+8 If you do not know, most beautiful among women, go out in the tracks of the flock, and graze your young goats beside the shepherds' tents.
+
+9 I have compared you, my love, to a mare in Pharaoh's chariots.
+
+10 Your cheeks are lovely with ornaments, your neck with strings of jewels.
+
+Friends
+
+11 We will make you ornaments of gold with studs of silver.
+
+Beloved
+
+12 While the king was at his table, my nard gave out its fragrance.
+
+13 My beloved is to me a pouch of myrrh that lies between my breasts.
+
+14 My beloved is to me a cluster of henna blossoms in the vineyards of En-gedi.
+
+Lover
+
+15 See, you are beautiful, my love; see, you are beautiful; your eyes are doves.
+
+Beloved
+
+16 See, you are beautiful, my beloved, and pleasant; yes, our couch is green.
+
+Lover
+
+17 The beams of our house are cedars; our rafters are firs.
+
+Song of Songs 2
+
+Beloved
+
+1 I am a rose of Sharon, a lily of the valleys.
+
+Lover
+
+2 As a lily among thorns, so is my love among the daughters.
+
+Beloved
+
+3 As an apple tree among the trees of the forest, so is my beloved among the sons. In his shade I delighted and sat down, and his fruit was sweet to my taste.
+
+4 He brought me to the house of wine, and his banner over me was love.
+
+5 Strengthen me with raisin cakes, refresh me with apples, for I am sick with love.
+
+6 His left hand is under my head, and his right hand embraces me.
+
+7 I adjure you, daughters of Jerusalem, by the gazelles and by the hinds of the field, that you do not stir up or awaken love until it pleases.
+
+8 The voice of my beloved! See, he comes, leaping on the mountains, bounding on the hills.
+
+9 My beloved is like a gazelle or a young deer. See, he stands behind our wall, looking in through the windows, peering through the lattice.
+
+10 My beloved spoke and said to me: Rise up, my love, my beautiful one, and come away.
+
+11 For see, the winter is past; the rain is over and gone.
+
+12 The blossoms appear on the earth; the time of singing has come, and the voice of the turtledove is heard in our land.
+
+13 The fig tree ripens its green figs, and the vines in blossom give out their fragrance. Rise up, my love, my beautiful one, and come away.
+
+Lover
+
+14 My dove in the clefts of the rock, in the hiding place of the steep path, let me see your face; let me hear your voice, for your voice is sweet and your face is lovely.
+
+15 Catch for us the foxes, the little foxes that ruin the vineyards, for our vineyards are in blossom.
+
+Beloved
+
+16 My beloved is mine, and I am his; he grazes among the lilies.
+
+17 Until the day breathes and the shadows flee, turn, my beloved, and be like a gazelle or a young deer on the mountains of Bether.
+
+Song of Songs 3
+
+1 On my bed at night I sought him whom my soul loves; I sought him, but I did not find him.
+
+2 I will rise now and go about the city, in the streets and in the squares; I will seek him whom my soul loves. I sought him, but I did not find him.
+
+3 The watchmen who go about the city found me: Have you seen him whom my soul loves?
+
+4 I had scarcely passed them when I found him whom my soul loves. I held him and would not let him go until I brought him into my mother's house, into the room of her who conceived me.
+
+5 I adjure you, daughters of Jerusalem, by the gazelles and by the hinds of the field, that you do not stir up or awaken love until it pleases.
+
+6 Who is this coming up from the wilderness like columns of smoke, perfumed with myrrh and frankincense, with every powder of the merchant?
+
+7 See, it is Solomon's litter; sixty mighty men are around it, from the mighty men of Israel.
+
+8 All of them hold swords and are trained in war; each man has his sword on his thigh because of fear in the night.
+
+9 King Solomon made himself a palanquin from the wood of Lebanon.
+
+10 He made its pillars of silver, its support of gold, its seat of purple; its interior was inlaid with love from the daughters of Jerusalem.
+
+11 Go out and look, daughters of Zion, at King Solomon, at the crown with which his mother crowned him on the day of his wedding, on the day of the gladness of his heart.
+
+Song of Songs 4
+
+Lover
+
+1 See, you are beautiful, my love. See, you are beautiful. Your eyes are doves behind your veil. Your hair is like a flock of goats streaming down from Mount Gilead.
+
+2 Your teeth are like a flock of newly shorn ewes that have come up from the washing, every one of them bearing twins, and none of them bereaved.
+
+3 Your lips are like a scarlet thread, and your mouth is lovely. Your temples are like a slice of pomegranate behind your veil.
+
+4 Your neck is like the tower of David, built for an armory; a thousand shields hang on it, all the shields of the mighty men.
+
+5 Your two breasts are like two fawns, twins of a gazelle, feeding among the lilies.
+
+6 Until the day breathes and the shadows flee away, I will go to the mountain of myrrh and to the hill of frankincense.
+
+7 You are all beautiful, my love, and there is no blemish in you.
+
+8 Come with me from Lebanon, my bride; come with me from Lebanon. Look from the top of Amana, from the top of Senir and Hermon, from the lions' dens, from the mountains of the leopards.
+
+9 You have captured my heart, my sister, my bride. You have captured my heart with one of your eyes, with one chain of your neck.
+
+10 How beautiful is your love, my sister, my bride! How much better is your love than wine, and the fragrance of your oils than all spices!
+
+11 Your lips, my bride, drip honeycomb; honey and milk are under your tongue, and the fragrance of your garments is like the fragrance of Lebanon.
+
+12 A locked garden is my sister, my bride; a locked spring, a sealed fountain.
+
+13 Your shoots are an orchard of pomegranates, with precious fruits, henna with nard plants,
+
+14 nard and saffron, calamus and cinnamon, with all trees of frankincense; myrrh and aloes, with all the chief spices,
+
+15 a fountain of gardens, a well of living water, and streams flowing from Lebanon.
+
+Beloved
+
+16 Awake, north wind, and come, south wind! Blow on my garden, so that its spices may flow out. Let my beloved come into his garden and eat its precious fruits.
+
+Song of Songs 5
+
+Lover
+
+1 I have come into my garden, my sister, my bride. I have gathered my myrrh with my spice. I have eaten my honeycomb with my honey. I have drunk my wine with my milk.
+
+Friends
+
+Eat, friends; drink, and drink deeply, beloved ones.
+
+Beloved
+
+2 I was asleep, but my heart was awake. It is the voice of my beloved, who knocks: Open to me, my sister, my love, my dove, my perfect one, for my head is filled with dew, my locks with the drops of the night.
+
+3 I have taken off my robe; how can I put it on? I have washed my feet; how can I soil them?
+
+4 My beloved put his hand through the opening, and my inmost being stirred for him.
+
+5 I rose to open for my beloved, and my hands dripped myrrh, and my fingers liquid myrrh, on the handles of the lock.
+
+6 I opened for my beloved, but my beloved had turned and gone. My soul went out when he spoke. I sought him, but I did not find him; I called him, but he did not answer me.
+
+7 The watchmen who go about the city found me; they struck me, they wounded me. The keepers of the walls took my shawl from me.
+
+8 I adjure you, daughters of Jerusalem: if you find my beloved, what will you tell him? That I am sick with love.
+
+Friends
+
+9 What is your beloved more than another beloved, fairest among women? What is your beloved more than another beloved, that you adjure us so?
+
+Beloved
+
+10 My beloved is radiant and ruddy, distinguished among ten thousand.
+
+11 His head is purest gold; his locks are wavy, black as a raven.
+
+12 His eyes are like doves beside streams of water, bathed in milk, and fitly set.
+
+13 His cheeks are like a bed of spices, towers of perfume; his lips are lilies, dripping liquid myrrh.
+
+14 His hands are rods of gold set with beryl; his body is polished ivory overlaid with sapphires.
+
+15 His legs are pillars of marble set on bases of fine gold. His appearance is like Lebanon, choice as the cedars.
+
+16 His mouth is sweetness itself, and he is altogether lovely. This is my beloved, and this is my friend, daughters of Jerusalem.
+
+Song of Songs 6
+
+Friends
+
+1 Where has your beloved gone, fairest among women? Where has your beloved turned, that we may seek him with you?
+
+Beloved
+
+2 My beloved has gone down to his garden, to the beds of spices, to feed in the gardens and to gather lilies.
+
+3 I am my beloved's, and my beloved is mine; he grazes among the lilies.
+
+Lover
+
+4 You are beautiful, my love, as Tirzah, lovely as Jerusalem, awesome as an army with banners.
+
+5 Turn your eyes away from me, for they have overwhelmed me. Your hair is like a flock of goats streaming down from Gilead.
+
+6 Your teeth are like a flock of ewes that have come up from the washing, every one of them bearing twins, and none of them bereaved.
+
+7 Your temples are like a slice of pomegranate behind your veil.
+
+8 Sixty are the queens, and eighty the concubines, and young women without number.
+
+9 One is my dove, my perfect one; she is the only one of her mother, the choice one of her who bore her. The daughters saw her and called her blessed; queens and concubines praised her.
+
+10 Who is this who looks out like the dawn, beautiful as the moon, bright as the sun, awesome as an army with banners?
+
+11 I went down to the garden of nuts to see the green growth of the valley, to see whether the vine had budded and the pomegranates were in flower.
+
+12 Before I was aware, my soul set me on the chariots of my princely people.
+
+Song of Songs 7
+
+Friends
+
+1 Return, return, Shulammite; return, return, that we may gaze at you. Why do you gaze at the Shulammite, as at the dance of Mahanaim?
+
+Lover
+
+2 How beautiful are your feet in sandals, daughter of a prince! The curves of your thighs are like jewels, the work of a craftsman's hands.
+
+3 Your navel is a round bowl that never lacks mixed wine. Your belly is a heap of wheat fenced in with lilies.
+
+4 Your two breasts are like two fawns, twins of a gazelle.
+
+5 Your neck is like a tower of ivory. Your eyes are pools in Heshbon by the gate of Bath-rabbim. Your nose is like the tower of Lebanon, looking toward Damascus.
+
+6 Your head upon you is like Carmel, and the hair of your head like purple; a king is held captive in its tresses.
+
+7 How beautiful you are and how pleasant, love, in delights!
+
+8 This stature of yours is like a palm tree, and your breasts like clusters.
+
+9 I said: I will climb the palm tree, I will take hold of its branches. Let your breasts be like clusters of the vine, and the scent of your breath like apples,
+
+10 and your mouth like good wine, going down smoothly for my beloved, moving the lips of those who sleep.
+
+Beloved
+
+11 I am my beloved's, and his desire is toward me.
+
+12 Come, my beloved, let us go out to the field; let us spend the night in the villages.
+
+13 Let us go early to the vineyards; let us see if the vine has budded, if the blossoms have opened, and the pomegranates are in flower. There I will give you my love.
+
+14 The mandrakes give off fragrance, and at our doors are all kinds of choice fruits, new and old, that I have stored up for you, my beloved.
+
+Song of Songs 8
+
+1 If only you were like a brother to me, who nursed at my mother's breasts! If I found you outside, I would kiss you, and no one would despise me.
+
+2 I would lead you and bring you into my mother's house, and you would teach me. I would give you spiced wine to drink, the juice of my pomegranate.
+
+3 His left hand is under my head, and his right hand embraces me.
+
+4 I adjure you, daughters of Jerusalem: why would you stir up or awaken love until it desires?
+
+Friends
+
+5 Who is this who comes up from the wilderness, leaning on her beloved?
+
+Beloved
+
+Under the apple tree I awakened you. There your mother was in labor with you; there she was in labor and gave birth to you.
+
+6 Set me as a seal on your heart, as a seal on your arm, for love is strong as death, jealousy fierce as Sheol. Its flashes are flashes of fire, a flame of Yah.
+
+7 Many waters cannot quench love, and rivers cannot sweep it away. If a man gave all the wealth of his house for love, he would be utterly despised.
+
+8 We have a little sister, and she has no breasts. What shall we do for our sister on the day she is spoken for?
+
+9 If she is a wall, we will build on her a turret of silver; if she is a door, we will enclose her with a panel of cedar.
+
+Beloved
+
+10 I am a wall, and my breasts are like towers. Then I was in his eyes as one who found peace.
+
+11 Solomon had a vineyard at Baal-hamon; he gave the vineyard to keepers; each was to bring for its fruit a thousand pieces of silver.
+
+12 My vineyard, my own, is before me. The thousand is yours, Solomon, and two hundred for those who keep its fruit.
+
+Lover
+
+13 You who dwell in the gardens, companions are listening for your voice: let me hear it.
+
+Beloved
+
+14 Flee, my beloved, and be like a gazelle or a young deer on the mountains of spices.

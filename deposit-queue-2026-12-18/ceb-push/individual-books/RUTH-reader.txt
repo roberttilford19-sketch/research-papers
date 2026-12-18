@@ -1,0 +1,187 @@
+Clear English Bible — Ruth (Chapters 1–4): A Clear English Translation
+
+This completes the Masoretic book of Ruth in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic book of Ruth (4 chapters, 85 verses) was inserted as a fresh translation made directly from the Masoretic Hebrew under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of the book. The book carries no seam — the Masoretic and English numbering are identical throughout — so the block stands in the numbering it always carried, and the block header is unchanged. The ground check before the build settled what the seated text was: a clear-English modernization of the World English Bible Classic in all three files, not a Hebrew-based text; the Hebrew-based Ruth stands in the Hebrew edition, which this insertion does not touch. The translation was built in two reviser passes (Masoretic chapters 1–2; 3–4) from the Masoretic text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 66 of the book's 85 verses, the 19 divergences classified in the build record (10 ketiv/qere presentations, the qere printed; 7 spelling only; 2 encoding only) — with JPS 1917 as the open control of record. Two independent checker passes that did not build the text read the draft against the Hebrew line and both controls: A (chapters 1–2) returned PASS with zero errors, and B (chapters 3–4) returned PASS WITH CORRECTIONS, one error. Checker B's error stood at 4:20, where the draft printed "Salmon" following both controls against the Hebrew's form שַׂלְמָה at that verse; corrected to "Salmah" with the checker's exact replacement text, 4:21's שַׂלְמוֹן printing "Salmon" as the Hebrew stands there. The correction was applied and the whole book re-verified by count. The divine name יהוה stands 18 times in the book — no banked benchmark existed, so the counts were established from both witnesses before the build, the two witnesses agreeing at every verse — and prints "Yahweh" at exactly those seats. The divine name שדי stands exactly twice, at 1:20 and 1:21, and prints "the Almighty" there only; every other seat of those letters is "the fields of Moab", a bare substring count of the letters returning 6 in one witness and 7 in the other by counting the fields, as the build record states. אלהים stands in no bare form; it stands suffixed at four seats (1:15, "her gods"; 1:16, "your God" and "my God"; 2:12, "the God of Israel") and prints "God" or "gods" there and nowhere else. No standalone יהּ seat stands in the book. The mechanical scaffold's defects at this book's seats — "TheLORD" at 1:9, the very seat corrected in the Hebrew edition on 23 November 2026, and the article artifacts at the Name — do not stand. חסד prints "loyal love" at its three seats (1:8; 2:20; 3:10), and the גאל word-field prints the bare "redeemer" throughout, upheld by the checker as a supported departure. The difference ledger records 82 of the book's 85 verses as differing materially from the seated text or the open control, and 25 open seats stand recorded. The directed seats stand as the commission named them: 1:9 (printed as the Hebrew stands — "May Yahweh grant you that you may find rest"); 1:16–17 (the vow at full force, with its oath); 1:20–21 (the Mara speech, the book's two "the Almighty" seats); 2:4 (the reapers' exchange, the Name bare); 2:20; 3:9–13 (the threshing floor, "spread your wing over your servant", the oath "as Yahweh lives"); 4:11–12 (the elders' blessing — Rachel and Leah, the house of Perez whom Tamar bore to Judah); 4:14 ("Blessed be Yahweh, who has not left you this day without a redeemer"); and 4:18–22 (the genealogy in the Hebrew's order and forms, Salmah at 4:20 and Salmon at 4:21). Build record: PACKET-RUTH.md, LEDGER-RUTH.md, CHECK-REPORT-RUTH.md, and OPEN-SEATS-RUTH.md in the desk's working folder (.tools/fresh-ruth/). The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Ruth chapters 1–4 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Ruth 1
+
+1 In the days when the judges judged, there was a famine in the land. A man of Bethlehem Judah went to live in the fields of Moab, he and his wife and his two sons.
+
+2 The name of the man was Elimelech, and the name of his wife Naomi, and the names of his two sons were Mahlon and Chilion, Ephrathites of Bethlehem Judah. They came to the fields of Moab and stayed there.
+
+3 Elimelech, Naomi's husband, died; and she was left, and her two sons.
+
+4 They took Moabite women as wives for themselves. The name of the one was Orpah, and the name of the second was Ruth. They lived there about ten years.
+
+5 Mahlon and Chilion died also, both of them, and the woman was left without her two children and her husband.
+
+6 Then she arose with her daughters-in-law and returned from the fields of Moab, for she had heard in the fields of Moab that Yahweh had visited his people, giving them bread.
+
+7 She went out of the place where she was, and her two daughters-in-law with her. They went on the way to return to the land of Judah.
+
+8 Naomi said to her two daughters-in-law: Go, return, each of you to her mother's house. May Yahweh show loyal love to you, as you have shown it to the dead and to me.
+
+9 May Yahweh grant you that you may find rest, each of you in the house of her husband. Then she kissed them, and they lifted up their voice and wept.
+
+10 They said to her: No, but we will return with you to your people.
+
+11 Naomi said: Go back, my daughters. Why would you go with me? Do I still have sons in my womb, that they could be your husbands?
+
+12 Go back, my daughters, go, for I am too old to have a husband. If I should say, I have hope, if I should even have a husband tonight and also bear sons,
+
+13 would you wait for them until they were grown? Would you shut yourselves off for them and have no husband? No, my daughters, for it is far more bitter for me than for you, for the hand of Yahweh has gone out against me.
+
+14 They lifted up their voice and wept again. Orpah kissed her mother-in-law, but Ruth clung to her.
+
+15 She said: See, your sister-in-law has gone back to her people and to her gods. Go back after your sister-in-law.
+
+16 Ruth said: Do not urge me to leave you, to return from following you. For where you go, I will go, and where you lodge, I will lodge. Your people will be my people, and your God my God.
+
+17 Where you die, I will die, and there I will be buried. So may Yahweh do to me, and more also, for only death will part me from you.
+
+18 When she saw that she was determined to go with her, she stopped speaking to her.
+
+19 So the two of them went until they came to Bethlehem. When they came to Bethlehem, the whole city was astir over them, and the women said: Is this Naomi?
+
+20 She said to them: Do not call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me.
+
+21 I went out full, and Yahweh has brought me back empty. Why do you call me Naomi, when Yahweh has testified against me and the Almighty has afflicted me?
+
+22 So Naomi returned, and Ruth the Moabite woman, her daughter-in-law, with her, who returned from the fields of Moab. They came to Bethlehem at the beginning of the barley harvest.
+
+Ruth 2
+
+1 Naomi had a relative of her husband's, a wealthy man of standing, of the family of Elimelech, and his name was Boaz.
+
+2 Ruth the Moabite woman said to Naomi: Let me go to the field and glean among the ears of grain after one in whose eyes I will find favor. She said to her: Go, my daughter.
+
+3 She went, and came and gleaned in the field after the reapers, and she happened to come to the portion of the field belonging to Boaz, who was of the family of Elimelech.
+
+4 See, Boaz came from Bethlehem and said to the reapers: Yahweh be with you. They said to him: Yahweh bless you.
+
+5 Boaz said to his servant who was set over the reapers: Whose young woman is this?
+
+6 The servant who was set over the reapers answered and said: She is a Moabite young woman, who came back with Naomi from the fields of Moab,
+
+7 and she said: Please let me glean and gather after the reapers among the sheaves. So she came and has continued from the morning until now, except that she rested a little in the house.
+
+8 Boaz said to Ruth: Listen, my daughter. Do not go to glean in another field, and do not pass on from here, but stay close here to my young women.
+
+9 Keep your eyes on the field that they reap, and go after them. Have I not commanded the young men not to touch you? When you are thirsty, go to the vessels and drink from what the young men have drawn.
+
+10 She fell on her face and bowed to the ground, and said to him: Why have I found favor in your eyes, that you should notice me, when I am a foreigner?
+
+11 Boaz answered and said to her: I have been fully told all that you have done for your mother-in-law since the death of your husband, and how you left your father and your mother and the land of your birth, and came to a people that you did not know before.
+
+12 May Yahweh repay your work, and may your reward be full from Yahweh, the God of Israel, under whose wings you have come to take refuge.
+
+13 She said: Let me find favor in your eyes, my lord, for you have comforted me and have spoken to the heart of your servant, though I am not like one of your servants.
+
+14 At mealtime Boaz said to her: Come here, and eat from the bread and dip your piece in the vinegar. She sat beside the reapers, and he passed her parched grain, and she ate and was satisfied and had some left over.
+
+15 When she rose to glean, Boaz commanded his young men, saying: Let her glean even among the sheaves, and do not put her to shame,
+
+16 and also pull out some for her from the bundles and leave it, and let her glean, and do not rebuke her.
+
+17 She gleaned in the field until evening, and she beat out what she had gleaned, and it was about an ephah of barley.
+
+18 She took it up and went into the city, and her mother-in-law saw what she had gleaned. She brought out and gave her what she had left over after she was satisfied.
+
+19 Her mother-in-law said to her: Where have you gleaned today, and where have you worked? Blessed be the one who noticed you. She told her mother-in-law with whom she had worked, and said: The name of the man with whom I worked today is Boaz.
+
+20 Naomi said to her daughter-in-law: Blessed be he by Yahweh, who has not forsaken his loyal love to the living and to the dead. Naomi said to her: The man is close to us; he is one of our redeemers.
+
+21 Ruth the Moabite woman said: He also said to me: Stay close to my young men until they have finished all my harvest.
+
+22 Naomi said to Ruth her daughter-in-law: It is good, my daughter, that you go out with his young women, and that they do not assail you in another field.
+
+23 So she stayed close to the young women of Boaz, to glean until the end of the barley harvest and the wheat harvest, and she lived with her mother-in-law.
+
+Ruth 3
+
+1 Naomi her mother-in-law said to her, My daughter, shall I not seek rest for you, that it may be well with you?
+
+2 And now, is not Boaz our kinsman, with whose young women you were? See, he is winnowing barley tonight at the threshing floor.
+
+3 Wash yourself, anoint yourself, put your clothes on you, and go down to the threshing floor; but do not make yourself known to the man until he has finished eating and drinking.
+
+4 When he lies down, note the place where he lies, and go in, uncover his feet, and lie down; and he will tell you what to do.
+
+5 She said to her, All that you say to me I will do.
+
+6 She went down to the threshing floor, and did all that her mother-in-law had told her.
+
+7 When Boaz had eaten and drunk, and his heart was merry, he went to lie down at the end of the heap of grain. She came softly, uncovered his feet, and lay down.
+
+8 At midnight the man was startled and turned himself; and see, a woman lay at his feet.
+
+9 He said, Who are you? She answered, I am Ruth your servant. Spread your wing over your servant, for you are a redeemer.
+
+10 He said, Blessed are you by Yahweh, my daughter. You have made your last loyal love better than the first, by not going after the young men, whether poor or rich.
+
+11 Now, my daughter, do not be afraid. I will do for you all that you say, for all the city of my people knows that you are a worthy woman.
+
+12 Now it is true that I am a redeemer, but there is also a redeemer nearer than I.
+
+13 Stay this night, and in the morning, if he will redeem you, good; let him redeem. But if he is not willing to redeem you, then I will redeem you, as Yahweh lives. Lie down until the morning.
+
+14 She lay at his feet until the morning, and she rose before one could recognize another. For he said, Let it not be known that the woman came to the threshing floor.
+
+15 He said, Bring the shawl that is on you, and hold it. She held it, and he measured six measures of barley and laid it on her; and he went into the city.
+
+16 When she came to her mother-in-law, she said, Who are you, my daughter? And she told her all that the man had done for her.
+
+17 She said, He gave me these six measures of barley, for he said to me, Do not go empty to your mother-in-law.
+
+18 Then she said, Wait, my daughter, until you know how the matter will fall; for the man will not rest until he has finished the matter today.
+
+Ruth 4
+
+1 Now Boaz went up to the gate and sat down there; and see, the redeemer of whom Boaz had spoken came by. Boaz said to him, Turn aside, sit down here, So-and-so. And he turned aside and sat down.
+
+2 He took ten men of the elders of the city, and said, Sit down here; and they sat down.
+
+3 He said to the redeemer, Naomi, who has come back from the field of Moab, is selling the parcel of land that was our brother Elimelech's,
+
+4 and I thought to tell you, saying, Buy it before those who sit here and before the elders of my people. If you will redeem it, redeem it; but if you will not redeem it, tell me, that I may know; for there is no one to redeem it besides you, and I am after you. He said, I will redeem it.
+
+5 Then Boaz said, On the day you buy the field from the hand of Naomi, you also buy it from Ruth the Moabite woman, the wife of the dead, to raise up the name of the dead on his inheritance.
+
+6 The redeemer said, I cannot redeem it for myself, or I might spoil my own inheritance. Take my right of redemption for yourself, for I cannot redeem it.
+
+7 Now this was the custom in former times in Israel concerning redeeming and concerning exchanging, to confirm every matter: a man drew off his sandal and gave it to his neighbor; and this was the attestation in Israel.
+
+8 So the redeemer said to Boaz, Buy it for yourself; and he drew off his sandal.
+
+9 Boaz said to the elders and to all the people, You are witnesses today, that I have bought all that was Elimelech's, and all that was Chilion's and Mahlon's, from the hand of Naomi,
+
+10 and also Ruth the Moabite woman, the wife of Mahlon, I have bought to be my wife, to raise up the name of the dead on his inheritance, that the name of the dead may not be cut off from among his brothers and from the gate of his place. You are witnesses today.
+
+11 All the people who were at the gate, and the elders, said, We are witnesses. May Yahweh make the woman who has come into your house like Rachel and like Leah, who both built the house of Israel. Prosper in Ephrathah, and make a name in Bethlehem,
+
+12 and let your house be like the house of Perez, whom Tamar bore to Judah, from the offspring that Yahweh will give you from this young woman.
+
+13 So Boaz took Ruth, and she became his wife; and he went in to her, and Yahweh enabled her to conceive, and she bore a son.
+
+14 The women said to Naomi, Blessed be Yahweh, who has not left you this day without a redeemer. May his name be famous in Israel.
+
+15 He will be for you a restorer of life, and will sustain you in your old age; for your daughter-in-law, who loves you, who is better to you than seven sons, has borne him.
+
+16 Naomi took the child, laid him on her chest, and became a nurse to him.
+
+17 Her neighbor women gave him a name, saying, A son is born to Naomi; and they called his name Obed. He is the father of Jesse, the father of David.
+
+18 And these are the generations of Perez: Perez became the father of Hezron,
+
+19 and Hezron became the father of Ram, and Ram became the father of Amminadab,
+
+20 and Amminadab became the father of Nahshon, and Nahshon became the father of Salmah,
+
+21 and Salmon became the father of Boaz, and Boaz became the father of Obed,
+
+22 and Obed became the father of Jesse, and Jesse became the father of David.
