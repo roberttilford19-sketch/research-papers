@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Three Prayers — Quran Alone</title>
+<meta name="theme-color" content="#f9ecc9">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Three Prayers">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{--ink:#1d2733;--paper:#fbf7ee;--sand:#e8dcc3;--sky1:#7fb2e0;--sky2:#f6cf87;--accent:#8a5a1e}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);font-size:19px;line-height:1.55}
+  header.sky{background:linear-gradient(180deg,#fdf8ec 0%,#f9ecc9 55%,#f3ddab 100%);color:#191408;padding:1.2rem 1rem 1rem}
+  header.sky.night{background:linear-gradient(180deg,#0b1420 0%,#132539 55%,#1b3350 100%);color:#f5ead0;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+  header.sky.night nav.tabs button{border-color:rgba(245,234,208,.55);background:rgba(255,255,255,.07);color:#f5ead0}
+  header.sky.night nav.tabs button[aria-current]{background:#f5ead0;color:#132539}
+  header.sky.night #arc #path{border-top-color:rgba(245,234,208,.55)}
+  header.sky .brand{display:flex;justify-content:space-between;align-items:flex-start}
+  header.sky h1{font-weight:500;font-size:2rem;margin:0;line-height:1.05}
+  header.sky .qa{letter-spacing:.18em;text-align:right;font-size:.85rem}
+  header.sky .date{text-align:center;margin-top:1rem;font-size:1.05rem}
+  #clock{text-align:center;font-size:4.2rem;line-height:1;margin:.2rem 0 .4rem}
+  header.sky .tag{text-align:center;max-width:34rem;margin:0 auto;font-size:1.05rem}
+  nav.tabs{display:flex;gap:.4rem;justify-content:center;margin:1rem .5rem 0;flex-wrap:wrap}
+  nav.tabs button{font:inherit;font-size:1rem;letter-spacing:.08em;padding:.55rem 1rem;border:1px solid rgba(25,20,8,.55);background:rgba(255,255,255,.45);color:#191408;border-radius:.4rem;cursor:pointer;text-shadow:none}
+  nav.tabs button[aria-current]{background:#fff;color:var(--ink);font-weight:bold}
+  nav.sub{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;padding:.7rem .5rem;background:#fff8ea;border-bottom:1px solid var(--sand)}
+  nav.sub button{font:inherit;background:none;border:none;letter-spacing:.12em;font-size:.92rem;color:var(--ink);cursor:pointer;padding:.2rem .1rem}
+  nav.sub button[aria-current]{border-bottom:3px solid var(--accent);font-weight:bold}
+  main{max-width:44rem;margin:0 auto;padding:1rem}
+  h2{font-weight:500;font-size:2rem;margin:.6rem 0}
+  .kicker{letter-spacing:.18em;font-size:.8rem;color:#7a6a4f}
+  .card{background:#fff;border:1px solid var(--sand);border-radius:.6rem;padding:1rem;margin:1rem 0}
+  .step{margin:.7rem 0}.step b{display:block}
+  .ev{display:inline-block;margin-top:.35rem;font-size:.95rem;background:#f3ead2;border-radius:.4rem;padding:.3rem .55rem;cursor:pointer;border:1px solid var(--sand)}
+  .verse{display:none;margin-top:.6rem;border-left:4px solid var(--accent);background:#fffdf6;padding:.7rem .9rem;font-size:1.02rem}
+  .verse.show{display:block}.verse .ref{font-weight:bold}
+  #arc{position:relative;height:3.2rem;max-width:34rem;margin:.4rem auto 0}
+  #arc #path{position:absolute;left:0;right:0;top:0;height:3rem;border-top:3px dotted rgba(25,20,8,.5);border-radius:50%/100% 100% 0 0}
+  #arc #sun{position:absolute;font-size:1.6rem;transform:translate(-50%,-50%);text-shadow:0 0 8px rgba(255,220,120,.9)}
+  footer{max-width:44rem;margin:1rem auto 3rem;padding:0 1rem;color:#7a6a4f;font-size:.95rem}
+</style>
+</head>
+<body>
+<header class="sky">
+  <div class="brand"><h1>Three<br>Prayers</h1><div class="qa">&#128366; QURAN<br>ALONE</div></div>
+  <div class="date" id="date"></div><div id="clock"></div>
+  <p class="tag">Three moments of remembrance, held across the arc of a single day.</p>
+  <div id="arc" aria-hidden="true"><div id="path"></div><div id="sun">&#9728;</div></div>
+  <p id="times" style="text-align:center;margin:.2rem auto 0;font-size:1rem"></p>
+  <p id="phase" style="text-align:center;margin:.1rem auto 0;font-size:1rem;letter-spacing:.06em"></p>
+  <nav class="tabs" id="tabs">
+    <button data-view="dawn"><small id="t-dawn">—</small><br>DAWN</button><button data-view="afternoon"><small id="t-afternoon">—</small><br>AFTERNOON</button><button data-view="sunset"><small id="t-sunset">—</small><br>SUNSET</button>
+  </nav>
+  <p id="countdown" style="text-align:center;margin:.35rem auto 0;font-size:1.05rem"></p>
+</header>
+<nav class="sub" id="subnav">
+  <button data-view="read">WHEN YOU READ</button><button data-view="direction">DIRECTION</button><button data-view="why">WHY WE PRAY</button><button data-view="wash">HOW TO WASH</button><button data-view="how">HOW TO PRAY</button>
+</nav>
+<main id="main"></main>
+<footer>Built from the corrected Ayah Companion text (Robert Tilford). Every instruction carries its verse evidence. No hadith, no tafsir — the Quran alone. This copy runs on this device; nothing is sent anywhere.</footer>
+<script>
+const V = {"24:58": {"en": "O you who believe! Permission must be requested by your servants and those of you who have not reached puberty. On three occasions: before the Dawn Prayer, and at noon when you change your clothes, and after the Evening Prayer. These are three occasions of privacy for you. At other times, it is not wrong for you or them to intermingle with one another. God thus clarifies the revelations for you. God is Knowledgeable and Wise.", "note": "names the dawn prayer and the evening prayer"}, "17:78": {"en": "Perform the prayer at the decline of the sun, until the darkness of the night; and the Quran at dawn. The Quran at dawn is witnessed.", "note": "the decline of the sun to nightfall, and the dawn recital"}, "11:114": {"en": "Perform the prayer at the borders of the day, and during the approaches of the night. The good deeds take away the bad deeds. This is a reminder for those who remember.", "note": "prayer at the two ends of the day and the approaches of the night"}, "30:17": {"en": "So glorify God when you retire at night, and when you rise in the morning.", "note": "glory in the evening and in the morning"}, "30:18": {"en": "His is the praise in the heavens and on earth, and in the evening, and when you reach midday.", "note": "praise in the heavens and the earth — and in the afternoon"}, "2:238": {"en": "Guard your prayers, and the middle prayer, and stand before God in devotion.", "note": "guard the prayers, and the middle prayer"}, "103:1": {"en": "By time.", "note": "by the afternoon (al-ʿasr) — man's state, and the counsel to patience"}, "29:45": {"en": "Recite what is revealed to you of the Scripture, and perform the prayer. The prayer prevents indecencies and evils. And the remembrance of God is greater. And God knows what you do.", "note": "the prayer restrains from indecency and wrongdoing"}, "20:14": {"en": "I—I am God. There is no God but I. So serve Me, and perform the prayer for My remembrance.", "note": "perform the prayer for My remembrance"}, "2:45": {"en": "And seek help through patience and prayer. But it is difficult, except for the devout.", "note": "seek help through patience and prayer"}, "23:1": {"en": "Successful are the believers.", "note": "the believers succeed"}, "23:2": {"en": "Those who are humble in their prayers.", "note": "humble in their prayers"}, "87:14": {"en": "Successful is he who purifies himself.", "note": "he succeeds who purifies himself"}, "87:15": {"en": "And mentions the name of his Lord, and prays.", "note": "remembers the name of his Lord and prays"}, "4:103": {"en": "When you have completed the prayer, remember God, standing, or sitting, or on your sides. And when you feel secure, perform the prayer. The prayer is obligatory for believers at specific times.", "note": "when prayer is finished — remembrance standing, sitting, on your sides"}, "22:26": {"en": "We showed Abraham the location of the House: “Do not associate anything with Me; and purify My House for those who circle around, and those who stand to pray, and those who kneel and prostrate.”", "note": "standing, bowing, and prostrating"}, "22:77": {"en": "O you who believe! Kneel, and prostrate, and worship your Lord, and do good deeds, so that you may succeed.", "note": "bow, prostrate, worship your Lord, and do good"}, "2:43": {"en": "And attend to your prayers, and practice regular charity, and kneel with those who kneel.", "note": "bow with those who bow"}, "48:29": {"en": "Muhammad is the Messenger of God. Those with him are stern against the disbelievers, yet compassionate amongst themselves. You see them kneeling, prostrating, seeking blessings from God and approval. Their marks are on their faces from the effects of prostration. Such is their description in the Torah, and their description in the Gospel: like a plant that sprouts, becomes strong, grows thick, and rests on its stem, impressing the farmers. Through them He enrages the disbelievers. God has promised those among them who believe and do good deeds forgiveness and a great reward.", "note": "you see them bowing and prostrating, seeking bounty from God"}, "96:19": {"en": "No, do not obey him; but kneel down, and come near.", "note": "prostrate and draw near"}, "3:191": {"en": "Those who remember God while standing, and sitting, and on their sides; and they reflect upon the creation of the heavens and the earth: “Our Lord, You did not create this in vain, glory to You, so protect us from the punishment of the Fire.”", "note": "remember God standing, sitting, and on their sides"}, "17:110": {"en": "Say, “Call Him God, or call Him the Most Merciful. Whichever name you use, to Him belong the Best Names.” And be neither loud in your prayer, nor silent in it, but follow a course in between.", "note": "do not shout your prayer, nor whisper it — seek a way between"}, "17:111": {"en": "And say, “Praise be to God, who has not begotten a son, nor has He a partner in sovereignty, nor has He an ally out of weakness, and glorify Him constantly.”", "note": "the closing praise: 'Praise be to God, who has not taken a son...'"}, "16:98": {"en": "When you read the Quran, seek refuge with God from Satan the outcast.", "note": "when you read the Quran, seek refuge in God from Satan the rejected"}, "6:155": {"en": "This too is a blessed Scripture that We revealed; so follow it, and be righteous, that you may receive mercy.", "note": "this too is a blessed Scripture that We have revealed — follow it"}, "17:45": {"en": "When you read the Quran, We place between you and those who do not believe in the Hereafter an invisible barrier.", "note": "when you read the Quran, a barrier is placed between you and those who do not believe in the Hereafter"}, "17:46": {"en": "And We drape veils over their hearts, preventing them from understanding it, and heaviness in their ears. And when you mention your Lord alone in the Quran, they turn their backs in aversion.", "note": "shields around their minds, deafness in their ears — when you preach your Lord using the Quran alone, they run away in aversion"}, "2:144": {"en": "We have seen your face turned towards the heaven. So We will turn you towards a direction that will satisfy you. So turn your face towards the Sacred Mosque. And wherever you may be, turn your faces towards it. Those who were given the Book know that it is the Truth from their Lord; and God is not unaware of what they do.", "note": "turn your face toward the Sacred Mosque — wherever you may be"}, "2:149": {"en": "And wherever you come from, turn your face towards the Sacred Mosque. This is the truth from your Lord, and God is not heedless of what you do.", "note": "wherever you come from, turn your face toward it"}, "2:239": {"en": "But if you are in fear, then on foot, or riding. And when you are safe, remember God, as He taught you what you did not know.", "note": "if you are in fear, pray on foot or riding; when you are safe, remember God"}, "4:101": {"en": "When you travel in the land, there is no blame on you for shortening the prayers, if you fear that the disbelievers may harm you. The disbelievers are your manifest enemies.", "note": "when you travel, no blame in shortening the prayer if you fear attack"}, "62:9": {"en": "O you who believe! When the call is made for prayer on Congregation Day, hasten to the remembrance of God, and drop all business. That is better for you, if you only knew.", "note": "when the call is made on the day of congregation"}, "4:43": {"en": "O you who believe! Do not approach the prayer while you are drunk, so that you know what you say; nor in a state of impurity—unless you are travelling—until you have bathed. If you are sick, or traveling, or one of you comes from the toilet, or you have had contact with women, and cannot find water, find clean earth and wipe your faces and your hands with it. God is Pardoning and Forgiving.", "note": "purity before prayer; clean earth when water cannot be found"}, "5:6": {"en": "O you who believe! When you rise to pray, wash your faces and your hands and arms to the elbows, and wipe your heads, and wash your feet to the ankles. If you are in a state of impurity, purify yourselves. If you are ill, or travelling, or one of you returns from the toilet, or you had contact with women, and could not find water, then use some clean earth and wipe your faces and hands with it. God does not intend to burden you, but He intends to purify you, and to complete His blessing upon you, that you may be thankful.", "note": "the washing before prayer"}, "1:1": {"en": "In the name of God, the Beneficent, the Merciful.", "note": "In the name of God, the Beneficent, the Merciful"}, "1:2": {"en": "Praise be to God, Lord of the Worlds.", "note": "Praise be to God, Lord of the Worlds"}, "1:3": {"en": "The Beneficent, the Merciful.", "note": "The Beneficent, the Merciful"}, "1:4": {"en": "Master of the Day of Judgment.", "note": "Master of the Day of Judgment"}, "1:5": {"en": "It is You we worship, and upon You we call for help.", "note": "You we worship, and upon You we call for help"}, "1:6": {"en": "Guide us to the straight path.", "note": "Guide us to the straight path"}, "1:7": {"en": "The path of those You have blessed, not of those against whom there is anger, nor of those who are misguided.", "note": "the path of those You have blessed"}};
+const NOTE56 = "Some readings continue the wiping to the feet; the reading printed here says wash.";
+const $m = document.getElementById('main');
+function verse(ref){
+  const v = V[ref]; if(!v) return '';
+  const extra = ref==='5:6' && NOTE56 ? `<p><i>Translator's note: ${NOTE56}</i></p>` : '';
+  return `<div class="verse" id="v-${ref.replace(':','-')}"><span class="ref">${ref}</span> — ${v.en}${extra}</div>`;
+}
+function ev(ref, why){
+  return `<span class="ev" onclick="document.getElementById('v-${ref.replace(':','-')}')?.classList.toggle('show')">&#128214; ${ref} — ${why} (tap to read)</span>${verse(ref)}`;
+}
+function card(title, kicker, body){ return `<p class="kicker">${kicker}</p><h2>${title}</h2>${body}`; }
+const VIEWS = {
+  home: card('Read', 'THE DAY IN THREE MOMENTS',
+    `<div class="card"><div class="step"><b>Dawn</b>Before the day begins — the dawn recital, witnessed. ${ev('24:58','names the dawn prayer')}</div>
+     <div class="step"><b>Afternoon</b>The middle of the working day, guarded. ${ev('30:18','praise in the afternoon')}</div>
+     <div class="step"><b>Sunset</b>As the sun declines into night. ${ev('17:78','decline of the sun to the darkness of the night')}</div></div>
+     <div class="card">The same Book, morning to night: ${ev('11:114','the two ends of the day and the approaches of the night')}</div>`),
+  dawn: card('Dawn', 'PRAYER 01',
+    `<div class="card"><div class="step"><b>When</b>At first light, before the day's work. ${ev('24:58','names the dawn prayer')} ${ev('17:78','the dawn recital is witnessed')}</div>
+     <div class="step"><b>Wash</b>As taught in How to Wash. ${ev('5:6','the washing before prayer')}</div>
+     <div class="step"><b>Words</b>Open with the Opening, standing. ${ev('1:1','the name of God')}</div>
+     <div class="step"><b>Close</b>Remember Him also on your side, sitting or standing, when you finish. ${ev('4:103','remembrance after prayer')}</div></div>`),
+  afternoon: card('Afternoon', 'PRAYER 02',
+    `<div class="card"><div class="step"><b>When</b>In the afternoon of the working day — the middle prayer, guarded. ${ev('30:18','praise in the afternoon')} ${ev('2:238','guard the prayers, and the middle prayer')}</div>
+     <div class="step"><b>The warning and the counsel</b>By the afternoon: mankind is in loss, except those who believe, do good, and counsel each other to truth and patience. ${ev('103:1','by the afternoon')}</div>
+     <div class="step"><b>Wash &amp; Words</b>As at dawn. ${ev('5:6','the washing before prayer')}</div></div>`),
+  sunset: card('Sunset', 'PRAYER 03',
+    `<div class="card"><div class="step"><b>When</b>From the sun's decline toward the darkness of the night. ${ev('17:78','decline of the sun to the darkness of the night')} ${ev('30:17','glory in the evening and in the morning')}</div>
+     <div class="step"><b>The evening prayer</b>Named before you rest. ${ev('24:58','names the evening prayer')}</div>
+     <div class="step"><b>Wash &amp; Words</b>As at dawn. ${ev('5:6','the washing before prayer')}</div>
+     <div class="step"><b>Close</b>Glorify Him in the evening — and again in the morning. ${ev('30:17','glory in the evening and in the morning')}</div></div>`),
+  read: card('When You Read the Quran', 'WHEN YOU READ',
+    `<div class="card"><div class="step"><b>Before the first word</b>“When you read the Quran, you shall seek refuge in God from Satan the rejected.” This one verse is the door of the whole book — the reader is told how to approach it before he is told anything else. ${ev('16:98','seek refuge when you read')}</div>
+     <div class="step"><b>The book of the decree</b>If a man asks, “Where is this book you keep talking about — what exactly are we following?” — the Book answers about itself: this too is a blessed Scripture that We have revealed; follow it, and lead a righteous life, that you may attain mercy. ${ev('6:155','a blessed Scripture — follow it')}</div>
+     <div class="step"><b>Why some cannot hear it</b>When you read the Quran, a barrier is placed between you and those who do not believe in the Hereafter. ${ev('17:45','the invisible barrier')}</div>
+     <div class="step"><b>Preach the Lord by the Quran alone</b>Shields around their minds, deafness in their ears; when you preach your Lord using the Quran alone, they run away in aversion. So the instruction is not “ask and add.” It is: read it, seek refuge, follow it. ${ev('17:46','the Quran alone')}</div></div>`),
+  direction: card('Direction — the Kiblah', 'DIRECTION',
+    `<div class="card"><div class="step"><b>From <span id="qloc">Hays, Kansas</span></b>The Kiblah stands at <span id="qbearing">—</span>\u00b0 clockwise from true north — over the North Atlantic toward Makkah. The direction itself does not wander; what changes by the minute, every day, is the sun that lets you find it.</div>
+     <div class="step"><b>Find it by the sun — right now</b><span id="qsun">Calculating the sun\u2026</span></div>
+     <div class="step"><b>Live compass (if your tablet allows it)</b><button type="button" id="qbtn">Turn on compass</button> <span id="qcompass">or use the sun method above — it needs no permission and never drifts.</span></div>
+     <div class="step"><b>Take it anywhere — your location</b>Now set for <b id="qloc2">this place</b>. Latitude <input id="inlat" size="9"> Longitude <input id="inlon" size="10"> <button type="button" id="btnSaveLoc">Save place</button> <button type="button" id="btnGps">Use my location</button> <button type="button" id="btnHays">Back to Hays</button><br><span id="locmsg">Times and direction follow this place. Your device clock is network-synced — we compute the sun's events to the minute from where you stand.</span></div>
+     <div class="step"><b>The verse</b>Turn your face toward the Sacred Mosque — wherever you may be. ${ev('2:144','turn your face toward the Sacred Mosque')} ${ev('2:149','wherever you come from')}</div></div>`),
+  why: card('Why We Pray', 'WHY WE PRAY',
+    `<div class="card"><div class="step"><b>For remembrance</b>“Perform the prayer for My remembrance.” ${ev('20:14','perform the prayer for My remembrance')}</div>
+     <div class="step"><b>For protection</b>The prayer restrains from indecency and wrongdoing. ${ev('29:45','the prayer restrains')}</div>
+     <div class="step"><b>For help</b>Seek help through patience and prayer. ${ev('2:45','seek help through patience and prayer')}</div>
+     <div class="step"><b>With humility</b>The believers succeed — those humble in their prayers. ${ev('23:1','the believers succeed')} ${ev('23:2','humble in their prayers')}</div>
+     <div class="step"><b>For success</b>He succeeds who purifies himself, remembers the name of his Lord, and prays. ${ev('87:14','he succeeds who purifies himself')} ${ev('87:15','remembers and prays')}</div></div>`),
+  wash: card('How to Wash', 'HOW TO WASH',
+    `<div class="card"><div class="step"><b>Before prayer</b>Wash your faces; your hands and arms to the elbows; wipe your heads; and wash your feet to the ankles. ${ev('5:6','the washing before prayer')}</div>
+     <div class="step"><b>After impurity</b>Purify yourselves, as the same verse teaches. ${ev('5:6','purification')}</div>
+     <div class="step"><b>No water?</b>Use clean earth and wipe your faces and hands — on a journey, in sickness, or when water cannot be found. ${ev('5:6','clean earth when there is no water')} ${ev('4:43','clean earth when water cannot be found')}</div></div>`),
+  how: card('How to Pray', 'HOW TO PRAY',
+    `<div class="card"><div class="step"><b>Direction</b>Turn your face toward the Sacred Mosque — wherever you may be. ${ev('2:144','turn your face toward the Sacred Mosque')} ${ev('2:149','wherever you come from')}</div>
+     <div class="step"><b>Stand</b>Standing before Him. ${ev('22:26','standing, bowing, prostrating')}</div>
+     <div class="step"><b>Bow</b>Bow with those who bow. ${ev('2:43','bow with those who bow')}</div>
+     <div class="step"><b>Prostrate</b>Prostrate and draw near. ${ev('96:19','prostrate and draw near')}</div>
+     <div class="step"><b>The whole arc</b>Bow, prostrate, worship your Lord, and do good. ${ev('22:77','bow, prostrate, worship, do good')}</div>
+     <div class="step"><b>Seen in the faithful</b>Bowing and prostrating, seeking God's bounty and pleasure. ${ev('48:29','bowing and prostrating')}</div>
+     <div class="step"><b>Your voice</b>Not shouted, not whispered — a way between. Call upon God, or call upon the Merciful. ${ev('17:110','a way between')}</div>
+     <div class="step"><b>The words at the heart</b>The Opening: ${ev('1:2','Praise be to God')} ${ev('1:5','You we worship')} ${ev('1:6','guide us to the straight path')} ${ev('1:7','the path of those You have blessed')}</div>
+     <div class="step"><b>Closing praise</b>Praise be to God, who has not taken a son. ${ev('17:111','the closing praise')}</div>
+     <div class="step"><b>On the day of congregation</b>When the call is made, come to the remembrance of God. ${ev('62:9','the day of congregation')}</div>
+     <div class="step"><b>Afterwards</b>Remember God standing, sitting, and on your sides. ${ev('4:103','remembrance after prayer')} ${ev('3:191','standing, sitting, on their sides')}</div>
+     <div class="step"><b>Lying down, sitting down</b>The prayer does not end at standing: remembrance continues sitting, standing, and on your sides — in every state you find yourself. ${ev('3:191','standing, sitting, on their sides')} ${ev('4:103','standing, sitting, on your sides')}</div>
+     <div class="step"><b>When you are sick, or travelling</b>The washing verse itself names you: sick, on a journey, without water. ${ev('5:6','if you are ill, or travelling')} ${ev('4:43','if you are sick, or traveling')}</div>
+     <div class="step"><b>When unclean</b>In a state of impurity, purify yourself before prayer; bathe — and if there is no water, the earth provision below is yours. ${ev('4:43','in a state of impurity, until you have bathed')} ${ev('5:6','if you are in a state of impurity, purify yourselves')}</div>
+     <div class="step"><b>Clean earth — tayammum</b>When water cannot be found: find clean earth and wipe your faces and your hands with it. God does not intend to burden you. ${ev('5:6','use some clean earth')} ${ev('4:43','find clean earth')}</div>
+     <div class="step"><b>In fear, on foot or riding</b>If you are in fear, pray on foot or riding; when you are safe, remember God as He taught you. ${ev('2:239','on foot or riding')}</div>
+     <div class="step"><b>Travelling in danger</b>No blame in shortening the prayer when you travel and fear attack. ${ev('4:101','shortening the prayer in travel and fear')}</div></div>`)
+};
+
+function qiblaBearing(lat, lon){
+  const lat2=21.4225*Math.PI/180, lon2=39.8262*Math.PI/180, lat1=lat*Math.PI/180, lon1=lon*Math.PI/180;
+  const dlon=lon2-lon1;
+  const y=Math.sin(dlon), x=Math.cos(lat1)*Math.tan(lat2)-Math.sin(lat1)*Math.cos(dlon);
+  return (Math.atan2(y,x)*180/Math.PI+360)%360;
+}
+function sunAzimuth(date, lat, lon){ return sunAltAz(date, lat, lon).az; }
+function updateDirection(){
+  const qb=document.getElementById('qbearing'); if(!qb) return;
+  const b=qiblaBearing(LOC.lat, LOC.lon); const qloc=document.getElementById('qloc'); if(qloc) qloc.textContent=LOC.name;
+  qb.textContent=b.toFixed(1);
+  const az=sunAzimuth(new Date(), LOC.lat, LOC.lon);
+  let turn=((b-az+540)%360)-180;
+  const side=turn>0?'right':'left';
+  const q=document.getElementById('qsun');
+  if(q) q.textContent='The sun now stands at '+az.toFixed(1)+'° (clockwise from north). Face the sun, then turn '+Math.abs(turn).toFixed(0)+'° to your '+side+' — that is the Kiblah. It is recalculated every minute, as the sun creeps along its daily arc.';
+
+  const il=document.getElementById('inlat'), io=document.getElementById('inlon'), q2=document.getElementById('qloc2');
+  if(il&&io){ il.value=LOC.lat; io.value=LOC.lon; if(q2) q2.textContent=LOC.name;
+    const sv=document.getElementById('btnSaveLoc'), gp=document.getElementById('btnGps'), hy=document.getElementById('btnHays');
+    if(sv&&!sv.dataset.b){ sv.dataset.b='1'; sv.addEventListener('click', function(){ const la=parseFloat(il.value), lo=parseFloat(io.value); if(isFinite(la)&&isFinite(lo)){ LOC={lat:la, lon:lo, name:la.toFixed(4)+'°, '+lo.toFixed(4)+'°'}; saveLoc(); tick(); updateDirection(); const m=document.getElementById('locmsg'); if(m) m.textContent='Saved. Times and direction now follow '+LOC.name+'.'; } }); }
+    if(hy&&!hy.dataset.b){ hy.dataset.b='1'; hy.addEventListener('click', function(){ LOC={lat:38.8792, lon:-99.3267, name:'Hays, Kansas'}; saveLoc(); tick(); updateDirection(); }); }
+    if(gp&&!gp.dataset.b){ gp.dataset.b='1'; gp.addEventListener('click', function(){ const m=document.getElementById('locmsg'); if(!navigator.geolocation){ if(m) m.textContent='This browser will not share location here — type latitude and longitude instead.'; return; } navigator.geolocation.getCurrentPosition(function(pos){ LOC={lat:pos.coords.latitude, lon:pos.coords.longitude, name:pos.coords.latitude.toFixed(4)+'°, '+pos.coords.longitude.toFixed(4)+'°'}; saveLoc(); tick(); updateDirection(); if(m) m.textContent='Location found. This little buddy now travels with you.'; }, function(){ if(m) m.textContent='Location was not shared — you can type latitude and longitude instead.'; }); }); }
+  }
+  const btn=document.getElementById('qbtn');
+  if(btn && !btn.dataset.bound){
+    btn.dataset.bound='1';
+    btn.addEventListener('click', function(){
+      function on(e){
+        const h=(e.webkitCompassHeading!=null)?e.webkitCompassHeading:(e.absolute&&e.alpha!=null?(360-e.alpha):null);
+        const el=document.getElementById('qcompass');
+        if(h!=null&&el) el.textContent='Compass heading '+h.toFixed(0)+'°. Kiblah at '+b.toFixed(0)+'°: turn '+(((b-h+540)%360)-180).toFixed(0)+'° (positive = right).';
+      }
+      if(window.DeviceOrientationEvent && DeviceOrientationEvent.requestPermission){ DeviceOrientationEvent.requestPermission().then(r=>{ if(r==='granted') window.addEventListener('deviceorientationabsolute', on); }); }
+      else window.addEventListener('deviceorientationabsolute', on);
+    });
+  }
+}
+setInterval(updateDirection, 30000);
+let current='home';
+function render(view){
+  current=view;
+  $m.innerHTML = VIEWS[view] || VIEWS.home; updateDirection();
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current', b.dataset.view===view ? 'page':'false'));
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.view)));
+const rad=Math.PI/180, dayMs=86400000, J1970=2440588, J2000=2451545;
+function toJulian(d){return d.valueOf()/dayMs-0.5+J1970}
+function fromJulian(j){return new Date((j+0.5-J1970)*dayMs)}
+function eclip(l){return 23.4397*rad-0.0000004*rad*l}
+function solarCoords(d){
+  const M=357.5291*rad+0.98560028*rad*d;
+  const C=(1.9148*Math.sin(M)+0.02*Math.sin(2*M)+0.0003*Math.sin(3*M))*rad;
+  const P=102.9372*rad;
+  const L=M+C+P+Math.PI;
+  return {M:M, L:L, dec:Math.asin(Math.sin(L)*Math.sin(eclip(d))), ra:Math.atan2(Math.cos(eclip(d))*Math.sin(L), Math.cos(L))};
+}
+function sunAltAz(date, lat, lon){
+  const lw=-lon*rad, phi=lat*rad, d=toJulian(date)-J2000;
+  const c=solarCoords(d);
+  const H=(280.16*rad+360.9856235*rad*d)-lw-c.ra;
+  const alt=Math.asin(Math.sin(phi)*Math.sin(c.dec)+Math.cos(phi)*Math.cos(c.dec)*Math.cos(H));
+  const az=Math.atan2(Math.sin(H), Math.cos(H)*Math.sin(phi)-Math.tan(c.dec)*Math.cos(phi));
+  return {alt:alt, az:(az*180/Math.PI+180+360)%360};
+}
+function solarTimes(date, lat, lon){
+  const startDay=new Date(date.getFullYear(),date.getMonth(),date.getDate(),0,0,0,0);
+  function altAt(t){ return sunAltAz(new Date(startDay.getTime()+t*60000), lat, lon).alt/rad; } // degrees
+  function cross(target, rising){
+    let prevT=0, prevA=altAt(0);
+    for(let t=2; t<=1440; t+=2){
+      const a=altAt(t);
+      if(rising && prevA<target && a>=target || !rising && prevA>target && a<=target){
+        let lo=prevT, hi=t, alo=prevA;
+        for(let i=0;i<24;i++){ const mid=(lo+hi)/2, am=altAt(mid); if(rising ? am<target : am>target) lo=mid; else hi=mid; }
+        return new Date(startDay.getTime()+((lo+hi)/2)*60000);
+      }
+      prevT=t; prevA=a;
+    }
+    return null;
+  }
+  let noonT=0, maxA=-90;
+  for(let t=0; t<=1440; t+=2){ const a=altAt(t); if(a>maxA){maxA=a; noonT=t;} }
+  let lo=Math.max(0,noonT-2), hi=Math.min(1440,noonT+2);
+  for(let i=0;i<20;i++){ const m1=lo+(hi-lo)/3, m2=hi-(hi-lo)/3; if(altAt(m1)<altAt(m2)) lo=m1; else hi=m2; }
+  const solarNoon=new Date(startDay.getTime()+((lo+hi)/2)*60000);
+  return {
+    firstLight: cross(-6, true),
+    sunrise: cross(-0.833, true),
+    solarNoon: solarNoon,
+    sunset: cross(-0.833, false),
+    nightFall: cross(-6, false)
+  };
+}
+let LOC={lat:38.8792, lon:-99.3267, name:'Hays, Kansas'};
+try{ const saved=localStorage.getItem('tp-location'); if(saved) LOC=JSON.parse(saved); }catch(e){}
+function saveLoc(){ try{ localStorage.setItem('tp-location', JSON.stringify(LOC)); }catch(e){} }
+function fmt(t){return t?t.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}):'—'}
+function tick(){
+  const d=new Date();
+  document.getElementById('date').textContent=d.toLocaleDateString(undefined,{weekday:'long', day:'numeric', month:'long'});
+  document.getElementById('clock').textContent=d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'});
+  const st=solarTimes(d, LOC.lat, LOC.lon);
+  const timesEl=document.getElementById('times'), phaseEl=document.getElementById('phase'), sun=document.getElementById('sun');
+  if(st.sunrise&&st.sunset){
+    const hdr=document.querySelector('header.sky'); const isNight = d.getTime()<st.sunrise.getTime() || d.getTime()>=st.sunset.getTime();
+    if(hdr) hdr.classList.toggle('night', isNight);
+    const tc=document.querySelector('meta[name="theme-color"]'); if(tc) tc.setAttribute('content', isNight?'#0b1420':'#f9ecc9');
+    const midday=st.solarNoon;
+    timesEl.textContent='In '+LOC.name+' today — Dawn breaks '+fmt(st.firstLight)+' · Sunrise '+fmt(st.sunrise)+' · Sun at its height '+fmt(midday)+' · Sunset '+fmt(st.sunset);
+    document.getElementById('t-dawn').textContent=fmt(st.firstLight);
+    document.getElementById('t-afternoon').textContent=fmt(midday);
+    document.getElementById('t-sunset').textContent=fmt(st.sunset);
+    const tom=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1);
+    const stT=solarTimes(tom, LOC.lat, LOC.lon);
+    const wins=[['Dawn window', st.firstLight], ['Afternoon window', midday], ['Sunset window', st.sunset], ['Dawn window (tomorrow)', stT.firstLight]];
+    const now0=d.getTime();
+    const nxt=wins.find(w=>w[1] && w[1].getTime()>now0);
+    const cd=document.getElementById('countdown');
+    if(nxt && cd){
+      let ms=nxt[1].getTime()-now0; const hh=Math.floor(ms/3600000); ms%=3600000; const mm=Math.round(ms/60000);
+      cd.textContent='Next window — '+nxt[0]+': opens in '+(hh>0?hh+'h ':'')+mm+'m, at '+fmt(nxt[1])+'. The Quran gives windows, not appointments: enter anywhere inside it.';
+    }
+    const now=d.getTime(); let phase, frac;
+    if(now<st.firstLight.getTime()){phase='NIGHT — stars, until dawn breaks'; frac=-1;} else if(now<st.sunrise.getTime()){phase='DAWN BREAKS — first light; the dawn recital is witnessed (17:78)'; frac=-0.02;}
+    else if(now<midday.getTime()){phase='MORNING — the sun rising toward its high point'; frac=(now-st.sunrise)/(2*(midday-st.sunrise));}
+    else if(now<st.sunset.getTime()){phase='AFTERNOON — the sun on its arc down; guard the middle prayer (2:238)'; frac=0.5+(now-midday)/(2*(st.sunset-midday));}
+    else {phase='NIGHT — stars over the prairie, until it begins again'; frac=2;}
+    phaseEl.textContent=phase;
+    if(frac>=0&&frac<=1){sun.textContent='\u2600'; sun.style.left=(frac*100)+'%'; sun.style.top=(1.6-Math.sin(frac*Math.PI)*1.2)+'rem';}
+    else {sun.textContent='\u2605'; sun.style.left=(frac<0?'4%':'96%'); sun.style.top='1.4rem';}
+  }
+}
+tick(); setInterval(tick,15000); render('home');
+</script>
+</body>
+</html>
