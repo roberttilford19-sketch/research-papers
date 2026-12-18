@@ -1,0 +1,845 @@
+Clear English Bible — Nehemiah (Chapters 1–13): A Clear English Translation
+
+This completes the Masoretic book of Nehemiah in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic book of Nehemiah (13 chapters, 405 verses) was inserted as a fresh translation made directly from the Masoretic Hebrew under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of the book. The book carries three seams, and the inserted block stands at the Masoretic numbering throughout: the Masoretic verse scheme [11, 20, 38, 17, 19, 19, 72, 18, 37, 40, 36, 47, 31] counts 405 verses — verified on the ground from both Masoretic witnesses and from JPS 1917 as printed, which carries the Masoretic scheme in this book. At the seams the numbering the block replaces divides from the Masoretic numbering: (A) Masoretic 3:33–38 stands as English 4:1–6 and Masoretic 4:1–17 as English 4:7–23; (B) in chapter 7 the Masoretic list has no horses-and-mules verse — the English 7:68 stands in Ezra 2:66 and in the Greek tradition only — so Masoretic 7:68–72 stands as English 7:69–73; (C) Masoretic 10:1 stands as English 9:38 and Masoretic 10:2–40 as English 10:1–39. The ground check before the build settled what the seated text was: a clear-English modernization of the World English Bible Classic in all three files, the Masoretic book alone, one identical draft-history hash in all three; no target carries any second form of the book, and the Daniel/Esther caution was not triggered. The translation was built in six reviser passes (chapters 1–3; 4–6; 7; 8–9; 10–11; 12–13) from the pointed text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 359 of the book's 405 verses, the 46 divergences classified in the build record (22 ketiv/qere presentations, the qere printed; 22 spelling only; and 2 one-letter witness divisions — at 3:33, where the WLC stream reads יְהִי and Sefaria וַיְהִי, the draft following Sefaria and the controls, and at 11:12, where the WLC reads עֹשֵׂי and Sefaria עֹשֵׂה, the rendering identical on either reading) — with JPS 1917 as the open control of record. There are no Bolls drops in Nehemiah. Six independent checker passes that did not build the text read the draft against the pointed line and both controls: C1 (chapters 1–3) returned 69 PASS and no errors; C2 (4–6) 55 PASS and no errors; C3 (7) 72 PASS and no errors; C4 (8–9) 55 PASS and no errors; C5 (10–11) 76 PASS and no errors; C6 (12–13) 78 PASS and no errors — all 405 verses passed as built, with no corrections to apply, and the whole book was re-verified by count. The divine name יהוה stands 17 times in the book — the counts established from both witnesses before the build, by token-level analysis of the pointed text, the two witnesses agreeing at every verse — and prints "Yahweh" at exactly those seats; the seated WEB-based block also counts 17 through the seam map, so no discrepancy seat stands. The designation אלהים in all its forms stands 70 times (אלהים 28; אלהי 15; אלהינו 19; אלהיהם 4; אלהיכם 2; אלהיך 1; אלהיו 1), printing "God" or "gods"; and the divine name אל stands as a designation at exactly three seats (1:5; 9:31; 9:32), printing "God" — 73 God-targets in all. The look-alikes are none of them the designation: the idiom לְאֵל יָדֵנוּ, "in the power of our hand", at 5:5; the place name Beth-el at 7:32 and 11:31, split at the maqqef; אֵלֶּה, "these", at 17 seats; and אָלָה, "an oath", at 10:30 — each settled by pointed inspection. The name שדי does not occur in Nehemiah in either witness: the book's two שדי strings are both sin-pointed — כַּשְׂדִּים, "the Chaldeans", at 9:7, and לִשְׂדֵי, "for the fields of", at 12:44 — and the book prints no "the Almighty". The divine name אֲדֹנָי has five seats (Masoretic numbering): 1:11 and 4:8, the bare name; 3:5, אֲדֹנֵיהֶם, "their Lord" — the nobles of Tekoa would not bend their necks to the work of their Lord, the reading taking the word as the divine name with JPS 1917 and the seated text, the alternative "their lords" standing noted in the open seats; and 8:10 and 10:30, אֲדֹנֵינוּ, "our Lord". The only other אדנ tokens in the book are the names Adonikam (7:18) and Adonijah (10:17). No standalone יהּ seat stands in the book. The directed seats stand as the commission named them: the list of chapter 7 printed entire as the Masoretic text stands, its divergences from the list of Ezra 2 recorded in the open seats and never harmonised into the text — the sons of Azgad number 2,322 here against 1,222 in Ezra 2:12, the sons of Senaah 3,930 against 3,630, the sons of Magbish of Ezra 2:30 have no verse here, the singers number 245 against 200, and the horses-and-mules verse of Ezra 2:66 does not stand in this list at all; the rolls of chapters 10–12 printed entire; and the high-scrutiny chapters printed at full force as the Masoretic text stands — the prayer of chapter 1, the reading of the Torah in chapter 8, the great confession of chapter 9, and chapter 13 entire, neither softened nor struck out. The difference ledger records 309 of the book's 405 verses as differing in wording from both controls (28 differing from JPS 1917 only, 10 from the seated text only, 58 identical to both), and 27 open seats stand recorded, headed by the 22 ketiv/qere seats with the qere printed throughout, the two witness divisions, the three seams, and the chapter 7 list's divergences from Ezra 2. Build record: PACKET-NEHEMIAH.md, LEDGER-NEHEMIAH.md, CHECK-REPORT-NEHEMIAH.md, and OPEN-SEATS-NEHEMIAH.md in the desk's working folder (.tools/fresh-nehemiah/); the reader draft stands at ~/workspace/your_files/NEHEMIAH-FRESH-FROM-HEBREW-DRAFT-2026-11-24.md. The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Nehemiah chapters 1–13 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Nehemiah 1
+
+1 The words of Nehemiah son of Hacaliah. In the month of Chislev, in the twentieth year, while I was in Susa the citadel,
+
+2 Hanani, one of my brothers, came from Judah with some men, and I asked them about the Jews who had escaped, the remnant left from the captivity, and about Jerusalem.
+
+3 They told me, "Those who remain, who were left from the captivity there in the province, are in great trouble and disgrace, and the wall of Jerusalem is broken down and its gates have been burned with fire."
+
+4 When I heard these words, I sat down and wept, and I mourned for days, fasting and praying before the God of heaven.
+
+5 I said, "I beg you, Yahweh, the God of heaven, the great and awesome God, who keeps covenant and steadfast love with those who love him and keep his commandments,
+
+6 let your ear be attentive and your eyes open, to hear the prayer of your servant that I am praying before you now, day and night, for the children of Israel your servants, confessing the sins of the children of Israel that we have sinned against you — I and my father's house have sinned.
+
+7 We have acted very corruptly against you and have not kept the commandments, the statutes, and the ordinances that you commanded your servant Moses.
+
+8 Remember, I beg you, the word that you commanded your servant Moses, saying, 'If you are unfaithful, I will scatter you among the peoples,
+
+9 but if you return to me and keep my commandments and do them, even if your outcasts are at the farthest end of the heavens, I will gather them from there and bring them to the place I have chosen for my name to dwell there.'
+
+10 They are your servants and your people, whom you redeemed by your great power and by your strong hand.
+
+11 Lord, I beg you, let your ear be attentive to the prayer of your servant and to the prayer of your servants who delight to fear your name, and give your servant success today and grant him compassion in the sight of this man." Now I was cupbearer to the king.
+
+Nehemiah 2
+
+1 In the month of Nisan, in the twentieth year of King Artaxerxes, wine was before him, and I took up the wine and gave it to the king. I had never been sad in his presence before.
+
+2 The king said to me, "Why is your face sad, when you are not ill? This can only be sadness of heart." Then I was very much afraid.
+
+3 I said to the king, "Let the king live forever. Why should my face not be sad, when the city, the place of my fathers' graves, lies in ruins and its gates have been destroyed by fire?"
+
+4 The king said to me, "What, then, are you asking for?" So I prayed to the God of heaven.
+
+5 Then I said to the king, "If it pleases the king, and if your servant has found favor in your sight, send me to Judah, to the city of my fathers' graves, so that I may rebuild it."
+
+6 The king said to me — the queen was sitting beside him — "How long will your journey take, and when will you return?" It pleased the king to send me, and I gave him a time.
+
+7 I said to the king, "If it pleases the king, let letters be given me for the governors of Beyond the River, so that they will let me pass through until I come to Judah,
+
+8 and a letter to Asaph, keeper of the king's forest, so that he will give me timber to make beams for the gates of the citadel by the house, for the wall of the city, and for the house I will occupy." The king granted it to me, because the good hand of my God was on me.
+
+9 I came to the governors of Beyond the River and gave them the king's letters. The king had sent officers of the army and horsemen with me.
+
+10 When Sanballat the Horonite and Tobiah the Ammonite servant heard of it, it displeased them greatly that a man had come to seek the good of the children of Israel.
+
+11 I came to Jerusalem and stayed there three days.
+
+12 I rose in the night, I and a few men with me, and I told no one what my God had put in my heart to do for Jerusalem. There was no animal with me except the one I was riding.
+
+13 I went out at night by the Valley Gate, toward the Dragon's Spring and on to the Dung Gate, and I inspected the walls of Jerusalem, which were broken down, and its gates, which had been destroyed by fire.
+
+14 I went on to the Fountain Gate and to the King's Pool, but there was no room for the animal under me to pass.
+
+15 So I went up by the valley at night, inspecting the wall, then I turned back and entered by the Valley Gate and returned.
+
+16 The officials did not know where I had gone or what I was doing, and I had not yet told the Jews, the priests, the nobles, the officials, or the rest who did the work.
+
+17 Then I said to them, "You see the trouble we are in: Jerusalem lies in ruins and its gates have been burned with fire. Come, let us rebuild the wall of Jerusalem, so that we will no longer be a disgrace."
+
+18 I told them of the hand of my God, which had been good to me, and also of the words the king had spoken to me. They said, "Let us rise and build." So they strengthened their hands for the good work.
+
+19 When Sanballat the Horonite, Tobiah the Ammonite servant, and Geshem the Arab heard of it, they mocked us and despised us and said, "What is this thing you are doing? Are you rebelling against the king?"
+
+20 I answered them and said, "The God of heaven — he will give us success. We, his servants, will rise and build. But you have no share, no right, and no memorial in Jerusalem."
+
+Nehemiah 3
+
+1 Then Eliashib the high priest rose with his brothers the priests and built the Sheep Gate. They consecrated it and set up its doors; they consecrated it as far as the Tower of the Hundred, as far as the Tower of Hananel.
+
+2 Next to him the men of Jericho built, and next to them Zaccur son of Imri built.
+
+3 The sons of Hassenaah built the Fish Gate; they laid its beams and set up its doors, its bolts, and its bars.
+
+4 Next to them Meremoth son of Uriah son of Hakkoz repaired, and next to them Meshullam son of Berechiah son of Meshezabel repaired, and next to them Zadok son of Baana repaired.
+
+5 Next to them the Tekoites repaired, but their nobles did not put their necks to the work of their Lord.
+
+6 Joiada son of Paseah and Meshullam son of Besodeiah repaired the Old Gate; they laid its beams and set up its doors, its bolts, and its bars.
+
+7 Next to them Melatiah the Gibeonite and Jadon the Meronothite repaired — the men of Gibeon and of Mizpah — for the seat of the governor of Beyond the River.
+
+8 Next to him Uzziel son of Harhaiah, of the goldsmiths, repaired, and next to him Hananiah son of the perfumers repaired, and they restored Jerusalem as far as the Broad Wall.
+
+9 Next to them Rephaiah son of Hur, ruler of half the district of Jerusalem, repaired.
+
+10 Next to them Jedaiah son of Harumaph repaired, opposite his house, and next to him Hattush son of Hashabneiah repaired.
+
+11 Malchijah son of Harim and Hasshub son of Pahath-moab repaired a second section, and the Tower of the Furnaces.
+
+12 Next to him Shallum son of Hallohesh, ruler of half the district of Jerusalem, repaired — he and his daughters.
+
+13 Hanun and the inhabitants of Zanoah repaired the Valley Gate. They built it and set up its doors, its bolts, and its bars, and a thousand cubits of the wall as far as the Dung Gate.
+
+14 Malchijah son of Rechab, ruler of the district of Beth-haccherem, repaired the Dung Gate. He built it and set up its doors, its bolts, and its bars.
+
+15 Shallun son of Col-hozeh, ruler of the district of Mizpah, repaired the Fountain Gate. He built it, roofed it, and set up its doors, its bolts, and its bars, and the wall of the Pool of Shelah by the king's garden, as far as the steps that go down from the city of David.
+
+16 After him Nehemiah son of Azbuk, ruler of half the district of Beth-zur, repaired as far as the place opposite the graves of David, to the artificial pool, and to the house of the mighty men.
+
+17 After him the Levites repaired — Rehum son of Bani. Next to him Hashabiah, ruler of half the district of Keilah, repaired for his district.
+
+18 After him their brothers repaired — Bavvai son of Henadad, ruler of half the district of Keilah.
+
+19 Next to him Ezer son of Jeshua, ruler of Mizpah, repaired a second section, opposite the ascent to the armory at the corner.
+
+20 After him Baruch son of Zaccai repaired a second section with zeal, from the corner to the entrance of the house of Eliashib the high priest.
+
+21 After him Meremoth son of Uriah son of Hakkoz repaired a second section, from the entrance of the house of Eliashib to the end of the house of Eliashib.
+
+22 After him the priests, the men of the plain, repaired.
+
+23 After them Benjamin and Hasshub repaired opposite their house, and after them Azariah son of Maaseiah son of Ananiah repaired beside his house.
+
+24 After him Binnui son of Henadad repaired a second section, from the house of Azariah to the corner and to the turning.
+
+25 Palal son of Uzai repaired opposite the corner and the tower that juts out from the upper house of the king, by the court of the guard. After him Pedaiah son of Parosh repaired.
+
+26 The temple servants were living on Ophel, as far as the place opposite the Water Gate to the east and the tower that juts out.
+
+27 After him the Tekoites repaired a second section, opposite the great tower that juts out, as far as the wall of Ophel.
+
+28 Above the Horse Gate the priests repaired, each opposite his own house.
+
+29 After them Zadok son of Immer repaired opposite his house, and after him Shemaiah son of Shecaniah, keeper of the East Gate, repaired.
+
+30 After him Hananiah son of Shelemiah and Hanun, the sixth son of Zalaph, repaired a second section. After him Meshullam son of Berechiah repaired opposite his chamber.
+
+31 After him Malchijah, one of the goldsmiths, repaired as far as the house of the temple servants and the merchants, opposite the Gate of the Muster, and as far as the upper chamber of the corner.
+
+32 Between the upper chamber of the corner and the Sheep Gate the goldsmiths and the merchants repaired.
+
+33 When Sanballat heard that we were building the wall, he burned with anger and was greatly indignant, and he mocked the Jews.
+
+34 He spoke before his brothers and the army of Samaria and said, "What are these feeble Jews doing? Will they restore it for themselves? Will they sacrifice? Will they finish in a day? Will they revive the stones from the heaps of rubble, when they are burned?"
+
+35 Tobiah the Ammonite was beside him, and he said, "Even what they are building — if a fox climbed up it, it would break down their stone wall."
+
+36 Hear, our God, for we are despised. Turn their disgrace back on their own heads, and give them up as plunder in a land of captivity.
+
+37 Do not cover their guilt, and do not let their sin be blotted out before you, for they have provoked anger in front of the builders.
+
+38 So we built the wall, and the whole wall was joined together up to half its height, for the people had a heart to work.
+
+Nehemiah 4
+
+1 When Sanballat, Tobiah, the Arabs, the Ammonites, and the Ashdodites heard that the repair of the walls of Jerusalem was going forward and that the breaches were beginning to be closed, they were very angry.
+
+2 And they all conspired together to come and fight against Jerusalem and to throw it into confusion.
+
+3 But we prayed to our God, and because of them we set a guard against them day and night.
+
+4 And Judah said, "The strength of the burden-bearers is failing, and there is a great deal of rubble, and we ourselves cannot build on the wall."
+
+5 And our enemies said, "They will not know and will not see until we come into their midst and kill them and put a stop to the work."
+
+6 And when the Jews who lived near them came, they told us ten times, "From all the places where you turn, they will be upon us."
+
+7 So I stationed men in the lowest parts of the space behind the wall, on the exposed places, and I stationed the people by families with their swords, their spears, and their bows.
+
+8 And I looked and rose and said to the nobles, to the officials, and to the rest of the people, "Do not be afraid of them. Remember the Lord, who is great and awesome, and fight for your brothers, your sons and your daughters, your wives and your houses."
+
+9 And when our enemies heard that it had become known to us and that God had frustrated their plan, we all returned to the wall, each to his work.
+
+10 From that day on, half of my servants did the work, and half of them held the spears, the shields, the bows, and the breastplates, and the leaders stood behind all the house of Judah.
+
+11 Those who built on the wall and those who carried burdens loaded them, each doing the work with one hand and holding his weapon with the other.
+
+12 And the builders each had his sword fastened at his side while he built, and the one who sounded the trumpet was beside me.
+
+13 And I said to the nobles, to the officials, and to the rest of the people, "The work is great and spread out, and we are separated on the wall, far from one another.
+
+14 Wherever you hear the sound of the trumpet, gather there to us; our God will fight for us."
+
+15 So we did the work, and half of them held the spears from the rising of dawn until the stars came out.
+
+16 At that time also I said to the people, "Let each man and his servant spend the night inside Jerusalem, so that they may be a guard for us by night and work by day."
+
+17 Neither I nor my brothers nor my servants nor the men of the guard who followed me took off our clothes; each kept his weapon at the water.
+
+Nehemiah 5
+
+1 There was a great outcry of the people and their wives against their Jewish brothers.
+
+2 There were those who said, "Our sons and our daughters are many with us. Let us get grain, so that we may eat and live."
+
+3 There were those who said, "We are giving our fields, our vineyards, and our houses as pledges. Let us get grain because of the famine."
+
+4 There were those who said, "We have borrowed silver for the king's tax on our fields and our vineyards."
+
+5 "Yet now our flesh is like the flesh of our brothers, our children like their children, and see, we are forcing our sons and our daughters into slavery, and some of our daughters have already been enslaved, and it is not in the power of our hand, for our fields and our vineyards belong to others."
+
+6 I was very angry when I heard their outcry and these words.
+
+7 I pondered the matter in my heart, and I contended with the nobles and the officials and said to them, "You are charging interest, each man from his brother." And I held a great assembly against them.
+
+8 And I said to them, "We ourselves, as far as we were able, have bought back our Jewish brothers who had been sold to the nations. Will you now sell your brothers again, and will they be sold to us?" Then they were silent and found no answer.
+
+9 And I said, "The thing you are doing is not good. Should you not walk in the fear of our God, because of the reproach of the nations, our enemies?
+
+10 I too, and my brothers and my servants, have been lending them silver and grain. Let us abandon this interest, please.
+
+11 Restore to them today, please, their fields, their vineyards, their olive groves, and their houses, and the hundredth part of the silver and the grain, the new wine, and the oil that you have been lending them at interest."
+
+12 Then they said, "We will restore them and will demand nothing from them. We will do just as you say." Then I called the priests and made them swear to do according to this promise.
+
+13 I also shook out the fold of my garment and said, "So may God shake out every man who does not uphold this promise from his house and from his labor. So may he be shaken out and emptied." And all the assembly said, "Amen," and praised Yahweh. And the people did according to this promise.
+
+14 Moreover, from the day I was appointed to be their governor in the land of Judah, from the twentieth year to the thirty-second year of King Artaxerxes, twelve years, I and my brothers did not eat the governor's bread.
+
+15 The earlier governors who were before me laid heavy burdens on the people and took from them bread and wine, besides forty shekels of silver. Even their servants ruled over the people. But I did not do so, because of the fear of God.
+
+16 I also held fast to the work on this wall, and we bought no field, and all my servants were gathered there for the work.
+
+17 The Jews and the officials, one hundred and fifty men, and those who came to us from the nations around us, were at my table.
+
+18 What was prepared for each day was one ox and six choice sheep; birds were also prepared for me, and every ten days an abundance of all kinds of wine. Yet with all this I did not demand the governor's bread, because the service was heavy on this people.
+
+19 Remember me, my God, for good, for all that I have done for this people.
+
+Nehemiah 6
+
+1 When it was reported to Sanballat, Tobiah, Geshem the Arab, and the rest of our enemies that I had built the wall and that no breach remained in it — though at that time I had not yet set up doors in the gates —
+
+2 Sanballat and Geshem sent to me, saying, "Come, let us meet together in the villages in the plain of Ono." But they were plotting to do me harm.
+
+3 So I sent messengers to them, saying, "I am doing a great work and cannot come down. Why should the work stop while I leave it and come down to you?"
+
+4 They sent to me in this same way four times, and I answered them in this same way.
+
+5 Then Sanballat sent his servant to me in this same way a fifth time, with an open letter in his hand,
+
+6 in which was written: "It is reported among the nations, and Gashmu says it, that you and the Jews are planning to rebel. That is why you are building the wall, and you would become their king, according to these reports.
+
+7 And you have also set up prophets to proclaim about you in Jerusalem, saying, 'There is a king in Judah!' And now these reports will be heard by the king. So now come, and let us take counsel together."
+
+8 Then I sent to him, saying, "None of the things you say have happened; you are inventing them out of your own heart."
+
+9 For they were all trying to frighten us, saying, "Their hands will grow weak from the work, and it will not be done." But now, strengthen my hands.
+
+10 I went to the house of Shemaiah son of Delaiah son of Mehetabel, who was confined, and he said, "Let us meet together in the house of God, inside the temple, and let us shut the doors of the temple, for they are coming to kill you; by night they are coming to kill you."
+
+11 And I said, "Should a man like me flee? And who like me could enter the temple and live? I will not enter."
+
+12 Then I recognized that God had not sent him, for he had spoken the prophecy against me, and Tobiah and Sanballat had hired him.
+
+13 He was hired for this purpose, so that I would be afraid and act in that way and sin, and so that they would have an evil report, in order to disgrace me.
+
+14 Remember, my God, Tobiah and Sanballat according to these deeds of theirs, and also Noadiah the prophetess and the rest of the prophets who were trying to frighten me.
+
+15 So the wall was completed on the twenty-fifth day of Elul, in fifty-two days.
+
+16 And when all our enemies heard of it and all the nations around us saw it, they fell greatly in their own eyes, for they knew that this work had been done by our God.
+
+17 Also in those days the nobles of Judah sent many letters to Tobiah, and letters from Tobiah came to them.
+
+18 For many in Judah were bound by oath to him, because he was the son-in-law of Shecaniah son of Arah, and his son Jehohanan had married the daughter of Meshullam son of Berechiah.
+
+19 They also spoke of his good deeds before me and reported my words to him. Tobiah sent letters to frighten me.
+
+Nehemiah 7
+
+1 When the wall had been built and I had hung the doors, the gatekeepers, the singers, and the Levites were appointed.
+
+2 I put my brother Hanani, together with Hananiah the commander of the fortress, in charge of Jerusalem, for he was a trustworthy man and feared God more than many.
+
+3 I said to them, "The gates of Jerusalem are not to be opened until the sun is hot, and while the guards are still standing at their posts, let the doors be shut and barred; and set watches from among the inhabitants of Jerusalem, each man at his post and each man opposite his own house."
+
+4 The city was wide and spacious, but the people in it were few, and the houses had not been rebuilt.
+
+5 Then my God put it into my heart to assemble the nobles, the officials, and the people, so that they could be enrolled by family; and I found the book of the genealogy of those who had come up first, and I found written in it:
+
+6 These are the people of the province who came up from the captivity of the exiles whom Nebuchadnezzar king of Babylon had carried away, and who returned to Jerusalem and to Judah, each to his own town,
+
+7 who came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah. The number of the men of the people of Israel:
+
+8 The descendants of Parosh: two thousand one hundred seventy-two.
+
+9 The descendants of Shephatiah: three hundred seventy-two.
+
+10 The descendants of Arah: six hundred fifty-two.
+
+11 The descendants of Pahath-moab, through the descendants of Jeshua and Joab: two thousand eight hundred eighteen.
+
+12 The descendants of Elam: one thousand two hundred fifty-four.
+
+13 The descendants of Zattu: eight hundred forty-five.
+
+14 The descendants of Zaccai: seven hundred sixty.
+
+15 The descendants of Binnui: six hundred forty-eight.
+
+16 The descendants of Bebai: six hundred twenty-eight.
+
+17 The descendants of Azgad: two thousand three hundred twenty-two.
+
+18 The descendants of Adonikam: six hundred sixty-seven.
+
+19 The descendants of Bigvai: two thousand sixty-seven.
+
+20 The descendants of Adin: six hundred fifty-five.
+
+21 The descendants of Ater, of Hezekiah: ninety-eight.
+
+22 The descendants of Hashum: three hundred twenty-eight.
+
+23 The descendants of Bezai: three hundred twenty-four.
+
+24 The descendants of Hariph: one hundred twelve.
+
+25 The descendants of Gibeon: ninety-five.
+
+26 The men of Bethlehem and Netophah: one hundred eighty-eight.
+
+27 The men of Anathoth: one hundred twenty-eight.
+
+28 The men of Beth-azmaveth: forty-two.
+
+29 The men of Kiriath-jearim, Chephirah, and Beeroth: seven hundred forty-three.
+
+30 The men of Ramah and Geba: six hundred twenty-one.
+
+31 The men of Michmas: one hundred twenty-two.
+
+32 The men of Beth-el and Ai: one hundred twenty-three.
+
+33 The men of the other Nebo: fifty-two.
+
+34 The descendants of the other Elam: one thousand two hundred fifty-four.
+
+35 The descendants of Harim: three hundred twenty.
+
+36 The descendants of Jericho: three hundred forty-five.
+
+37 The descendants of Lod, Hadid, and Ono: seven hundred twenty-one.
+
+38 The descendants of Senaah: three thousand nine hundred thirty.
+
+39 The priests: the descendants of Jedaiah, of the house of Jeshua: nine hundred seventy-three.
+
+40 The descendants of Immer: one thousand fifty-two.
+
+41 The descendants of Pashhur: one thousand two hundred forty-seven.
+
+42 The descendants of Harim: one thousand seventeen.
+
+43 The Levites: the descendants of Jeshua, of Kadmiel, of the descendants of Hodevah: seventy-four.
+
+44 The singers: the descendants of Asaph: one hundred forty-eight.
+
+45 The gatekeepers: the descendants of Shallum, the descendants of Ater, the descendants of Talmon, the descendants of Akkub, the descendants of Hatita, and the descendants of Shobai: one hundred thirty-eight.
+
+46 The temple servants: the descendants of Ziha, the descendants of Hasupha, the descendants of Tabbaoth,
+
+47 the descendants of Keros, the descendants of Sia, the descendants of Padon,
+
+48 the descendants of Lebanah, the descendants of Hagaba, the descendants of Salmai,
+
+49 the descendants of Hanan, the descendants of Giddel, the descendants of Gahar,
+
+50 the descendants of Reaiah, the descendants of Rezin, the descendants of Nekoda,
+
+51 the descendants of Gazzam, the descendants of Uzza, the descendants of Paseah,
+
+52 the descendants of Besai, the descendants of Meunim, the descendants of Nephishesim,
+
+53 the descendants of Bakbuk, the descendants of Hakupha, the descendants of Harhur,
+
+54 the descendants of Bazlith, the descendants of Mehida, the descendants of Harsha,
+
+55 the descendants of Barkos, the descendants of Sisera, the descendants of Temah,
+
+56 the descendants of Neziah, and the descendants of Hatipha.
+
+57 The descendants of Solomon's servants: the descendants of Sotai, the descendants of Sophereth, the descendants of Perida,
+
+58 the descendants of Jaala, the descendants of Darkon, the descendants of Giddel,
+
+59 the descendants of Shephatiah, the descendants of Hattil, the descendants of Pochereth-hazzebaim, and the descendants of Amon.
+
+60 All the temple servants and the descendants of Solomon's servants together: three hundred ninety-two.
+
+61 And these were the ones who came up from Tel-melah, Tel-harsha, Cherub, Addon, and Immer, but they could not show their father's house or their descent, whether they belonged to Israel:
+
+62 the descendants of Delaiah, the descendants of Tobiah, and the descendants of Nekoda: six hundred forty-two.
+
+63 And among the priests: the descendants of Hobaiah, the descendants of Hakkoz, and the descendants of Barzillai, who had taken a wife from the daughters of Barzillai the Gileadite and was called by their name.
+
+64 These searched for their entry in the genealogical register, but it was not found, so they were declared unfit and excluded from the priesthood.
+
+65 The governor told them that they must not eat of the most holy things until a priest should arise with Urim and Thummim.
+
+66 The whole assembly together numbered forty-two thousand three hundred sixty,
+
+67 besides their male and female servants, who numbered seven thousand three hundred thirty-seven; and they had two hundred forty-five singers, men and women.
+
+68 Their camels: four hundred thirty-five; their donkeys: six thousand seven hundred twenty.
+
+69 Some of the heads of the fathers' houses gave toward the work; the governor gave to the treasury one thousand darics of gold, fifty basins, and five hundred thirty priests' tunics.
+
+70 And some of the heads of the fathers' houses gave to the treasury for the work twenty thousand darics of gold and two thousand two hundred minas of silver.
+
+71 And what the rest of the people gave was twenty thousand darics of gold, two thousand minas of silver, and sixty-seven priests' tunics.
+
+72 So the priests, the Levites, the gatekeepers, the singers, some of the people, the temple servants, and all Israel settled in their towns. And when the seventh month came, the children of Israel were in their towns.
+
+Nehemiah 8
+
+1 All the people gathered as one man into the open square that was before the Water Gate, and they told Ezra the scribe to bring the book of the Torah of Moses, which Yahweh had commanded Israel.
+
+2 Ezra the priest brought the Torah before the assembly, from man to woman and everyone who could hear with understanding, on the first day of the seventh month.
+
+3 He read from it before the open square that was before the Water Gate, from the morning light until midday, in the presence of the men, the women, and those who could understand, and the ears of all the people were turned to the book of the Torah.
+
+4 Ezra the scribe stood on a wooden platform that they had made for the purpose, and beside him stood Mattithiah, Shema, Anaiah, Uriah, Hilkiah, and Maaseiah on his right, and on his left Pedaiah, Mishael, Malchijah, Hashum, Hashbaddanah, Zechariah, and Meshullam.
+
+5 Ezra opened the book in the sight of all the people, for he was above all the people, and when he opened it, all the people stood.
+
+6 Ezra blessed Yahweh, the great God, and all the people answered, "Amen, Amen," lifting up their hands, and they bowed low and prostrated themselves before Yahweh with their faces to the ground.
+
+7 Jeshua, Bani, Sherebiah, Jamin, Akkub, Shabbethai, Hodiah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, Pelaiah, and the Levites helped the people understand the Torah, and the people stood in their place.
+
+8 They read in the book, in the Torah of God, clearly, and they set out the sense, so that the people understood the reading.
+
+9 Nehemiah, who was the governor, and Ezra the priest, the scribe, and the Levites who taught the people said to all the people, "This day is holy to Yahweh your God; do not mourn and do not weep," for all the people were weeping when they heard the words of the Torah.
+
+10 He said to them, "Go, eat rich food and drink sweet drinks, and send portions to anyone who has nothing prepared, for this day is holy to our Lord; do not be grieved, for the joy of Yahweh is your strength."
+
+11 The Levites calmed all the people, saying, "Be quiet, for the day is holy, and do not be grieved."
+
+12 All the people went to eat and to drink, to send portions, and to make great rejoicing, because they had understood the words that had been made known to them.
+
+13 On the second day the heads of the fathers' houses of all the people, the priests, and the Levites gathered to Ezra the scribe, to give attention to the words of the Torah.
+
+14 They found written in the Torah what Yahweh had commanded through Moses, that the children of Israel should dwell in shelters at the feast in the seventh month,
+
+15 and that they should make it heard and pass a proclamation through all their cities and in Jerusalem, saying, "Go out to the hill country and bring olive branches, branches of the oil tree, myrtle branches, palm branches, and branches of leafy trees, to make shelters, as it is written."
+
+16 The people went out and brought them, and made shelters for themselves, each on his roof and in their courts, and in the courts of the house of God, and in the open square of the Water Gate and in the open square of the Gate of Ephraim.
+
+17 All the assembly of those who had returned from the captivity made shelters and dwelt in the shelters, for since the days of Joshua son of Nun the children of Israel had not done so until that day, and there was very great joy.
+
+18 He read in the book of the Torah of God day by day, from the first day to the last day, and they kept the feast seven days, and on the eighth day there was a solemn assembly, according to the rule.
+
+Nehemiah 9
+
+1 On the twenty-fourth day of this month the children of Israel assembled with fasting, in sackcloth, with earth on them.
+
+2 The offspring of Israel separated themselves from all foreigners, and they stood and confessed their sins and the iniquities of their fathers.
+
+3 They rose up in their place and read in the book of the Torah of Yahweh their God for a fourth of the day, and for another fourth they confessed and bowed down before Yahweh their God.
+
+4 Jeshua, Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani stood on the platform of the Levites and cried with a loud voice to Yahweh their God.
+
+5 The Levites, Jeshua, Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah, said, "Stand up and bless Yahweh your God from everlasting to everlasting; and let them bless your glorious name, which is exalted above all blessing and praise."
+
+6 You alone are Yahweh; you made the heavens, the heaven of heavens with all their host, the earth and all that is on it, the seas and all that is in them, and you give life to them all, and the host of heaven bows down to you.
+
+7 You are Yahweh, the God who chose Abram and brought him out of Ur of the Chaldeans and set his name as Abraham.
+
+8 You found his heart faithful before you and made a covenant with him to give the land of the Canaanite, the Hittite, the Amorite, the Perizzite, the Jebusite, and the Girgashite, to give it to his offspring, and you kept your words, for you are righteous.
+
+9 You saw the affliction of our fathers in Egypt, and you heard their cry at the Red Sea.
+
+10 You gave signs and wonders against Pharaoh, against all his servants, and against all the people of his land, for you knew that they had acted arrogantly against them, and you made a name for yourself, as it is this day.
+
+11 You split the sea before them, and they passed through the midst of the sea on dry ground, and you threw their pursuers into the depths like a stone into the mighty waters.
+
+12 With a pillar of cloud you led them by day, and with a pillar of fire by night, to light for them the way in which they should go.
+
+13 You came down on Mount Sinai and spoke with them from heaven, and you gave them right judgments and true laws, good statutes and commandments.
+
+14 You made known to them your holy Sabbath, and you commanded them commandments, statutes, and a law through Moses your servant.
+
+15 You gave them bread from heaven for their hunger and brought water out of the rock for them for their thirst, and you told them to go in to possess the land that you had lifted up your hand to give them.
+
+16 But they and our fathers acted arrogantly, stiffened their neck, and did not listen to your commandments.
+
+17 They refused to listen and did not remember your wonders that you had done among them; they stiffened their neck and, in their rebellion, appointed a head to return to their bondage. But you are ready to pardon, gracious and merciful, slow to anger and abounding in steadfast love, and you did not abandon them.
+
+18 Even when they made for themselves a cast calf and said, "This is your God who brought you up from Egypt," and committed great provocations,
+
+19 you, in your great mercies, did not abandon them in the wilderness. The pillar of cloud did not depart from over them by day, to lead them on the way, nor the pillar of fire by night, to light for them the way in which they should go.
+
+20 You gave your good Spirit to instruct them, and you did not withhold your manna from their mouth, and you gave them water for their thirst.
+
+21 For forty years you sustained them in the wilderness, and they lacked nothing; their clothes did not wear out, and their feet did not swell.
+
+22 You gave them kingdoms and peoples and allotted them district by district, and they possessed the land of Sihon, the land of the king of Heshbon, and the land of Og king of Bashan.
+
+23 You multiplied their children like the stars of heaven and brought them into the land that you had told their fathers to enter and possess.
+
+24 The children entered and possessed the land, and you subdued before them the inhabitants of the land, the Canaanites, and gave them into their hand, along with their kings and the peoples of the land, to do with them as they wished.
+
+25 They captured fortified cities and a rich land and possessed houses full of every good thing, hewn cisterns, vineyards, olive groves, and fruit trees in abundance; they ate, were satisfied, grew fat, and delighted themselves in your great goodness.
+
+26 But they were disobedient and rebelled against you and threw your Torah behind their back; they killed your prophets, who had warned them to turn them back to you, and they committed great provocations.
+
+27 You gave them into the hand of their adversaries, who oppressed them, and in the time of their distress they cried to you, and you heard from heaven, and in your great mercies you gave them saviors, who saved them from the hand of their adversaries.
+
+28 When they had rest, they again did evil before you, and you left them in the hand of their enemies, who ruled over them; but they turned and cried to you, and you heard from heaven and delivered them in your mercies many times.
+
+29 You warned them in order to bring them back to your Torah, but they acted arrogantly and did not listen to your commandments; they sinned against your judgments, by which a person who does them shall live; they turned a stubborn shoulder, stiffened their neck, and would not listen.
+
+30 You bore with them for many years and warned them by your Spirit through your prophets, but they gave no ear, and you gave them into the hand of the peoples of the lands.
+
+31 In your great mercies you did not make an end of them and did not abandon them, for you are a gracious and merciful God.
+
+32 Now, therefore, our God, the great, mighty, and awesome God, who keeps the covenant and steadfast love, let not all the hardship that has found us seem little before you, to our kings, our princes, our priests, our prophets, our fathers, and all your people, from the days of the kings of Assyria until this day.
+
+33 You are righteous in all that has come upon us, for you have acted faithfully, and we have acted wickedly.
+
+34 Our kings, our princes, our priests, and our fathers have not kept your Torah, nor paid attention to your commandments and your testimonies with which you warned them.
+
+35 In their kingdom, and in your great goodness that you gave them, and in the broad and rich land that you set before them, they did not serve you and did not turn from their evil deeds.
+
+36 Behold, we are slaves today, and as for the land that you gave to our fathers to eat its fruit and its goodness, we are slaves in it.
+
+37 Its produce goes in abundance to the kings whom you have set over us because of our sins; they rule over our bodies and over our livestock as they please, and we are in great distress.
+
+Nehemiah 10
+
+1 And in spite of all this, we are making a firm covenant and putting it in writing, and our leaders, our Levites, and our priests are on the sealed document.
+
+2 Those who sealed it were: Nehemiah the governor, the son of Hacaliah, and Zedekiah,
+
+3 Seraiah, Azariah, Jeremiah;
+
+4 Pashhur, Amariah, Malchijah;
+
+5 Hattush, Shebaniah, Malluch;
+
+6 Harim, Meremoth, Obadiah;
+
+7 Daniel, Ginnethon, Baruch;
+
+8 Meshullam, Abijah, Mijamin;
+
+9 Maaziah, Bilgai, Shemaiah. These were the priests.
+
+10 And the Levites: Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel;
+
+11 and their brothers, Shebaniah, Hodiah, Kelita, Pelaiah, Hanan;
+
+12 Mica, Rehob, Hashabiah;
+
+13 Zaccur, Sherebiah, Shebaniah;
+
+14 Hodiah, Bani, Beninu.
+
+15 The chiefs of the people: Parosh, Pahath-moab, Elam, Zattu, Bani;
+
+16 Bunni, Azgad, Bebai;
+
+17 Adonijah, Bigvai, Adin;
+
+18 Ater, Hezekiah, Azzur;
+
+19 Hodiah, Hashum, Bezai;
+
+20 Hariph, Anathoth, Nebai;
+
+21 Magpiash, Meshullam, Hezir;
+
+22 Meshezabel, Zadok, Jaddua;
+
+23 Pelatiah, Hanan, Anaiah;
+
+24 Hoshea, Hananiah, Hasshub;
+
+25 Hallohesh, Pilha, Shobek;
+
+26 Rehum, Hashabnah, Maaseiah;
+
+27 and Ahiah, Hanan, Anan;
+
+28 Malluch, Harim, Baanah.
+
+29 And the rest of the people, the priests, the Levites, the gatekeepers, the singers, the temple servants, and all who had separated themselves from the peoples of the lands to the law of God, their wives, their sons, and their daughters, everyone who knew and understood,
+
+30 joined themselves to their brothers, their nobles, and entered into a curse and an oath, to walk in the law of God, which was given through Moses the servant of God, and to keep and do all the commandments of Yahweh our Lord, and his judgments and his statutes;
+
+31 and that we would not give our daughters to the peoples of the land, nor take their daughters for our sons;
+
+32 and if the peoples of the land bring wares or any grain on the Sabbath day to sell, we will not buy from them on the Sabbath or on a holy day, and we will forgo the seventh year and the claiming back of every debt.
+
+33 We also laid on ourselves the obligation to give a third of a shekel yearly for the service of the house of our God:
+
+34 for the bread of the Presence, for the regular grain offering, for the regular burnt offering, for the Sabbaths, for the new moons, for the appointed festivals, for the holy things, and for the sin offerings to make atonement for Israel, and for all the work of the house of our God.
+
+35 And we cast lots, the priests, the Levites, and the people, for the wood offering, to bring it to the house of our God, according to our ancestral houses, at appointed times, year by year, to burn on the altar of Yahweh our God, as it is written in the law;
+
+36 and to bring the firstfruits of our ground and the firstfruits of all the fruit of every tree, year by year, to the house of Yahweh;
+
+37 and the firstborn of our sons and of our cattle, as it is written in the law, and the firstborn of our herds and of our flocks, to bring to the house of our God, to the priests who minister in the house of our God;
+
+38 and we will bring the first of our dough, our contributions, and the fruit of every tree, new wine and oil, to the priests, to the chambers of the house of our God, and the tithe of our ground to the Levites, for they, the Levites, collect the tithe in all our farming towns.
+
+39 And the priest, a son of Aaron, shall be with the Levites when the Levites take the tithe, and the Levites shall bring up the tithe of the tithe to the house of our God, to the chambers of the storehouse.
+
+40 For the sons of Israel and the sons of Levi shall bring the contribution of the grain, the new wine, and the oil to the chambers, where are the vessels of the sanctuary and the priests who minister and the gatekeepers and the singers; and we will not abandon the house of our God.
+
+Nehemiah 11
+
+1 The leaders of the people lived in Jerusalem, and the rest of the people cast lots to bring one out of ten to live in Jerusalem, the holy city, and the nine parts to live in the other cities.
+
+2 And the people blessed all the men who volunteered to live in Jerusalem.
+
+3 These are the heads of the province who lived in Jerusalem; but in the cities of Judah everyone lived on his own property in their cities: Israel, the priests, the Levites, the temple servants, and the sons of Solomon's servants.
+
+4 And in Jerusalem lived some of the sons of Judah and some of the sons of Benjamin. Of the sons of Judah: Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of Shephatiah, the son of Mahalalel, of the sons of Perez;
+
+5 and Maaseiah the son of Baruch, the son of Colhozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of the Shilonite.
+
+6 All the sons of Perez who lived in Jerusalem were four hundred sixty-eight valiant men.
+
+7 And these are the sons of Benjamin: Sallu the son of Meshullam, the son of Joed, the son of Pedaiah, the son of Kolaiah, the son of Maaseiah, the son of Ithiel, the son of Jeshaiah.
+
+8 And after him, Gabbai and Sallai, nine hundred twenty-eight.
+
+9 And Joel the son of Zichri was their overseer, and Judah the son of Hassenuah was second over the city.
+
+10 Of the priests: Jedaiah the son of Joiarib, Jachin,
+
+11 Seraiah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, the ruler of the house of God,
+
+12 and their brothers who did the work of the house, eight hundred twenty-two; and Adaiah the son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashhur, the son of Malchijah,
+
+13 and his brothers, heads of ancestral houses, two hundred forty-two; and Amashsai the son of Azarel, the son of Ahzai, the son of Meshillemoth, the son of Immer,
+
+14 and their brothers, mighty men of valor, one hundred twenty-eight; and their overseer was Zabdiel, the son of Haggedolim.
+
+15 And of the Levites: Shemaiah the son of Hasshub, the son of Azrikam, the son of Hashabiah, the son of Bunni;
+
+16 and Shabbethai and Jozabad, of the heads of the Levites, were over the outside work of the house of God.
+
+17 And Mattaniah the son of Mica, the son of Zabdi, the son of Asaph, who was the chief to begin the thanksgiving in prayer, and Bakbukiah, the second among his brothers; and Abda the son of Shammua, the son of Galal, the son of Jeduthun.
+
+18 All the Levites in the holy city were two hundred eighty-four.
+
+19 And the gatekeepers, Akkub, Talmon, and their brothers who kept watch at the gates, were one hundred seventy-two.
+
+20 And the rest of Israel, the priests, and the Levites were in all the cities of Judah, each in his inheritance.
+
+21 And the temple servants lived in Ophel, and Ziha and Gishpa were over the temple servants.
+
+22 And the overseer of the Levites in Jerusalem was Uzzi the son of Bani, the son of Hashabiah, the son of Mattaniah, the son of Mica, of the sons of Asaph, the singers, who were in charge of the work of the house of God.
+
+23 For there was a command from the king concerning them, and a settled provision for the singers, as each day required.
+
+24 And Pethahiah the son of Meshezabel, of the sons of Zerah the son of Judah, was at the king's hand in all matters concerning the people.
+
+25 And as for the villages in their fields, some of the sons of Judah lived in Kiriath-arba and its towns, and in Dibon and its towns, and in Jekabzeel and its villages,
+
+26 and in Jeshua, and in Moladah, and in Beth-pelet,
+
+27 and in Hazar-shual, and in Beer-sheba and its towns,
+
+28 and in Ziklag, and in Meconah and its towns,
+
+29 and in En-rimmon, and in Zorah, and in Jarmuth,
+
+30 Zanoah, Adullam, and their villages, Lachish and its fields, Azekah and its towns; and they settled from Beer-sheba to the valley of Hinnom.
+
+31 And the sons of Benjamin lived from Geba onward, in Michmas and Aijah, and in Beth-el and its towns,
+
+32 in Anathoth, Nob, and Ananiah,
+
+33 Hazor, Ramah, Gittaim,
+
+34 Hadid, Zeboim, Neballat,
+
+35 Lod, and Ono, the valley of the craftsmen.
+
+36 And of the Levites, some divisions of Judah belonged to Benjamin.
+
+Nehemiah 12
+
+1 These are the priests and the Levites who came up with Zerubbabel son of Shealtiel and with Jeshua: Seraiah, Jeremiah, Ezra,
+
+2 Amariah, Malluch, Hattush,
+
+3 Shecaniah, Rehum, Meremoth,
+
+4 Iddo, Ginnethoi, Abijah,
+
+5 Mijamin, Maadiah, Bilgah,
+
+6 Shemaiah, Joiarib, Jedaiah,
+
+7 Sallu, Amok, Hilkiah, Jedaiah. These were the heads of the priests and of their brothers in the days of Jeshua.
+
+8 And the Levites: Jeshua, Binnui, Kadmiel, Sherebiah, Judah, and Mattaniah, who was in charge of the thanksgiving songs, he and his brothers.
+
+9 And Bakbukiah and Unni, their brothers, stood opposite them in their divisions.
+
+10 Jeshua fathered Joiakim, Joiakim fathered Eliashib, and Eliashib fathered Joiada,
+
+11 and Joiada fathered Jonathan, and Jonathan fathered Jaddua.
+
+12 In the days of Joiakim, the priests who were heads of the fathers' houses were: for Seraiah, Meraiah; for Jeremiah, Hananiah;
+
+13 for Ezra, Meshullam; for Amariah, Jehohanan;
+
+14 for Melicu, Jonathan; for Shebaniah, Joseph;
+
+15 for Harim, Adna; for Meraioth, Helkai;
+
+16 for Iddo, Zechariah; for Ginnethon, Meshullam;
+
+17 for Abijah, Zichri; for Miniamin; for Moadiah, Piltai;
+
+18 for Bilgah, Shammua; for Shemaiah, Jehonathan;
+
+19 for Joiarib, Mattenai; for Jedaiah, Uzzi;
+
+20 for Sallai, Kallai; for Amok, Eber;
+
+21 for Hilkiah, Hashabiah; for Jedaiah, Nethanel.
+
+22 The Levites in the days of Eliashib, Joiada, Johanan, and Jaddua were written down as heads of fathers' houses, and so were the priests, up to the reign of Darius the Persian.
+
+23 The sons of Levi, heads of the fathers' houses, were written in the book of the chronicles, as far as the days of Johanan son of Eliashib.
+
+24 The heads of the Levites were Hashabiah, Sherebiah, and Jeshua son of Kadmiel, with their brothers opposite them, to praise and to give thanks by the command of David, the man of God, division beside division.
+
+25 Mattaniah, Bakbukiah, Obadiah, Meshullam, Talmon, and Akkub were gatekeepers, keeping watch at the storehouses of the gates.
+
+26 These lived in the days of Joiakim son of Jeshua son of Jozadak, and in the days of Nehemiah the governor and of Ezra the priest, the scribe.
+
+27 At the dedication of the wall of Jerusalem, they sought out the Levites from all their places to bring them to Jerusalem, to hold the dedication with gladness, with thanksgivings and with song, with cymbals, harps, and lyres.
+
+28 The sons of the singers gathered together, from the plain around Jerusalem and from the villages of the Netophathites,
+
+29 and from Beth-gilgal and from the fields of Geba and Azmaveth, for the singers had built themselves villages around Jerusalem.
+
+30 The priests and the Levites purified themselves, and they purified the people, the gates, and the wall.
+
+31 Then I brought the leaders of Judah up onto the wall, and I set out two great thanksgiving processions. One went to the right along the top of the wall, toward the Dung Gate.
+
+32 Behind them went Hoshaiah and half the leaders of Judah,
+
+33 and Azariah, Ezra, and Meshullam,
+
+34 Judah, Benjamin, Shemaiah, and Jeremiah,
+
+35 and some of the priests' sons with trumpets: Zechariah son of Jonathan son of Shemaiah son of Mattaniah son of Micaiah son of Zaccur son of Asaph,
+
+36 and his brothers Shemaiah, Azarel, Milalai, Gilalai, Maai, Nethanel, Judah, and Hanani, with the instruments of song of David, the man of God; and Ezra the scribe went before them.
+
+37 At the Fountain Gate, straight ahead, they went up by the steps of the City of David, at the ascent of the wall, above the house of David, as far as the Water Gate on the east.
+
+38 The second thanksgiving procession went in the opposite direction, and I followed behind it, with half the people, along the top of the wall, past the Tower of the Furnaces, as far as the Broad Wall,
+
+39 and above the Gate of Ephraim, and by the Old Gate and by the Fish Gate and the Tower of Hananel and the Tower of the Hundred, as far as the Sheep Gate; and they halted at the Gate of the Guard.
+
+40 So the two thanksgiving processions took their stand in the house of God, and I and half the officials with me,
+
+41 and the priests Eliakim, Maaseiah, Miniamin, Micaiah, Elioenai, Zechariah, and Hananiah, with trumpets,
+
+42 and Maaseiah, Shemaiah, Eleazar, Uzzi, Jehohanan, Malchijah, Elam, and Ezer. The singers raised their voices, with Jezrahiah as overseer.
+
+43 They offered great sacrifices on that day and rejoiced, for God had made them rejoice with great joy; the women and the children also rejoiced, and the joy of Jerusalem was heard from far away.
+
+44 On that day men were appointed over the chambers for the stores, for the contributions, for the firstfruits, and for the tithes, to gather into them, from the fields of the cities, the portions fixed by the Torah for the priests and the Levites; for Judah rejoiced over the priests and the Levites who stood in their service.
+
+45 They kept the charge of their God and the charge of the purification, and so did the singers and the gatekeepers, by the command of David and of Solomon his son.
+
+46 For in the days of David and Asaph, long ago, there were chiefs of the singers, and songs of praise and thanksgiving to God.
+
+47 All Israel, in the days of Zerubbabel and in the days of Nehemiah, gave the portions of the singers and the gatekeepers, the due of each day on its day; they set apart what was for the Levites, and the Levites set apart what was for the sons of Aaron.
+
+Nehemiah 13
+
+1 On that day they read from the book of Moses in the hearing of the people, and it was found written in it that no Ammonite or Moabite should ever enter the assembly of God,
+
+2 because they did not meet the sons of Israel with bread and water, but hired Balaam against them to curse them — yet our God turned the curse into a blessing.
+
+3 When they heard the Torah, they separated all the mixed element from Israel.
+
+4 Before this, Eliashib the priest, who had been put over the chambers of the house of our God, was close kin to Tobiah,
+
+5 and he had made him a large chamber, where before they used to put the grain offering, the frankincense, the vessels, and the tithe of the grain, the new wine, and the oil, commanded for the Levites, the singers, and the gatekeepers, and the contribution for the priests.
+
+6 Through all this I was not in Jerusalem, for in the thirty-second year of Artaxerxes king of Babylon I had gone to the king, and after some days I asked permission from the king.
+
+7 I came to Jerusalem and learned of the evil that Eliashib had done for Tobiah, making him a chamber in the courts of the house of God.
+
+8 It grieved me greatly, and I threw all the household goods of Tobiah out of the chamber.
+
+9 Then I gave the order, and they purified the chambers, and I brought back there the vessels of the house of God, with the grain offering and the frankincense.
+
+10 I learned that the portions of the Levites had not been given, and that the Levites and the singers who did the work had fled, each to his own field.
+
+11 I contended with the officials and said, "Why is the house of God abandoned?" And I gathered them and set them back at their posts.
+
+12 Then all Judah brought the tithe of the grain, the new wine, and the oil into the storehouses.
+
+13 I put Shelemiah the priest, Zadok the scribe, and Pedaiah of the Levites in charge of the storehouses, and beside them Hanan son of Zaccur son of Mattaniah, for they were counted faithful, and it fell to them to distribute to their brothers.
+
+14 Remember me, my God, for this, and do not wipe out my acts of kindness that I have done for the house of my God and for its services.
+
+15 In those days I saw in Judah men treading winepresses on the Sabbath, bringing in heaps and loading them on donkeys, and also wine, grapes, figs, and every kind of load, and bringing them into Jerusalem on the Sabbath day; and I warned them on the day they sold provisions.
+
+16 The Tyrians who lived there brought in fish and every kind of ware, and sold them on the Sabbath to the sons of Judah, and in Jerusalem.
+
+17 I contended with the nobles of Judah and said to them, "What is this evil thing that you are doing, profaning the Sabbath day?
+
+18 Did your fathers not do just this, and did our God not bring all this evil upon us and upon this city? And you are adding wrath upon Israel by profaning the Sabbath."
+
+19 When the gates of Jerusalem fell into shadow before the Sabbath, I gave the order and the doors were shut, and I ordered that they not be opened until after the Sabbath; and I stationed some of my servants at the gates, so that no load should come in on the Sabbath day.
+
+20 The traders and sellers of every kind of ware spent the night outside Jerusalem once or twice.
+
+21 I warned them and said to them, "Why do you spend the night in front of the wall? If you do it again, I will lay a hand on you." From that time they did not come on the Sabbath.
+
+22 I told the Levites to purify themselves and come and guard the gates, to keep the Sabbath day holy. Remember this also for me, my God, and spare me according to the greatness of your kindness.
+
+23 In those days I also saw the Jews who had married women of Ashdod, of Ammon, and of Moab.
+
+24 Half their children spoke Ashdodite and could not speak the language of Judah, but spoke in the tongue of this people or that.
+
+25 I contended with them and cursed them; I struck some of the men and pulled out their hair, and I made them swear by God: "You shall not give your daughters to their sons, and you shall not take their daughters for your sons or for yourselves."
+
+26 Did Solomon king of Israel not sin by these very things? Among the many nations there was no king like him; he was loved by his God, and God set him as king over all Israel — yet even him the foreign women led into sin.
+
+27 Shall we then listen to you, to do all this great evil, breaking faith with our God by marrying foreign women?
+
+28 One of the sons of Joiada son of Eliashib the high priest was son-in-law to Sanballat the Horonite, and I drove him away from me.
+
+29 Remember them, my God, because they have defiled the priesthood and the covenant of the priesthood and of the Levites.
+
+30 So I purified them from everything foreign, and I set the priests and the Levites to their charges, each in his work,
+
+31 and provided for the wood offering at appointed times, and for the firstfruits. Remember me, my God, for good.

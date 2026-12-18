@@ -1,0 +1,71 @@
+Clear English Bible — Zephaniah (Chapters 1–3): A Clear English Translation
+
+This completes the Masoretic book of Zephaniah in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic chapters of Zephaniah (3 chapters, 53 verses) were inserted as a fresh translation made directly from the Masoretic Hebrew under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of those chapters. The Masoretic and English numberings are identical for this book, so the block keeps its bounds exactly — no reseat was needed, and the block header is unchanged. The translation was built in two reviser passes (Masoretic chapters 1–2; chapter 3) from the Masoretic text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 50 of the book's 53 verses, the three divergences classified in the build record (two ketiv/qere presentation, at 2:7 and 2:9; one spelling only, at 2:8) — with JPS 1917 as the open control of record. Two independent checker passes that did not build the text read the draft against the Hebrew line and both controls: chapters 1–2 passed with zero errors; chapter 3 yielded one error, at 3:18, where the draft had printed the seated control's removal reading against the Hebrew's gathering verb — corrected with the checker's exact replacement text and re-verified by count before insertion. The divine name יהוה stands 34 times in the book — no banked benchmark existed, so the count was established from both witnesses before the build; the two witnesses agree at every verse — and prints "Yahweh" at every seat; no standalone יהּ seat stands in Zephaniah. The difference ledger records all 53 of the book's verses as differing materially from the seated text or the open control, and 19 open seats stand recorded. The directed seats stand as the commission named them: 1:7 (הס מפני אדני יהוה printed as it stands, "Be silent before the Lord Yahweh"); 1:14–16 (the Day of Yahweh at full force, unsoftened); 2:3 ("Seek Yahweh, all you humble of the earth... seek humility; perhaps you will be hidden on the day of Yahweh's anger", the "perhaps" at full uncertainty); 3:5 ("Yahweh is righteous in her midst; he does no wrong"); 3:9 ("For then I will change the speech of the peoples to a pure speech, that all of them may call on the name of Yahweh"); 3:17 (יחריש באהבתו printed as it stands, "he will be quiet in his love", the modern re-readings recorded in the open seats and not printed); and 3:20 (the closing restoration as the Hebrew stands). One brief discrepancy stands on the record: the wave brief's expected scheme, [18, 20, 15], transposed chapters 2 and 3; the seated text, the open control, and both witnesses stand at [18, 15, 20], and the build follows the witnesses. Build record: PACKET-ZEPHANIAH.md, LEDGER-ZEPHANIAH.md, CHECK-REPORT-ZEPHANIAH.md, and OPEN-SEATS-ZEPHANIAH.md in the desk's working folder (.tools/fresh-zephaniah/). The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Zephaniah chapters 1–3 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Zephaniah 1
+
+1 The word of Yahweh that came to Zephaniah son of Cushi, son of Gedaliah, son of Amariah, son of Hezekiah, in the days of Josiah son of Amon, king of Judah.
+2 I will utterly sweep away everything from the face of the earth, says Yahweh.
+3 I will sweep away human and beast; I will sweep away the birds of the sky and the fish of the sea, and the stumbling blocks with the wicked; and I will cut off humankind from the face of the earth, says Yahweh.
+4 I will stretch out my hand against Judah and against all the inhabitants of Jerusalem, and I will cut off from this place the remnant of Baal, the name of the idolatrous priests with the priests.
+5 and those who bow down on the rooftops to the host of heaven, and those who bow down and swear to Yahweh and swear by Malcam.
+6 and those who have turned back from following Yahweh, and those who have not sought Yahweh or inquired of him.
+7 Be silent before the Lord Yahweh; for the day of Yahweh is near, for Yahweh has prepared a sacrifice; he has consecrated his guests.
+8 It will be on the day of Yahweh's sacrifice that I will punish the princes, the king's sons, and all who are clothed in foreign clothing.
+9 On that day I will punish all who leap over the threshold, who fill their master's house with violence and deceit.
+10 On that day, says Yahweh, there will be a sound of crying from the Fish Gate, and wailing from the Second Quarter, and a great crashing from the hills.
+11 Wail, you inhabitants of Maktesh, for all the people of Canaan are undone; all who are laden with silver are cut off.
+12 At that time I will search Jerusalem with lamps and punish the men who are settled on their dregs, who say in their heart: Yahweh will not do good, and he will not do harm.
+13 Their wealth will become plunder and their houses a desolation; they will build houses but not live in them, and plant vineyards but not drink their wine.
+14 The great day of Yahweh is near, near and hurrying greatly; the sound of the day of Yahweh is bitter, and the mighty man cries out there.
+15 That day is a day of wrath, a day of trouble and distress, a day of devastation and desolation, a day of darkness and gloom, a day of cloud and thick darkness.
+16 a day of trumpet and battle shout against the fortified cities and against the high corner towers.
+17 I will bring distress on humankind, and they will walk like the blind, because they have sinned against Yahweh; their blood will be poured out like dust and their flesh like dung.
+18 Neither their silver nor their gold will be able to save them on the day of Yahweh's wrath; in the fire of his jealousy the whole earth will be consumed, for he will make a complete, indeed a terrifying, end of all the inhabitants of the earth.
+
+Zephaniah 2
+
+1 Gather together, gather together, you nation that has no shame,
+2 before the decree takes effect, before the day passes like chaff, before the burning anger of Yahweh comes upon you, before the day of Yahweh's anger comes upon you.
+3 Seek Yahweh, all you humble of the earth, who have carried out his ordinances; seek righteousness, seek humility; perhaps you will be hidden on the day of Yahweh's anger.
+4 For Gaza will be forsaken and Ashkelon a desolation; Ashdod will be driven out at noon, and Ekron will be uprooted.
+5 Woe to the inhabitants of the seacoast, the nation of the Cherethites! The word of Yahweh is against you, Canaan, land of the Philistines; I will destroy you until no inhabitant remains.
+6 The seacoast will become pastures, with huts for shepherds and folds for flocks.
+7 The coast will belong to the remnant of the house of Judah; they will graze on it, and in the houses of Ashkelon they will lie down in the evening, for Yahweh their God will care for them and restore their fortunes.
+8 I have heard the taunting of Moab and the revilings of the children of Ammon, with which they taunted my people and magnified themselves against their border.
+9 Therefore, as I live, says Yahweh of Armies, the God of Israel, Moab will be like Sodom and the children of Ammon like Gomorrah, a place overrun with nettles and salt pits, a desolation forever; the remnant of my people will plunder them, and the remnant of my nation will inherit them.
+10 This will be theirs in return for their pride, because they taunted and boasted against the people of Yahweh of Armies.
+11 Yahweh will be terrifying to them, for he will starve all the gods of the earth; and all the coasts of the nations will bow down to him, each from its place.
+12 You Cushites too will be slain by my sword.
+13 He will stretch out his hand against the north and destroy Assyria, and make Nineveh a desolation, dry as the wilderness.
+14 Flocks will lie down in her midst, every kind of wild animal; both the pelican and the porcupine will lodge on her capitals; a voice will sing in the window; desolation will be on the threshold, for her cedar work will be laid bare.
+15 This is the exultant city that lived securely, that said in her heart: I am, and there is no one besides me. How she has become a desolation, a resting place for wild animals! Everyone who passes by her will hiss and shake his hand.
+
+Zephaniah 3
+
+1 Woe to her who is rebellious and polluted, the oppressing city!
+2 She did not obey the voice; she did not receive correction; she did not trust in Yahweh; she did not draw near to her God.
+3 Her princes in her midst are roaring lions; her judges are evening wolves; they leave no bone for the morning.
+4 Her prophets are reckless, men of treachery; her priests have profaned what is holy; they have done violence to the law.
+5 Yahweh is righteous in her midst; he does no wrong. Every morning he brings his justice to light; he does not fail, but the unrighteous knows no shame.
+6 I have cut off nations; their battlements are desolate; I have laid waste their streets, so that no one passes by; their cities are destroyed, so that there is no man, no inhabitant.
+7 I said: Surely you will fear me; you will receive correction, so that her dwelling will not be cut off, according to all that I have appointed concerning her. But they rose early and corrupted all their doings.
+8 Therefore wait for me, says Yahweh, until the day that I rise up to the prey; for my decision is to gather the nations, to assemble the kingdoms, to pour out on them my indignation, all my fierce anger; for all the earth will be devoured by the fire of my jealousy.
+9 For then I will change the speech of the peoples to a pure speech, that all of them may call on the name of Yahweh, to serve him with one consent.
+10 From beyond the rivers of Cush, my worshipers, the daughter of my dispersed people, will bring my offering.
+11 In that day you will not be ashamed for all your doings in which you transgressed against me; for then I will remove from your midst your proudly exulting ones, and you will no longer be haughty on my holy mountain.
+12 I will leave in your midst an afflicted and poor people, and they will take refuge in the name of Yahweh.
+13 The remnant of Israel will do no wrong and will not speak lies, and no deceitful tongue will be found in their mouth; for they will feed and lie down, and no one will make them afraid.
+14 Sing, daughter of Zion; shout, Israel; be glad and rejoice with all your heart, daughter of Jerusalem.
+15 Yahweh has taken away your judgments; he has cast out your enemy. The King of Israel, Yahweh, is in your midst; you will fear evil no more.
+16 In that day it will be said to Jerusalem: Do not be afraid, Zion; do not let your hands grow weak.
+17 Yahweh your God is in your midst, a mighty one who saves; he will rejoice over you with gladness; he will be quiet in his love; he will exult over you with singing.
+18 I will gather those who grieve, far from the appointed feast; they are from you, and reproach has been a burden upon her.
+19 See, at that time I will deal with all those who afflict you; I will save the lame and gather the driven away, and I will make them a praise and a name in all the earth where they were shamed.
+20 At that time I will bring you in, and at that time I will gather you; for I will make you a name and a praise among all the peoples of the earth, when I restore your fortunes before your eyes, says Yahweh.

@@ -1,0 +1,589 @@
+Clear English Bible — Ezra (Chapters 1–10): A Clear English Translation
+
+This completes the Masoretic book of Ezra in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic book of Ezra (10 chapters, 280 verses) was inserted as a fresh translation made directly from the Masoretic Hebrew and Biblical Aramaic under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of the book. The book carries no seams: the Masoretic verse scheme [11, 70, 13, 24, 17, 22, 28, 36, 15, 44] and the numbering it replaces count the same 280 verses with the same per-chapter counts — verified on the ground from both Masoretic witnesses, from JPS 1917 as printed, and from the seated scheme — so every verse stands at its own number and the block header is unchanged. The ground check before the build settled what the seated text was: a clear-English modernization of the World English Bible Classic in all three files, the Masoretic book alone, one identical draft-history hash in all three; no target carries any second form of the book — no Greek Ezra material stands in any target — and the Daniel/Esther caution was not triggered. The translation was built in six reviser passes (chapters 1–2; 3–4; 5–6; 7; 8; 9–10) from the pointed text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 237 of the book's 280 verses, the 43 divergences classified in the build record (29 ketiv/qere presentations, the qere printed; 11 spelling only, final ה/א orthography in the Aramaic; 1 encoding only, at 4:14; and 2 Bolls drops — at 5:15, where the WLC stream drops the word שא, "take", leaving a stray א, and at 10:14, where it drops the shin of שרינו, "our princes" — where the draft follows Sefaria and the controls) — with JPS 1917 as the open control of record. The Biblical Aramaic sections (4:8–6:18 and 7:12–26) were built from the pointed text of both witnesses exactly as the Hebrew was. Six independent checker passes that did not build the text read the draft against the pointed line and both controls: C1 (chapters 1–2) returned 81 PASS and no errors; C2 (3–4) 37 PASS and no errors; C3 (5–6) 39 PASS and no errors; C4 (7) 28 PASS and no errors; C5 (8) 35 PASS and 1 error; C6 (9–10) 59 PASS and no errors — 279 verses passed as built, and the one error (8:14, where the draft printed the ketiv name "Zabbud" at a ketiv/qere seat) was corrected with the checker's exact replacement text, printing the qere "Zaccur", and the whole book was then re-verified by count. The divine name יהוה stands 37 times in the book — the counts established from both witnesses before the build, by token-level analysis of the pointed text, the two witnesses agreeing at every verse — and prints "Yahweh" at exactly those seats; the seated WEB-based block also counts 37, verse by verse, so no discrepancy seat stands. The designation אלהים in all its forms, Hebrew and Aramaic together, stands 98 times (אלהים 12; אלהי 18; אלהיו 4; אלהיכם 1; אלהינו 20; אלהא 21; the bare אֱלָהּ 12; אלההם 2; אלהך 6; אלהכם 2), printing "God" or "gods"; and the look-alikes are none of them the designation — אֵלֶּה, "these", at 11 seats on the qere text, and אֲלֵהֶם, "to them", at 6:21, 8:28 and 10:10 — each settled by pointed inspection. The divine name אל has no designation seat in this book: its two tsere tokens are the place name Beth-el at 2:28, split at the maqqef, and the Aramaic demonstrative אֵל, "these", at 5:15 — the qere there — which prints "these". The name שדי does not occur in Ezra in either witness — no שדי-string token stands in the book, the Chaldeans of the Aramaic being spelled כסדאי, with samekh — and the book prints no "the Almighty". The divine name אֲדֹנָי has exactly one seat, at 10:3, pointed with the qamats in both witnesses, and prints "the Lord" there ("according to the counsel of the Lord"), with JPS 1917, the open control of record, which prints "the LORD" at the same seat; the seated text reads "my lord" there, and that division of the controls stands recorded in the open seats. The only other אדנ tokens in the book are the name Adonikam (2:13; 8:13). No standalone יהּ seat stands in the book. The directed seats stand as the commission named them: the list of chapter 2 printed entire as the Masoretic text stands; the letters of chapters 4–7 printed entire — the officials' letter and Artaxerxes' reply in chapter 4, Tattenai's letter and Darius' decree in chapters 5–6, and the royal letter of 7:12–26 in its Aramaic; and chapters 9–10 printed at full force as the Masoretic text stands, Ezra's prayer entire and the assembly's covenant and list entire, neither softened nor struck out. The difference ledger records 221 of the book's 280 verses as differing in wording from both controls (22 differing from JPS 1917 only, 7 from the seated text only, 30 identical to both), and 23 open seats stand recorded, headed by the 30 ketiv/qere seats with the qere printed throughout, the two Bolls drops, the presentational division of the qere itself at 4:7, and the divided controls at 10:3. Build record: PACKET-EZRA.md, LEDGER-EZRA.md, CHECK-REPORT-EZRA.md, and OPEN-SEATS-EZRA.md in the desk's working folder (.tools/fresh-ezra/); the reader draft stands at ~/workspace/your_files/EZRA-FRESH-FROM-HEBREW-DRAFT-2026-11-24.md. The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Ezra chapters 1–10 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Ezra 1
+
+1 In the first year of Cyrus king of Persia, so that Yahweh's word spoken through Jeremiah would be fulfilled, Yahweh stirred the spirit of Cyrus king of Persia, and he sent a proclamation throughout his whole kingdom and also put it in writing, saying:
+
+2 "Cyrus king of Persia says this: Yahweh, the God of heaven, has given me all the kingdoms of the earth, and he has charged me to build him a house in Jerusalem, which is in Judah.
+
+3 Whoever among you belongs to all his people, may his God be with him; let him go up to Jerusalem, which is in Judah, and build the house of Yahweh, the God of Israel — he is God — which is in Jerusalem.
+
+4 And whoever remains, in any place where he is living as a stranger, let the people of his place support him with silver, with gold, with goods, and with livestock, besides the freewill offering for the house of God which is in Jerusalem."
+
+5 Then the heads of the fathers' households of Judah and Benjamin rose up, with the priests and the Levites — everyone whose spirit God had stirred to go up to build the house of Yahweh which is in Jerusalem.
+
+6 All their neighbours strengthened their hands with articles of silver, with gold, with goods, with livestock, and with precious things, besides everything that was freely offered.
+
+7 King Cyrus also brought out the vessels of the house of Yahweh, which Nebuchadnezzar had carried away from Jerusalem and placed in the house of his gods;
+
+8 Cyrus king of Persia brought them out by the hand of Mithredath the treasurer, and he counted them out to Sheshbazzar, the prince of Judah.
+
+9 This was their number: thirty basins of gold, one thousand basins of silver, twenty-nine knives,
+
+10 thirty bowls of gold, four hundred ten silver bowls of a second kind, and one thousand other vessels.
+
+11 All the vessels of gold and silver came to five thousand four hundred. Sheshbazzar brought them all up when the exiles were brought up from Babylon to Jerusalem.
+
+Ezra 2
+
+1 These are the people of the province who came up out of the captivity of the exiles whom Nebuchadnezzar king of Babylon had carried away to Babylon, and they returned to Jerusalem and Judah, each to his own city;
+
+2 they came with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah. The number of the men of the people of Israel:
+
+3 The descendants of Parosh, two thousand one hundred seventy-two.
+
+4 The descendants of Shephatiah, three hundred seventy-two.
+
+5 The descendants of Arah, seven hundred seventy-five.
+
+6 The descendants of Pahath-moab, of the descendants of Jeshua and Joab, two thousand eight hundred twelve.
+
+7 The descendants of Elam, one thousand two hundred fifty-four.
+
+8 The descendants of Zattu, nine hundred forty-five.
+
+9 The descendants of Zaccai, seven hundred sixty.
+
+10 The descendants of Bani, six hundred forty-two.
+
+11 The descendants of Bebai, six hundred twenty-three.
+
+12 The descendants of Azgad, one thousand two hundred twenty-two.
+
+13 The descendants of Adonikam, six hundred sixty-six.
+
+14 The descendants of Bigvai, two thousand fifty-six.
+
+15 The descendants of Adin, four hundred fifty-four.
+
+16 The descendants of Ater, of Hezekiah, ninety-eight.
+
+17 The descendants of Bezai, three hundred twenty-three.
+
+18 The descendants of Jorah, one hundred twelve.
+
+19 The descendants of Hashum, two hundred twenty-three.
+
+20 The descendants of Gibbar, ninety-five.
+
+21 The descendants of Bethlehem, one hundred twenty-three.
+
+22 The men of Netophah, fifty-six.
+
+23 The men of Anathoth, one hundred twenty-eight.
+
+24 The descendants of Azmaveth, forty-two.
+
+25 The descendants of Kiriath-arim, Chephirah, and Beeroth, seven hundred forty-three.
+
+26 The descendants of Ramah and Geba, six hundred twenty-one.
+
+27 The men of Michmas, one hundred twenty-two.
+
+28 The men of Beth-el and Ai, two hundred twenty-three.
+
+29 The descendants of Nebo, fifty-two.
+
+30 The descendants of Magbish, one hundred fifty-six.
+
+31 The descendants of the other Elam, one thousand two hundred fifty-four.
+
+32 The descendants of Harim, three hundred twenty.
+
+33 The descendants of Lod, Hadid, and Ono, seven hundred twenty-five.
+
+34 The descendants of Jericho, three hundred forty-five.
+
+35 The descendants of Senaah, three thousand six hundred thirty.
+
+36 The priests: the descendants of Jedaiah, of the house of Jeshua, nine hundred seventy-three.
+
+37 The descendants of Immer, one thousand fifty-two.
+
+38 The descendants of Pashhur, one thousand two hundred forty-seven.
+
+39 The descendants of Harim, one thousand seventeen.
+
+40 The Levites: the descendants of Jeshua and Kadmiel, of the descendants of Hodaviah, seventy-four.
+
+41 The singers: the descendants of Asaph, one hundred twenty-eight.
+
+42 The descendants of the gatekeepers: the descendants of Shallum, the descendants of Ater, the descendants of Talmon, the descendants of Akkub, the descendants of Hatita, and the descendants of Shobai, one hundred thirty-nine in all.
+
+43 The temple servants: the descendants of Ziha, the descendants of Hasupha, the descendants of Tabbaoth,
+
+44 the descendants of Keros, the descendants of Siaha, the descendants of Padon,
+
+45 the descendants of Lebanah, the descendants of Hagabah, the descendants of Akkub,
+
+46 the descendants of Hagab, the descendants of Shalmai, the descendants of Hanan,
+
+47 the descendants of Giddel, the descendants of Gahar, the descendants of Reaiah,
+
+48 the descendants of Rezin, the descendants of Nekoda, the descendants of Gazzam,
+
+49 the descendants of Uzza, the descendants of Paseah, the descendants of Besai,
+
+50 the descendants of Asnah, the descendants of Meunim, the descendants of Nephusim,
+
+51 the descendants of Bakbuk, the descendants of Hakupha, the descendants of Harhur,
+
+52 the descendants of Bazluth, the descendants of Mehida, the descendants of Harsha,
+
+53 the descendants of Barkos, the descendants of Sisera, the descendants of Temah,
+
+54 the descendants of Neziah, and the descendants of Hatipha.
+
+55 The descendants of Solomon's servants: the descendants of Sotai, the descendants of Hassophereth, the descendants of Peruda,
+
+56 the descendants of Jaalah, the descendants of Darkon, the descendants of Giddel,
+
+57 the descendants of Shephatiah, the descendants of Hattil, the descendants of Pochereth-hazzebaim, and the descendants of Ami.
+
+58 All the temple servants and the descendants of Solomon's servants came to three hundred ninety-two.
+
+59 These are the ones who came up from Tel-melah, Tel-harsha, Cherub, Addan, and Immer, but they could not show their fathers' households or their descent, whether they belonged to Israel:
+
+60 the descendants of Delaiah, the descendants of Tobiah, and the descendants of Nekoda, six hundred fifty-two.
+
+61 And among the descendants of the priests: the descendants of Habaiah, the descendants of Hakkoz, and the descendants of Barzillai, who had taken a wife from the daughters of Barzillai the Gileadite and was called by their name.
+
+62 These searched for their record among those enrolled by genealogy, but it was not found, so they were excluded from the priesthood as unclean.
+
+63 The governor told them that they must not eat from the most holy things until a priest arose with Urim and Thummim.
+
+64 The whole assembly together numbered forty-two thousand three hundred sixty,
+
+65 besides their male servants and their female servants, who numbered seven thousand three hundred thirty-seven; and they had two hundred male and female singers.
+
+66 Their horses were seven hundred thirty-six, and their mules two hundred forty-five;
+
+67 their camels were four hundred thirty-five, and their donkeys six thousand seven hundred twenty.
+
+68 When some of the heads of the fathers' households came to the house of Yahweh which is in Jerusalem, they gave freewill offerings for the house of God, to raise it up on its foundation.
+
+69 According to their ability they gave to the treasury for the work sixty-one thousand darics of gold, five thousand minas of silver, and one hundred priestly garments.
+
+70 So the priests, the Levites, some of the people, the singers, the gatekeepers, and the temple servants settled in their cities, and all Israel in their cities.
+
+Ezra 3
+
+1 When the seventh month came, and the children of Israel were in the cities, the people gathered as one man to Jerusalem.
+
+2 Jeshua son of Jozadak rose, with his brothers the priests, and Zerubbabel son of Shealtiel, with his brothers, and they built the altar of the God of Israel, to offer burnt offerings on it, as written in the law of Moses, the man of God.
+
+3 They set the altar on its bases, for fear was on them because of the peoples of the lands, and they offered burnt offerings on it to Yahweh, burnt offerings in the morning and in the evening.
+
+4 They kept the feast of shelters, as written, and offered the daily burnt offerings by number, according to the ordinance, as each day's duty required.
+
+5 And afterward came the continual burnt offering, and the offerings for the new moons and for all the consecrated appointed feasts of Yahweh, and for anyone who willingly offered a freewill offering to Yahweh.
+
+6 From the first day of the seventh month they began to offer burnt offerings to Yahweh, but the foundation of Yahweh's temple had not yet been laid.
+
+7 They gave money to the quarrymen and the carpenters, and food, drink, and oil to the Sidonians and the Tyrians, to bring cedar trees from Lebanon by sea to Joppa, according to the grant Cyrus king of Persia had given them.
+
+8 In the second year of their coming to the house of God at Jerusalem, in the second month, Zerubbabel son of Shealtiel and Jeshua son of Jozadak began, with the rest of their brothers the priests and the Levites and all who had come from the captivity to Jerusalem, and they appointed the Levites from twenty years old and upward to oversee the work of the house of Yahweh.
+
+9 Jeshua stood with his sons and his brothers, Kadmiel and his sons, the sons of Judah, as one, to oversee those doing the work in the house of God; also the sons of Henadad, with their sons and their brothers the Levites.
+
+10 When the builders laid the foundation of Yahweh's temple, the priests stood in their vestments with trumpets, and the Levites, the sons of Asaph, with cymbals, to praise Yahweh according to the direction of David king of Israel.
+
+11 They sang responsively in praise and thanks to Yahweh: "For he is good, for his steadfast love endures forever toward Israel." And all the people shouted with a great shout in praise to Yahweh, because the foundation of the house of Yahweh had been laid.
+
+12 But many of the priests and Levites and heads of the fathers' houses, the old men who had seen the first house, wept with a loud voice as this house's foundation was laid before their eyes, while many shouted aloud for joy, raising their voices.
+
+13 The people could not distinguish the sound of the joyful shout from the sound of the people's weeping, for the people shouted with a great shout, and the sound was heard far away.
+
+Ezra 4
+
+1 When the adversaries of Judah and Benjamin heard that the children of the exile were building a temple to Yahweh, the God of Israel,
+
+2 they drew near to Zerubbabel and to the heads of the fathers' houses and said to them, "Let us build with you, for like you we seek your God, and to him we have been sacrificing since the days of Esarhaddon king of Assyria, who brought us up here."
+
+3 Zerubbabel, Jeshua, and the rest of the heads of the fathers' houses of Israel said to them, "You have no part with us in building a house to our God; we ourselves together will build to Yahweh, the God of Israel, as Cyrus king of Persia has commanded us."
+
+4 Then the people of the land weakened the hands of the people of Judah and frightened them from building,
+
+5 and they hired counselors against them to frustrate their plan, all the days of Cyrus king of Persia, until the reign of Darius king of Persia.
+
+6 In the reign of Ahasuerus, at the beginning of his reign, they wrote an accusation against the inhabitants of Judah and Jerusalem.
+
+7 In the days of Artaxerxes, Bishlam, Mithredath, Tabeel, and the rest of his companions wrote to Artaxerxes king of Persia; the writing of the letter was written in Aramaic script and rendered in Aramaic.
+
+8 Rehum the chancellor and Shimshai the scribe wrote a letter against Jerusalem to Artaxerxes the king, as follows:
+
+9 Then Rehum the chancellor, Shimshai the scribe, and the rest of their companions — the Dinaites, the Apharsathchites, the Tarpelites, the Apharsites, the Archevites, the Babylonians, the Shushanchites, the Dehaites, and the Elamites,
+
+10 and the rest of the nations whom the great and noble Osnappar brought over and settled in the city of Samaria, and the rest who are in Beyond the River — and now:
+
+11 This is the copy of the letter that they sent to him, to Artaxerxes the king: "Your servants, the men of Beyond the River — and now:
+
+12 Let it be known to the king that the Jews who came up from you to us have come to Jerusalem; they are rebuilding the rebellious and wicked city, and they have completed the walls and repaired the foundations.
+
+13 Now let it be known to the king that if this city is rebuilt and its walls are finished, they will not pay tribute, tax, or toll, and the royal revenue will in the end suffer loss.
+
+14 Now because we eat the salt of the palace, and it is not fitting for us to see the king's disgrace, we have therefore sent and informed the king,
+
+15 so that a search may be made in the book of the records of your fathers, and you will find in the book of the records and know that this city is a rebellious city, harmful to kings and provinces, and that sedition has been stirred up within it from days of old; for this reason this city was laid waste.
+
+16 We inform the king that if this city is rebuilt and its walls are finished, by this means you will have no portion in Beyond the River."
+
+17 The king sent an answer to Rehum the chancellor, Shimshai the scribe, and the rest of their companions who dwell in Samaria, and the rest in Beyond the River: "Peace — and now:
+
+18 The letter that you sent to us has been read plainly before me.
+
+19 By my order a search was made, and it was found that this city from days of old has risen up against kings, and rebellion and sedition have been made in it.
+
+20 Mighty kings have also been over Jerusalem, ruling over all Beyond the River, and tribute, tax, and toll were paid to them.
+
+21 Now issue an order to make these men stop, and this city shall not be rebuilt until an order is issued by me.
+
+22 Take care not to be negligent in this matter; why should harm grow to the damage of kings?"
+
+23 Then, as soon as the copy of King Artaxerxes' letter was read before Rehum, Shimshai the scribe, and their companions, they went in haste to Jerusalem to the Jews and made them stop by force and power.
+
+24 Then the work on the house of God in Jerusalem stopped, and it remained stopped until the second year of the reign of Darius king of Persia.
+
+Ezra 5
+
+1 Then the prophets — Haggai the prophet and Zechariah the son of Iddo — prophesied to the Jews who were in Judah and Jerusalem, prophesying to them in the name of the God of Israel.
+
+2 Then Zerubbabel the son of Shealtiel and Jeshua the son of Jozadak arose and began to build the house of God that is in Jerusalem, and the prophets of God were with them, supporting them.
+
+3 At that time Tattenai, governor of the province Beyond the River, and Shethar-bozenai and their companions came to them and spoke to them in this way: "Who gave you a decree to build this house and to finish this structure?"
+
+4 Then we said to them in this way: "What are the names of the men who are building this building?"
+
+5 But the eye of their God was on the elders of the Jews, and they did not stop them until the report should reach Darius and a written answer be returned about it.
+
+6 The copy of the letter that Tattenai, governor of the province Beyond the River, and Shethar-bozenai and his companions the Apharsachites, who were in the province Beyond the River, sent to Darius the king:
+
+7 They sent him a report, and this was written in it: "To Darius the king: all peace.
+
+8 Let it be known to the king that we went to the province of Judah, to the house of the great God, and it is being built with large stones, and timber is being set into the walls; this work is being done with diligence and is prospering in their hands.
+
+9 Then we questioned those elders and spoke to them in this way: 'Who gave you a decree to build this house and to finish this structure?'
+
+10 We also asked them their names, so as to inform you, that we might write down the names of the men who stand at their head.
+
+11 And they gave us their answer in these words: 'We are the servants of the God of heaven and earth, and we are rebuilding the house that was built many years before this, which a great king of Israel built and finished.
+
+12 But because our fathers provoked the God of heaven to anger, he gave them into the hand of Nebuchadnezzar king of Babylon, the Chaldean, and he destroyed this house and carried the people away to Babylon.
+
+13 However, in the first year of Cyrus king of Babylon, Cyrus the king issued a decree for this house of God to be built.
+
+14 And also the vessels of gold and silver of the house of God, which Nebuchadnezzar had taken out of the temple in Jerusalem and brought into the temple in Babylon — Cyrus the king took them out of the temple in Babylon, and they were given to Sheshbazzar, that was his name, whom he had appointed governor.
+
+15 And he said to him: Take these vessels; go, deposit them in the temple in Jerusalem, and let the house of God be built on its site.
+
+16 Then that same Sheshbazzar came and laid the foundations of the house of God in Jerusalem; and from that time until now it has been under construction, and it is not yet finished.'
+
+17 And now, if it pleases the king, let search be made in the king's archive house there in Babylon, whether it is so that a decree was issued by Cyrus the king to build this house of God in Jerusalem; and let the king send us his decision concerning this."
+
+Ezra 6
+
+1 Then Darius the king issued a decree, and search was made in Babylon in the house of the archives, where the treasures were stored.
+
+2 And in Achmetha, in the fortress that is in the province of Media, a scroll was found, and this was written in it: "Record:
+
+3 In the first year of Cyrus the king, Cyrus the king issued a decree: As for the house of God in Jerusalem, let the house be built, a place where sacrifices are offered, and let its foundations be firmly laid; its height sixty cubits, its width sixty cubits,
+
+4 with three courses of large stones and one course of timber; and let the cost be paid from the king's house.
+
+5 And also let the vessels of gold and silver of the house of God, which Nebuchadnezzar took out of the temple in Jerusalem and brought to Babylon, be restored and returned to the temple in Jerusalem, each to its place, and you shall deposit them in the house of God."
+
+6 "Now, Tattenai, governor of the province Beyond the River, Shethar-bozenai, and your companions the Apharsachites who are in the province Beyond the River — keep far away from there.
+
+7 Leave the work on this house of God alone; let the governor of the Jews and the elders of the Jews rebuild this house of God on its site.
+
+8 And I issue a decree as to what you shall do for these elders of the Jews in rebuilding this house of God: from the king's property, from the tribute of the province Beyond the River, let the cost be paid to these men in full, without delay, so that the work is not stopped.
+
+9 And whatever is needed — young bulls, rams, and lambs for burnt offerings to the God of heaven, and wheat, salt, wine, and oil, as the priests in Jerusalem direct — let it be given to them day by day without fail,
+
+10 so that they may offer pleasing sacrifices to the God of heaven and pray for the life of the king and his sons.
+
+11 And I issue a decree: any man who alters this word, let a beam be torn from his house, and let him be raised up and impaled on it, and let his house be made a dung heap because of this.
+
+12 And may the God who has caused his name to dwell there overthrow every king and people who stretch out a hand to alter this or to destroy this house of God in Jerusalem. I, Darius, have issued the decree; let it be carried out in full."
+
+13 Then Tattenai, governor of the province Beyond the River, Shethar-bozenai, and their companions acted in full, just as Darius the king had sent word.
+
+14 And the elders of the Jews built and prospered, through the prophesying of Haggai the prophet and Zechariah the son of Iddo; and they built and finished it by the decree of the God of Israel and by the decree of Cyrus, Darius, and Artaxerxes king of Persia.
+
+15 And this house was finished on the third day of the month Adar, in the sixth year of the reign of Darius the king.
+
+16 And the children of Israel — the priests, the Levites, and the rest of the children of the exile — kept the dedication of this house of God with joy.
+
+17 And they offered at the dedication of this house of God one hundred bulls, two hundred rams, four hundred lambs, and, as a sin offering for all Israel, twelve male goats, according to the number of the tribes of Israel.
+
+18 And they set the priests in their divisions and the Levites in their courses for the service of God in Jerusalem, as it is written in the book of Moses.
+
+19 And the children of the exile kept the Passover on the fourteenth day of the first month.
+
+20 For the priests and the Levites had purified themselves together; all of them were pure. And they slaughtered the Passover lamb for all the children of the exile, for their brothers the priests, and for themselves.
+
+21 And the children of Israel who had returned from the exile ate it, together with everyone who had separated himself from the uncleanness of the nations of the land to join them, to seek Yahweh, the God of Israel.
+
+22 And they kept the Feast of Unleavened Bread for seven days with joy, for Yahweh had made them joyful and had turned the heart of the king of Assyria toward them, to strengthen their hands in the work of the house of God, the God of Israel.
+
+Ezra 7
+
+1 After these things, in the reign of Artaxerxes king of Persia, Ezra son of Seraiah, son of Azariah, son of Hilkiah,
+
+2 son of Shallum, son of Zadok, son of Ahitub,
+
+3 son of Amariah, son of Azariah, son of Meraioth,
+
+4 son of Zerahiah, son of Uzzi, son of Bukki,
+
+5 son of Abishua, son of Phinehas, son of Eleazar, son of Aaron the chief priest —
+
+6 this Ezra came up from Babylon. He was a scribe skilled in the law of Moses, which Yahweh, the God of Israel, had given, and the king granted him everything he asked, because the hand of Yahweh his God was on him.
+
+7 Some of the Israelites, and some of the priests, the Levites, the singers, the gatekeepers, and the temple servants, also went up to Jerusalem in the seventh year of King Artaxerxes.
+
+8 He reached Jerusalem in the fifth month, in the king's seventh year.
+
+9 On the first day of the first month he began the journey up from Babylon, and on the first day of the fifth month he arrived in Jerusalem, because the good hand of his God was on him.
+
+10 For Ezra had devoted his heart to studying the law of Yahweh, to doing it, and to teaching statutes and judgments in Israel.
+
+11 This is a copy of the letter that King Artaxerxes gave to Ezra the priest, the scribe — a scribe of the words of Yahweh's commandments and his statutes for Israel:
+
+12 Artaxerxes, king of kings, to Ezra the priest, the scribe of the law of the God of heaven: perfect peace. And now
+
+13 I issue a decree: anyone among the people of Israel, its priests, and the Levites in my kingdom who freely wishes to go to Jerusalem with you may go.
+
+14 You are sent by the king and his seven counselors to make inquiry about Judah and Jerusalem according to the law of your God, which is in your hand,
+
+15 and to carry the silver and gold that the king and his counselors have freely offered to the God of Israel, whose dwelling is in Jerusalem,
+
+16 together with all the silver and gold you obtain throughout the whole province of Babylon, along with the freewill offerings of the people and the priests, given willingly for the house of their God in Jerusalem.
+
+17 With this money, then, you shall diligently buy bulls, rams, and lambs, with their grain offerings and their drink offerings, and offer them on the altar of the house of your God in Jerusalem.
+
+18 Whatever you and your brothers judge best to do with the remaining silver and gold, do it in accordance with the will of your God.
+
+19 The vessels given to you for the service of the house of your God, deliver in full before the God of Jerusalem.
+
+20 And whatever else is needed for the house of your God that it falls to you to supply, supply it from the king's treasury.
+
+21 I, King Artaxerxes, myself issue a decree to all the treasurers in the province Beyond the River: whatever Ezra the priest, the scribe of the law of the God of heaven, asks of you shall be done diligently,
+
+22 up to a hundred talents of silver, a hundred cors of wheat, a hundred baths of wine, a hundred baths of oil, and salt with no amount prescribed.
+
+23 Everything commanded by the God of heaven shall be done exactly for the house of the God of heaven, for why should wrath come on the realm of the king and his sons?
+
+24 We also make known to you that it is not lawful to impose tribute, tax, or toll on any of the priests, Levites, singers, gatekeepers, temple servants, or others who serve this house of God.
+
+25 And you, Ezra, according to the wisdom of your God that is in your hand, appoint magistrates and judges to judge all the people in Beyond the River who know the laws of your God; and whoever does not know them, you shall teach.
+
+26 Whoever does not obey the law of your God and the law of the king, let judgment be carried out on him diligently, whether death, banishment, confiscation of property, or imprisonment.
+
+27 Blessed be Yahweh, the God of our fathers, who put this into the king's heart, to honor the house of Yahweh in Jerusalem,
+
+28 and who extended steadfast love to me before the king and his counselors and all the king's mighty officials. I took courage, because the hand of Yahweh my God was on me, and I gathered leaders from Israel to go up with me.
+
+Ezra 8
+
+1 These are the heads of their fathers' households, and this is the genealogy of those who went up with me from Babylon in the reign of King Artaxerxes:
+
+2 Of the sons of Phinehas, Gershom; of the sons of Ithamar, Daniel; of the sons of David, Hattush;
+
+3 of the sons of Shecaniah; of the sons of Parosh, Zechariah, and with him one hundred fifty males were registered by genealogy;
+
+4 of the sons of Pahath-moab, Eliehoenai son of Zerahiah, and with him two hundred males;
+
+5 of the sons of Shecaniah, the son of Jahaziel, and with him three hundred males;
+
+6 and of the sons of Adin, Ebed son of Jonathan, and with him fifty males;
+
+7 and of the sons of Elam, Jeshaiah son of Athaliah, and with him seventy males;
+
+8 and of the sons of Shephatiah, Zebadiah son of Michael, and with him eighty males;
+
+9 of the sons of Joab, Obadiah son of Jehiel, and with him two hundred eighteen males;
+
+10 and of the sons of Shelomith, the son of Josiphiah, and with him one hundred sixty males;
+
+11 and of the sons of Bebai, Zechariah son of Bebai, and with him twenty-eight males;
+
+12 and of the sons of Azgad, Johanan son of Hakkatan, and with him one hundred ten males;
+
+13 and of the sons of Adonikam, the last ones, and these are their names: Eliphelet, Jeiel, and Shemaiah, and with them sixty males;
+
+14 and of the sons of Bigvai, Uthai and Zaccur, and with him seventy males.
+
+15 I gathered them at the river that flows to Ahava, and we camped there three days. I looked over the people and the priests, and I found none of the sons of Levi there.
+
+16 Then I sent for Eliezer, Ariel, Shemaiah, Elnathan, Jarib, Elnathan, Nathan, Zechariah, and Meshullam, the chief men, and for Joiarib and Elnathan, men of understanding.
+
+17 I gave them orders for Iddo, the chief at the place Casiphia, and I put words in their mouths to say to Iddo and his brothers, the temple servants at the place Casiphia, that they should bring us ministers for the house of our God.
+
+18 And by the good hand of our God upon us, they brought us a man of insight, from the sons of Mahli son of Levi son of Israel, namely Sherebiah, with his sons and his brothers, eighteen;
+
+19 and Hashabiah, and with him Jeshaiah of the sons of Merari, his brothers and their sons, twenty;
+
+20 and of the temple servants whom David and the princes had given for the service of the Levites, two hundred twenty temple servants; all of them were designated by name.
+
+21 Then I proclaimed a fast there, at the river Ahava, that we might humble ourselves before our God, to seek from him a straight way for us, for our little ones, and for all our possessions.
+
+22 For I was ashamed to ask the king for soldiers and horsemen to help us against an enemy on the way, because we had told the king, "The hand of our God is upon all who seek him, for good, but his power and his anger are against all who abandon him."
+
+23 So we fasted and sought our God for this, and he let himself be entreated by us.
+
+24 Then I set apart twelve of the chiefs of the priests, namely Sherebiah and Hashabiah, and with them ten of their brothers.
+
+25 And I weighed out to them the silver, the gold, and the vessels, the offering for the house of our God that the king, his counselors, his princes, and all Israel who were present had offered.
+
+26 I weighed into their hands six hundred fifty talents of silver, silver vessels worth one hundred talents, and one hundred talents of gold,
+
+27 twenty gold bowls worth one thousand darics, and two vessels of fine polished bronze, precious as gold.
+
+28 And I said to them, "You are holy to Yahweh, and the vessels are holy, and the silver and the gold are a freewill offering to Yahweh, the God of your fathers.
+
+29 Keep watch and guard them until you weigh them out before the chiefs of the priests and the Levites and the heads of the fathers' households of Israel at Jerusalem, in the chambers of the house of Yahweh."
+
+30 So the priests and the Levites received the weighed silver, gold, and vessels, to bring them to Jerusalem, to the house of our God.
+
+31 Then we set out from the river Ahava on the twelfth day of the first month to go to Jerusalem. The hand of our God was upon us, and he delivered us from the hand of the enemy and of those lying in ambush along the way.
+
+32 We came to Jerusalem and stayed there three days.
+
+33 On the fourth day, the silver, the gold, and the vessels were weighed in the house of our God into the hand of Meremoth son of Uriah the priest, and with him was Eleazar son of Phinehas, and with them were Jozabad son of Jeshua and Noadiah son of Binnui, the Levites.
+
+34 Everything was counted and weighed, and the whole weight was written down at that time.
+
+35 Those who had come from the captivity, the children of the exile, offered burnt offerings to the God of Israel: twelve bulls for all Israel, ninety-six rams, seventy-seven lambs, and twelve male goats for a sin offering; all of this was a burnt offering to Yahweh.
+
+36 They delivered the king's decrees to the king's satraps and to the governors of Beyond the River, and they supported the people and the house of God.
+
+Ezra 9
+
+1 When these things were finished, the princes came to me and said, "The people of Israel, the priests, and the Levites have not separated themselves from the peoples of the lands, but have done according to their abominations — those of the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians, and the Amorites.
+
+2 For they have taken some of their daughters as wives for themselves and for their sons, so that the holy seed has mingled with the peoples of the lands; and the hand of the princes and the rulers has been first in this unfaithfulness."
+
+3 When I heard this word, I tore my garment and my mantle, pulled out hair from my head and from my beard, and sat down appalled.
+
+4 Then everyone who trembled at the words of the God of Israel gathered to me, because of the unfaithfulness of the exiles, and I sat appalled until the evening offering.
+
+5 At the evening offering I rose from my fasting, with my garment and my mantle torn, fell on my knees, and spread out my hands to Yahweh my God,
+
+6 and said, "My God, I am ashamed and humiliated to lift my face to you, my God, for our iniquities have risen above our head, and our guilt has grown up to the heavens.
+
+7 Since the days of our fathers we have been in great guilt to this day, and for our iniquities we, our kings, and our priests have been given into the hand of the kings of the lands, to the sword, to captivity, to plunder, and to shame of face, as it is this day.
+
+8 And now, for a brief moment, grace has come from Yahweh our God, to leave us a remnant that has escaped and to give us a peg in his holy place, so that our God may brighten our eyes and give us a little reviving in our slavery.
+
+9 For we are slaves, yet in our slavery our God has not abandoned us, but has extended mercy to us before the kings of Persia, to give us reviving, to raise up the house of our God and restore its ruins, and to give us a wall in Judah and in Jerusalem.
+
+10 And now, our God, what shall we say after this? For we have abandoned your commandments,
+
+11 which you commanded through your servants the prophets, saying, 'The land you are entering to possess is a land unclean with the uncleanness of the peoples of the lands, with their abominations, with which they have filled it from one end to the other in their impurity.
+
+12 So now, do not give your daughters to their sons, and do not take their daughters for your sons, and never seek their peace or their prosperity, so that you may be strong and eat the good of the land and leave it as an inheritance to your children forever.'
+
+13 After all that has come upon us for our evil deeds and for our great guilt — for you, our God, have punished us less than our iniquities deserve and have given us a remnant such as this —
+
+14 shall we again break your commandments and intermarry with the peoples who do these abominations? Would you not be angry with us until you consumed us, leaving no remnant and no one to escape?
+
+15 Yahweh, the God of Israel, you are righteous, for we remain a remnant that has escaped, as it is this day. See, we are before you in our guilt, for no one can stand before you because of this."
+
+Ezra 10
+
+1 While Ezra prayed and made confession, weeping and throwing himself down before the house of God, a very great assembly gathered to him from Israel — men, women, and children — for the people wept bitterly.
+
+2 Shecaniah son of Jehiel, of the sons of Elam, answered and said to Ezra, "We have been unfaithful to our God and have married foreign women from the peoples of the land, yet now there is hope for Israel in this matter.
+
+3 So now let us make a covenant with our God to send away all the wives and those born of them, according to the counsel of the Lord and of those who tremble at the commandment of our God, and let it be done according to the law.
+
+4 Arise, for the matter is yours, and we are with you. Be strong and act."
+
+5 Then Ezra arose and made the chief priests, the Levites, and all Israel swear to act according to this word, and they swore.
+
+6 Then Ezra rose from before the house of God and went to the chamber of Jehohanan son of Eliashib. He went there and ate no bread and drank no water, for he mourned over the unfaithfulness of the exiles.
+
+7 They made a proclamation throughout Judah and Jerusalem to all the children of the exile, to gather at Jerusalem,
+
+8 and that anyone who did not come within three days, by the counsel of the princes and the elders, all his property would be forfeited, and he himself would be separated from the assembly of the exile.
+
+9 So all the men of Judah and Benjamin gathered at Jerusalem within the three days. It was the ninth month, on the twentieth day of the month, and all the people sat in the square before the house of God, trembling because of this matter and because of the rains.
+
+10 Ezra the priest stood up and said to them, "You have been unfaithful and have married foreign women, adding to the guilt of Israel.
+
+11 Now make confession to Yahweh, the God of your fathers, and do his will, and separate yourselves from the peoples of the land and from the foreign women."
+
+12 Then all the assembly answered with a loud voice, "Yes; as you have said, so it is for us to do.
+
+13 But the people are many, and it is the season of rains, and we cannot stand outside, and the work is not for one day or two, for we have transgressed greatly in this matter.
+
+14 Let our princes stand for the whole assembly, and let all in our cities who have married foreign women come at appointed times, with the elders and judges of each city with them, until the fierce anger of our God is turned away from us in this matter."
+
+15 Only Jonathan son of Asahel and Jahzeiah son of Tikvah stood against this, and Meshullam and Shabbethai the Levite supported them.
+
+16 The children of the exile did so. Ezra the priest set apart men who were heads of fathers' houses, by their fathers' houses, all of them by name, and they sat down on the first day of the tenth month to examine the matter.
+
+17 They finished dealing with all the men who had married foreign women by the first day of the first month.
+
+18 Among the sons of the priests, these were found to have married foreign women: of the sons of Jeshua son of Jozadak and his brothers, Maaseiah, Eliezer, Jarib, and Gedaliah.
+
+19 They gave their hand to send away their wives, and, being guilty, offered a ram of the flock for their guilt.
+
+20 Of the sons of Immer: Hanani and Zebadiah.
+
+21 Of the sons of Harim: Maaseiah, Elijah, Shemaiah, Jehiel, and Uzziah.
+
+22 Of the sons of Pashhur: Elioenai, Maaseiah, Ishmael, Nethanel, Jozabad, and Elasah.
+
+23 Of the Levites: Jozabad, Shimei, and Kelaiah — the same is Kelita — Pethahiah, Judah, and Eliezer.
+
+24 Of the singers: Eliashib. Of the gatekeepers: Shallum, Telem, and Uri.
+
+25 Of Israel: of the sons of Parosh, Ramiah, Izziah, Malchijah, Mijamin, Eleazar, Malchijah, and Benaiah.
+
+26 Of the sons of Elam: Mattaniah, Zechariah, Jehiel, Abdi, Jeremoth, and Elijah.
+
+27 Of the sons of Zattu: Elioenai, Eliashib, Mattaniah, Jeremoth, Zabad, and Aziza.
+
+28 Of the sons of Bebai: Jehohanan, Hananiah, Zabbai, and Athlai.
+
+29 Of the sons of Bani: Meshullam, Malluch, Adaiah, Jashub, Sheal, and Ramoth.
+
+30 Of the sons of Pahath-moab: Adna, Chelal, Benaiah, Maaseiah, Mattaniah, Bezalel, Binnui, and Manasseh.
+
+31 Of the sons of Harim: Eliezer, Isshijah, Malchijah, Shemaiah, Shimeon,
+
+32 Benjamin, Malluch, and Shemariah.
+
+33 Of the sons of Hashum: Mattenai, Mattattah, Zabad, Eliphelet, Jeremai, Manasseh, and Shimei.
+
+34 Of the sons of Bani: Maadai, Amram, and Uel,
+
+35 Benaiah, Bedeiah, and Cheluhu,
+
+36 Vaniah, Meremoth, and Eliashib,
+
+37 Mattaniah, Mattenai, and Jaasai,
+
+38 and Bani, Binnui, and Shimei,
+
+39 and Shelemiah, Nathan, and Adaiah,
+
+40 Machnadebai, Shashai, and Sharai,
+
+41 Azarel, Shelemiah, and Shemariah,
+
+42 Shallum, Amariah, and Joseph.
+
+43 Of the sons of Nebo: Jeiel, Mattithiah, Zabad, Zebina, Jaddai, Joel, and Benaiah.
+
+44 All these had married foreign women, and some of them had wives by whom they had children.

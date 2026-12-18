@@ -1,0 +1,53 @@
+Clear English Bible — Obadiah (Chapter 1): A Clear English Translation
+
+COMPLETE — This book of the Clear English Bible is complete. This is a fresh translation made directly from the Hebrew: the Masoretic text of the Westminster Leningrad Codex, verified consonant by consonant against the Miqra according to the Masorah (the Sefaria edition). It was inserted into this edition on 23 November 2026, under the editor's Fresh Tanakh commission ruling of the same date and its authorization-forward rule, replacing the clear-English modernization of the World English Bible Classic that stood here before. This text was prepared with AI assistance. Robert Tilford is the editor.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Draft history — 25 October 2026. Obadiah chapter 1 was internally audited (AUDITED), formerly stood as a draft awaiting Robert's read-through, and was formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Insertion record — 23 November 2026. The text of Obadiah in this file was replaced by the fresh translation from the Hebrew described above (a single chapter, 21 verses — the Masoretic and English numbering are identical, so the block keeps its shape and its header), inserted under the editor's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward rule, by which finished book drafts in this lane advance into the editions without a separate word for each book. The translation was built in two passes (verses 1–11 and 12–21), each independently checked against the Hebrew: both passes passed clean, with no errors found — the sixth book of the commission, after Daniel, Amos, Malachi, Hosea, and Joel, to pass both of its checker passes without an error. The divine name stands as "Yahweh" at all 7 of its seats in this book — the count established from both Masoretic witnesses, whose per-verse tallies agree at every verse; no banked benchmark existed for this book. The text it replaced stands in the repository history. The differences between the two texts, each with its Hebrew ground stated, and the 28 places where the Hebrew bears two readings and the seat stands open, are recorded in the translation's build records (PACKET-OBADIAH.md, LEDGER-OBADIAH.md, OPEN-SEATS-OBADIAH.md, CHECK-REPORT-OBADIAH.md, kept with the desk's fresh-obadiah working papers).
+
+Obadiah 1
+
+1 The vision of Obadiah. This is what the Lord Yahweh says concerning Edom: We have heard news from Yahweh, and an ambassador has been sent among the nations: Arise, and let us rise up against her for battle.
+
+2 See, I have made you small among the nations; you are greatly despised.
+
+3 The pride of your heart has deceived you, you who live in the clefts of the rock, whose dwelling is high, who says in his heart: Who will bring me down to the ground?
+
+4 Though you soar like the eagle, and though you set your nest among the stars, from there I will bring you down, declares Yahweh.
+
+5 If thieves came to you, if robbers by night — how you are ruined! — would they not steal only until they had enough? If grape gatherers came to you, would they not leave some gleanings?
+
+6 How Esau has been searched out! How his hidden treasures have been sought out!
+
+7 All the men of your covenant have sent you to the border; the men at peace with you have deceived you and prevailed against you; those who eat your bread have set a snare under you. There is no understanding in him.
+
+8 Will I not on that day, declares Yahweh, destroy the wise men from Edom, and understanding from the mountain of Esau?
+
+9 Your mighty men will be dismayed, Teman, so that everyone will be cut off from the mountain of Esau by slaughter.
+
+10 For the violence done to your brother Jacob, shame will cover you, and you will be cut off forever.
+
+11 On the day you stood aloof, on the day strangers carried off his wealth and foreigners entered his gates and cast lots for Jerusalem, even you were like one of them.
+
+12 Do not look on the day of your brother, in the day of his disaster. Do not rejoice over the children of Judah in the day of their destruction. Do not speak proudly in the day of distress.
+
+13 Do not enter the gate of my people in the day of their calamity. Do not look, you too, on their affliction in the day of their calamity. Do not seize their wealth in the day of their calamity.
+
+14 Do not stand at the crossroads to cut off his fugitives. Do not hand over his survivors in the day of distress.
+
+15 For the day of Yahweh is near upon all the nations. As you have done, it will be done to you; your reprisal will return on your own head.
+
+16 For as you have drunk on my holy mountain, so all the nations will drink continually. They will drink and swallow down, and will be as though they had not been.
+
+17 But on Mount Zion there will be deliverance, and it will be holy; and the house of Jacob will possess their possessions.
+
+18 The house of Jacob will be a fire, and the house of Joseph a flame, and the house of Esau stubble. They will burn among them and devour them, and there will be no survivor for the house of Esau, for Yahweh has spoken.
+
+19 Those of the Negev will possess Mount Esau, and those of the Shephelah the Philistines. They will possess the field of Ephraim and the field of Samaria, and Benjamin will possess Gilead.
+
+20 The exiles of this host of the children of Israel, who are among the Canaanites, will possess as far as Zarephath; and the exiles of Jerusalem, who are in Sepharad, will possess the cities of the Negev.
+
+21 Saviours will come up on Mount Zion to judge Mount Esau, and the kingdom will be Yahweh's.

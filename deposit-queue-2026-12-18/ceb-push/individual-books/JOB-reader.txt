@@ -1,0 +1,1205 @@
+Clear English Bible — Job (Chapters 1–42): A Clear English Translation
+
+This completes the Masoretic book of Job in this edition. The remaining books of the Old Testament stand in this edition as a clear-English modernization of the World English Bible (WEB) Classic text named in the front matter, except the books the front matter names as fresh translations made directly from the Hebrew; the New Testament stands on the Greek text named there. The book as printed here stands as PUBLISHED.
+
+Publication — 25 November 2026. By the editor's ruling of 25 November 2026, this book of the Clear English Bible stands published. Until that ruling it stood on this shelf complete and landed, but unpublished; the editor, Robert Tilford, is the checker of last resort, and his ruling is the final check under which the book goes out. The records that follow stand exactly as written at their dates.
+
+Insertion record — 24 November 2026. The Masoretic book of Job (42 chapters, 1,070 verses) was inserted as a fresh translation made directly from the Masoretic Hebrew under Robert Tilford's Fresh Tanakh commission ruling of 23 November 2026 and its authorization-forward amendment, confirmed the same day, replacing the earlier WEB-based text of the book. The Masoretic and English numberings differ at the book's one seam, in chapters 40–41 — MT 40:25–32 = Eng 41:1–8 and MT 41:1–26 = Eng 41:9–34 — so the block is reseated to the Masoretic scheme: Job 40 now carries 32 verses and Job 41 carries 26; the block header is unchanged. The translation was built in six reviser passes (Masoretic chapters 1–7; 8–14; 15–21; 22–28; 29–35; 36–42) from the Masoretic text as it stands in the Westminster Leningrad Codex and Sefaria's Miqra according to the Masorah — the two witnesses consonant-exact in 942 of the book's 1,070 verses, the 128 divergences classified in the build record (38 ketiv/qere presentations, the qere printed; 37 Bolls initial-letter drops, the dropped-shin defect dominant, the draft following Sefaria in every case; 28 spelling only; 15 mixed; 7 encoding only; 3 whole-word drops) — with JPS 1917 as the open control of record. Six independent checker passes that did not build the text read the draft against the Hebrew line and both controls: five returned PASS with zero errors, and one (chapters 15–21) returned PASS WITH CORRECTIONS — six errors (15:35; 16:5; 16:7; 19:27; 20:25; 20:27), every one corrected with the checker's exact replacement text and the book re-verified by count before insertion. The divine name יהוה stands 32 times in the book — no banked benchmark existed, so the count was established from both witnesses before the build; the two witnesses agree at every verse — and prints "Yahweh" at every seat; no standalone יהּ seat stands in Job. The dialogue's designations stand counted in the build record: אלוה 31 seats, printed "God"; שדי 22 seats, printed "the Almighty" (the Bolls stream drops its shin at 5:17, 29:5, and 31:2; Sefaria governs); אלהים 15; אל 33; אדני once, at 28:28, printed "the Lord". In chapters 1–2 השטן prints "the Adversary" at all fourteen standings, by Robert Tilford's ruling of 2026-11-09. The difference ledger records 880 of the book's 1,070 verses as differing materially from the seated text or the open control, and 97 open seats stand recorded. The directed seats stand as the commission named them: 1:21 ("Yahweh gave, and Yahweh has taken away; blessed be the name of Yahweh", the Name without the article); 2:10 (at full force); 9:33 (מוכיח, "There is no arbiter between us, who might lay his hand on us both"); 12:9 (the dialogue's one Name seat); 13:15 (the ketiv/qere seat of the book — the qere לו איחל printed, "yet I will hope in him"; the ketiv לא איחל, "I will not hope", recorded prominently in the build record and never silently); 19:25–27 (גאלי printed "my redeemer", lowercase, as the Hebrew stands; the מבשרי fork at 19:26 recorded open); chapter 28 entire, closing at 28:28; chapters 38–41 (the whirlwind speeches at full force, nothing abridged; Behemoth at 40:15–24 MT and Leviathan at 40:25–41:26 MT); 42:7 (Yahweh's verdict on the friends at full force); and 42:17 (the close: "And Job died, old and full of days"). Build record: PACKET-JOB.md, LEDGER-JOB.md, CHECK-REPORT-JOB.md, and OPEN-SEATS-JOB.md in the desk's working folder (.tools/fresh-job/). The book stands as DRAFT — NOT PUBLISHED.
+
+Draft history — 25 October 2026. Job chapters 1–42 were all internally audited (AUDITED), formerly stood as drafts awaiting Robert's read-through, and were formerly labeled a partial draft, unpublished. The completion statement above was substituted for the former draft header in the final handling under Ruling 20, after the campaign's rulings had been applied and verified; the former header's history is preserved here and in the repository history.
+
+Job 1
+
+1 There was a man in the land of Uz, whose name was Job; and that man was blameless and upright, and one who feared God, and turned away from evil.
+2 And there were born to him seven sons and three daughters.
+3 His possessions also were seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a very great household; so that this man was the greatest of all the children of the east.
+4 And his sons used to go and hold a feast in the house of each one on his day; and they would send and invite their three sisters to eat and to drink with them.
+5 And it was so, when the days of their feasting had run their course, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all; for Job said: It may be that my sons have sinned, and renounced God in their hearts. Job did so continually.
+6 Now it fell on a day, that the sons of God came to present themselves before Yahweh, and the Adversary came also among them.
+7 And Yahweh said to the Adversary: From where have you come? Then the Adversary answered Yahweh, and said: From going to and fro in the earth, and from walking up and down in it.
+8 And Yahweh said to the Adversary: Have you considered my servant Job, that there is no one like him in the earth, a blameless and upright man, one who fears God, and turns away from evil?
+9 Then the Adversary answered Yahweh, and said: Does Job fear God for nothing?
+10 Have you not made a hedge about him, and about his house, and about all that he has, on every side? You have blessed the work of his hands, and his possessions have increased in the land.
+11 But put out your hand now, and touch all that he has, and he will renounce you to your face.
+12 And Yahweh said to the Adversary: See, all that he has is in your power; only do not put out your hand on himself. So the Adversary went out from the presence of Yahweh.
+13 And it fell on a day when his sons and his daughters were eating and drinking wine in their eldest brother's house,
+14 that a messenger came to Job, and said: The oxen were plowing, and the donkeys feeding beside them,
+15 and the Sabeans made a raid, and took them away; yes, they struck the servants with the edge of the sword; and I alone have escaped to tell you.
+16 While he was still speaking, another came also, and said: A fire of God has fallen from heaven, and has burned up the sheep and the servants, and consumed them; and I alone have escaped to tell you.
+17 While he was still speaking, another came also, and said: The Chaldeans set themselves in three bands, and fell on the camels, and have taken them away, yes, and struck the servants with the edge of the sword; and I alone have escaped to tell you.
+18 While he was still speaking, another came also, and said: Your sons and your daughters were eating and drinking wine in their eldest brother's house,
+19 and see, there came a great wind from across the wilderness, and struck the four corners of the house, and it fell on the young people, and they died; and I alone have escaped to tell you.
+20 Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped.
+21 And he said: Naked I came out of my mother's womb, and naked I shall return there; Yahweh gave, and Yahweh has taken away; blessed be the name of Yahweh.
+22 In all this Job did not sin, nor charge God with wrongdoing.
+
+Job 2
+
+1 Again it fell on a day, that the sons of God came to present themselves before Yahweh, and the Adversary came also among them to present himself before Yahweh.
+2 And Yahweh said to the Adversary: From where have you come? And the Adversary answered Yahweh, and said: From going to and fro in the earth, and from walking up and down in it.
+3 And Yahweh said to the Adversary: Have you considered my servant Job, that there is no one like him in the earth, a blameless and upright man, one who fears God, and turns away from evil? And he still holds fast to his integrity, although you moved me against him, to destroy him without cause.
+4 And the Adversary answered Yahweh, and said: Skin for skin; yes, all that a man has he will give for his life.
+5 But put out your hand now, and touch his bone and his flesh, and he will renounce you to your face.
+6 And Yahweh said to the Adversary: See, he is in your hand; only spare his life.
+7 So the Adversary went out from the presence of Yahweh, and struck Job with severe boils from the sole of his foot to his crown.
+8 And he took for himself a potsherd to scrape himself with it; and he sat among the ashes.
+9 Then his wife said to him: Do you still hold fast to your integrity? Renounce God, and die.
+10 But he said to her: You speak as one of the foolish women speaks. Shall we receive good from God, and shall we not receive evil? In all this Job did not sin with his lips.
+11 Now when Job's three friends heard of all this evil that had come on him, they came each one from his own place, Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite; and they agreed together to come to mourn with him and to comfort him.
+12 And when they lifted up their eyes from afar, and did not know him, they lifted up their voice, and wept; and they tore each one his robe, and threw dust on their heads toward heaven.
+13 So they sat down with him on the ground seven days and seven nights, and no one spoke a word to him; for they saw that his grief was very great.
+
+Job 3
+
+1 After this Job opened his mouth, and cursed his day.
+2 And Job answered, and said:
+3 Let the day perish in which I was born, and the night in which it was said: A man-child is conceived.
+4 Let that day be darkness; let not God seek it from above, neither let light shine on it.
+5 Let darkness and the shadow of death claim it for their own; let a cloud dwell on it; let all that makes black the day terrify it.
+6 As for that night, let thick darkness seize it; let it not rejoice among the days of the year; let it not come into the number of the months.
+7 See, let that night be barren; let no joyful voice come into it.
+8 Let those who curse the day curse it, who are ready to rouse up Leviathan.
+9 Let the stars of its twilight be dark; let it look for light, but have none; neither let it behold the eyelids of the morning;
+10 because it did not shut up the doors of my womb, nor hide trouble from my eyes.
+11 Why did I not die from the womb? Why did I not perish when I came out of the belly?
+12 Why did the knees receive me? And why the breasts, that I should suck?
+13 For now I would have lain still and been quiet; I would have slept; then I would have been at rest,
+14 with kings and counsellors of the earth, who built up waste places for themselves;
+15 or with princes who had gold, who filled their houses with silver;
+16 or as a hidden untimely birth I would not have been; as infants who never saw light.
+17 There the wicked cease from troubling; and there the weary are at rest.
+18 There the prisoners are at ease together; they do not hear the voice of the taskmaster.
+19 The small and the great are there; and the servant is free from his master.
+20 Why is light given to him who is in misery, and life to the bitter in soul,
+21 who long for death, but it does not come; and dig for it more than for hidden treasures,
+22 who rejoice to exultation, and are glad, when they find the grave?
+23 To a man whose way is hidden, and whom God has hedged in?
+24 For my sighing comes before my food, and my roarings are poured out like water.
+25 For the thing I feared has come on me, and what I dreaded has come to me.
+26 I was not at ease, neither was I quiet, neither did I rest; but trouble came.
+
+Job 4
+
+1 Then Eliphaz the Temanite answered, and said:
+2 If one ventures a word to you, will you be weary? But who can hold back from speaking?
+3 See, you have instructed many, and you have strengthened the weak hands.
+4 Your words have upheld him who was falling, and you have strengthened the feeble knees.
+5 But now it has come to you, and you are weary; it touches you, and you are troubled.
+6 Is not your fear of God your confidence, your hope the integrity of your ways?
+7 Remember, I ask you, who ever perished, being innocent? Or where were the upright cut off?
+8 As I have seen, those who plow iniquity, and sow trouble, reap the same.
+9 By the breath of God they perish, and by the blast of his anger they are consumed.
+10 The roaring of the lion, and the voice of the fierce lion, and the teeth of the young lions are broken.
+11 The old lion perishes for lack of prey, and the cubs of the lioness are scattered.
+12 Now a word was secretly brought to me, and my ear received a whisper of it.
+13 In thoughts from the visions of the night, when deep sleep falls on men,
+14 fear came on me, and trembling, and made most of my bones shake.
+15 Then a spirit passed before my face; the hair of my flesh stood up.
+16 It stood still, but I could not discern its appearance; a form was before my eyes; silence, and I heard a voice:
+17 Shall mortal man be just before God? Shall a man be pure before his Maker?
+18 See, he puts no trust in his servants, and his angels he charges with folly;
+19 how much more those who dwell in houses of clay, whose foundation is in the dust, who are crushed before the moth!
+20 Between morning and evening they are shattered; they perish forever without anyone regarding it.
+21 Is not their tent-cord plucked up in them? They die, and that without wisdom.
+
+Job 5
+
+1 Call now; is there anyone who will answer you? And to which of the holy ones will you turn?
+2 For anger kills the foolish man, and jealousy kills the simple one.
+3 I have seen the foolish taking root; but suddenly I cursed his habitation.
+4 His children are far from safety, and are crushed in the gate, with no one to deliver them.
+5 Whose harvest the hungry eats up, and takes it even out of the thorns, and the thirsty pant for their wealth.
+6 For affliction does not come out of the dust, neither does trouble spring out of the ground;
+7 but man is born to trouble, as the sparks fly upward.
+8 But as for me, I would seek God, and to God I would commit my cause;
+9 who does great things and unsearchable, marvelous things without number;
+10 who gives rain on the earth, and sends waters on the fields;
+11 to set up on high those who are low, and mourners are exalted to safety.
+12 He frustrates the plans of the crafty, so that their hands can perform no enterprise.
+13 He takes the wise in their own craftiness; and the counsel of the wily is carried headlong.
+14 They meet with darkness in the daytime, and grope at noonday as in the night.
+15 But he saves the needy from the sword of their mouth, and from the hand of the mighty.
+16 So the poor has hope, and iniquity shuts her mouth.
+17 See, happy is the man whom God corrects; therefore do not despise the chastening of the Almighty.
+18 For he makes sore, and binds up; he wounds, and his hands make whole.
+19 He will deliver you in six troubles; yes, in seven no evil shall touch you.
+20 In famine he will redeem you from death; and in war from the power of the sword.
+21 You shall be hidden from the scourge of the tongue; neither shall you be afraid of destruction when it comes.
+22 At destruction and famine you shall laugh; neither shall you be afraid of the beasts of the earth.
+23 For you shall be in league with the stones of the field; and the beasts of the field shall be at peace with you.
+24 And you shall know that your tent is in peace; and you shall visit your habitation, and shall miss nothing.
+25 You shall know also that your offspring shall be many, and your offspring as the grass of the earth.
+26 You shall come to your grave in a ripe age, like a shock of grain that comes in in its season.
+27 See, this we have searched out; so it is; hear it, and know it for yourself.
+
+Job 6
+
+1 Then Job answered, and said:
+2 Oh that my vexation were weighed, and my calamity laid in the balances together!
+3 For now it would be heavier than the sand of the seas; therefore my words are rash.
+4 For the arrows of the Almighty are with me, whose poison my spirit drinks up; the terrors of God set themselves in array against me.
+5 Does the wild ass bray when he has grass? Or does the ox low over his fodder?
+6 Can that which is tasteless be eaten without salt? Or is there any taste in the white of an egg?
+7 My soul refuses to touch them; they are like loathsome food to me.
+8 Oh that I might have my request, and that God would grant me what I long for!
+9 Even that God would be pleased to crush me; that he would let loose his hand, and cut me off!
+10 Then I would still have comfort; yes, I would exult in pain that does not spare; for I have not denied the words of the Holy One.
+11 What is my strength, that I should wait? And what is my end, that I should prolong my life?
+12 Is my strength the strength of stones? Or is my flesh of bronze?
+13 Is it not that I have no help in me, and that sound wisdom is driven from me?
+14 For the one who is melting away, loyal love is due from his friend, even if he forsakes the fear of the Almighty.
+15 My brothers have dealt deceitfully as a brook, as the channel of brooks that pass away,
+16 which are dark by reason of the ice, and in which the snow hides itself;
+17 when they warm, they vanish; when it is hot, they are consumed out of their place.
+18 The paths of their course wind; they go up into the waste, and perish.
+19 The caravans of Tema looked, the companies of Sheba waited for them;
+20 they were ashamed because they had hoped; they came there, and were confounded.
+21 For now you have become his; you see a terror, and are afraid.
+22 Did I say: Give to me? Or: Offer a present for me from your substance?
+23 Or: Deliver me from the adversary's hand? Or: Redeem me from the hand of the oppressors?
+24 Teach me, and I will hold my peace; and make me understand in what I have erred.
+25 How forcible are words of uprightness! But what does your reproof reprove?
+26 Do you intend to reprove words, since the speeches of one who is desperate are as wind?
+27 Yes, you would cast lots on the fatherless, and dig a pit for your friend.
+28 Now therefore be pleased to look on me; for surely I shall not lie to your face.
+29 Return, I ask you, let there be no injustice; yes, return again; my righteousness is in it.
+30 Is there injustice on my tongue? Can my palate not discern perverse things?
+
+Job 7
+
+1 Is there not a time of service for man on earth? And are not his days like the days of a hireling?
+2 As a servant who eagerly longs for the shadow, and as a hireling who looks for his wages;
+3 so I am made to possess months of vanity, and wearisome nights are appointed to me.
+4 When I lie down, I say: When shall I arise? But the evening is drawn out, and I am full of tossings to and fro until the dawning of the day.
+5 My flesh is clothed with worms and clods of dust; my skin closes up and breaks out afresh.
+6 My days are swifter than a weaver's shuttle, and are spent without hope.
+7 Remember that my life is a breath; my eye shall no more see good.
+8 The eye of him who sees me shall behold me no more; while your eyes are on me, I am gone.
+9 As the cloud is consumed and vanishes away, so he who goes down to Sheol shall come up no more.
+10 He shall return no more to his house, neither shall his place know him any more.
+11 Therefore I will not refrain my mouth; I will speak in the anguish of my spirit; I will complain in the bitterness of my soul.
+12 Am I a sea, or a sea-monster, that you set a watch over me?
+13 When I say: My bed shall comfort me, my couch shall ease my complaint;
+14 then you scare me with dreams, and terrify me through visions;
+15 so that my soul chooses strangling, and death rather than my bones.
+16 I loathe it; I shall not live forever; let me alone; for my days are vanity.
+17 What is man, that you should magnify him, and that you should set your heart on him,
+18 and that you should visit him every morning, and try him every moment?
+19 How long will you not look away from me, nor let me alone till I swallow down my spittle?
+20 If I have sinned, what do I do to you, O watcher of men? Why have you set me as a mark for you, so that I am a burden to myself?
+21 And why do you not pardon my transgression, and take away my iniquity? For now I shall lie down in the dust; and you will seek me, but I shall not be.
+
+Job 8
+
+1 Then Bildad the Shuhite answered and said:
+2 How long will you speak these things, and the words of your mouth be a mighty wind?
+3 Does God pervert judgment? Or does the Almighty pervert justice?
+4 If your children sinned against him, he delivered them into the hand of their transgression.
+5 If you would seek God earnestly, and make your supplication to the Almighty,
+6 if you are pure and upright, surely now he would awake for you, and make the dwelling of your righteousness whole.
+7 And though your beginning was small, yet your latter end will greatly increase.
+8 For inquire, please, of the former generation, and apply yourself to what their fathers searched out;
+9 for we are only of yesterday, and know nothing, because our days on earth are a shadow;
+10 Will they not teach you and tell you, and bring out words from their heart?
+11 Can the papyrus shoot up without a marsh? Can the reed-grass grow without water?
+12 While it is still in its greenness, and not cut down, it withers before any other grass.
+13 So are the paths of all who forget God; and the hope of the godless man will perish,
+14 whose confidence is cut off, and whose trust is a spider's web.
+15 He leans on his house, but it will not stand; he holds fast to it, but it will not endure.
+16 He is lush before the sun, and his shoots go out over his garden.
+17 His roots are wrapped about the heap; he looks on the place of stones.
+18 If he is destroyed from his place, then it will deny him: I have not seen you.
+19 See, this is the joy of his way, and out of the dust others will spring.
+20 See, God will not reject a blameless man, nor will he uphold evildoers;
+21 until he fills your mouth with laughter, and your lips with shouting.
+22 Those who hate you will be clothed with shame, and the tent of the wicked will be no more.
+
+Job 9
+
+1 Then Job answered and said:
+2 Truly I know that it is so; but how can a man be right with God?
+3 If he wanted to contend with him, he could not answer him one time in a thousand.
+4 He is wise in heart and mighty in strength; who has hardened himself against him, and prospered?
+5 He moves the mountains, and they do not know it, when he overturns them in his anger.
+6 He shakes the earth out of its place, and its pillars tremble.
+7 He commands the sun, and it does not rise; and he seals up the stars.
+8 He alone stretches out the heavens, and treads on the waves of the sea.
+9 He makes the Bear, Orion, and the Pleiades, and the chambers of the south.
+10 He does great things beyond searching out, and marvelous things without number.
+11 See, he passes by me, and I do not see him; he moves on, and I do not perceive him.
+12 See, he snatches away — who can turn him back? Who will say to him: What are you doing?
+13 God will not withdraw his anger; the helpers of Rahab bowed down under him.
+14 How much less can I answer him, and choose my words with him?
+15 Though I were righteous, I would not answer; I would make supplication to my judge.
+16 If I called, and he answered me, I would not believe that he had listened to my voice;
+17 for he crushes me with a tempest, and multiplies my wounds without cause;
+18 he will not let me draw my breath, but fills me with bitterness.
+19 If it is a matter of strength — see, he is mighty! And if of judgment, who will summon me?
+20 Though I am righteous, my own mouth will condemn me; though I am blameless, it will prove me perverse.
+21 I am blameless; I do not regard myself; I despise my life.
+22 It is all one; therefore I say: he destroys the blameless and the wicked.
+23 If the scourge kills suddenly, he mocks at the trial of the innocent.
+24 The earth is given into the hand of the wicked; he covers the faces of its judges; if it is not he, then who is it?
+25 Now my days are swifter than a runner; they flee away, they see no good.
+26 They have passed by like reed boats, like an eagle swooping on its prey.
+27 If I say: I will forget my complaint, I will put off my face and be cheerful,
+28 I dread all my pains; I know that you will not hold me innocent.
+29 I will be condemned; why then do I labor in vain?
+30 If I wash myself in snow water, and cleanse my hands with lye,
+31 yet you will plunge me in the pit, and my own clothes will abhor me.
+32 For he is not a man, as I am, that I should answer him, that we should come together in judgment.
+33 There is no arbiter between us, who might lay his hand on us both.
+34 Let him take his rod away from me, and let his terror not make me afraid;
+35 then I would speak, and not fear him; for I am not so with myself.
+
+Job 10
+
+1 My soul is weary of my life. I will give free course to my complaint; I will speak in the bitterness of my soul.
+2 I will say to God: Do not condemn me; make me know why you contend with me.
+3 Is it good for you that you oppress, that you despise the work of your hands, and shine on the counsel of the wicked?
+4 Do you have eyes of flesh? Or do you see as a man sees?
+5 Are your days as the days of a mortal, or your years as a man's days,
+6 that you inquire after my iniquity, and search after my sin,
+7 though you know that I am not wicked, and there is no deliverer from your hand.
+8 Your hands have shaped me and made me, all together round about; yet you destroy me.
+9 Remember, please, that you made me as clay; and will you return me to dust?
+10 Did you not pour me out like milk, and curdle me like cheese?
+11 You have clothed me with skin and flesh, and knit me together with bones and sinews.
+12 You have granted me life and loyal love, and your care has preserved my spirit.
+13 Yet these things you hid in your heart; I know that this is with you:
+14 If I sin, you watch me, and you will not acquit me of my iniquity.
+15 If I am wicked, woe to me; and if I am righteous, yet I will not lift my head, being filled with disgrace and looking on my affliction.
+16 And if it exalts itself, you hunt me like a lion, and again you show yourself marvelous upon me.
+17 You renew your witnesses against me, and increase your anger toward me; fresh troops keep coming against me.
+18 Why then did you bring me out of the womb? I would have died, and no eye would have seen me.
+19 I would have been as though I had not been; I would have been carried from the womb to the grave.
+20 Are not my days few? Cease, and turn away from me, that I may brighten up a little,
+21 before I go, and do not return, to the land of darkness and deep darkness;
+22 a land of gloom like darkness itself, of deep darkness without any order, where the light is like darkness.
+
+Job 11
+
+1 Then Zophar the Naamathite answered and said:
+2 Should the multitude of words go unanswered? And should a man full of talk be justified?
+3 Should your boastings make men hold their peace? You mock, and no one puts you to shame;
+4 And you said: My teaching is pure, and I am clean in your eyes.
+5 But oh, that God would speak, and open his lips against you,
+6 and that he would tell you the secrets of wisdom — for sound wisdom is twofold. Know that God has remitted part of your iniquity.
+7 Can you find out the deep things of God? Can you attain to the limit of the Almighty?
+8 It is higher than heaven — what can you do? Deeper than Sheol — what can you know?
+9 Its measure is longer than the earth, and broader than the sea.
+10 If he passes by and shuts up, or assembles the court, who can hinder him?
+11 For he knows worthless men; he sees iniquity — will he not then consider it?
+12 But a hollow man will get understanding, when a wild donkey's colt is born a man.
+13 If you set your heart right, and stretch out your hands toward him —
+14 if iniquity is in your hand, put it far away, and do not let unrighteousness dwell in your tents —
+15 surely then you will lift up your face without spot; you will be firm, and will not fear;
+16 for you will forget your misery; you will remember it as waters that have passed away;
+17 And your life will be brighter than the noonday; though there is darkness, it will be as the morning.
+18 And you will be secure, because there is hope; you will look around, and take your rest in safety.
+19 And you will lie down, and no one will make you afraid; and many will seek your favor.
+20 But the eyes of the wicked will fail, and flight will perish from them, and their hope is the breathing out of the soul.
+
+Job 12
+
+1 Then Job answered and said:
+2 No doubt you are the people, and wisdom will die with you.
+3 But I have understanding as well as you; I am not inferior to you; yes, who does not know such things as these?
+4 I am a laughingstock to my neighbor, I who called on God, and he answered me — the righteous, blameless man is a laughingstock,
+5 A torch of contempt in the thought of him who is at ease, ready for those whose foot slips.
+6 The tents of robbers prosper, and those who provoke God are secure, into whose hand God has brought it.
+7 But ask now the animals, and they will teach you; and the birds of the heavens, and they will tell you;
+8 or speak to the earth, and it will teach you; and the fish of the sea will declare to you;
+9 Who does not know among all these that the hand of Yahweh has done this,
+10 in whose hand is the life of every living thing, and the breath of all mankind?
+11 Does not the ear test words, as the palate tastes its food?
+12 With aged men is wisdom, and in length of days understanding.
+13 With him is wisdom and might; he has counsel and understanding.
+14 See, he breaks down, and it cannot be built again; he shuts up a man, and there can be no opening.
+15 See, he withholds the waters, and they dry up; he sends them out, and they overturn the earth.
+16 With him is strength and sound wisdom; the deceived and the deceiver are his.
+17 He leads counselors away stripped, and makes judges fools.
+18 He looses the bond of kings, and binds a belt on their loins.
+19 He leads priests away stripped, and overthrows the mighty.
+20 He removes speech from the trusted, and takes away the discernment of the elders.
+21 He pours contempt on princes, and loosens the belt of the strong.
+22 He uncovers deep things out of darkness, and brings deep darkness out to light.
+23 He makes nations great, and destroys them; he spreads out the nations, and leads them away.
+24 He takes away the heart of the chiefs of the people of the earth, and makes them wander in a waste where there is no way.
+25 They grope in darkness without light, and he makes them stagger like a drunken man.
+
+Job 13
+
+1 See, my eye has seen all this; my ear has heard and understood it.
+2 What you know, I know also; I am not inferior to you.
+3 But I would speak to the Almighty, and I desire to reason with God.
+4 But you are plasterers of lies; you are all physicians of no value.
+5 Oh that you would be altogether silent! And it would be wisdom for you.
+6 Hear now my argument, and listen to the pleadings of my lips.
+7 Will you speak unrighteousness for God, and speak deceit for him?
+8 Will you show him partiality? Will you contend for God?
+9 Would it be good if he searched you out? Or will you mock him, as one mocks a man?
+10 He will surely reprove you, if you secretly show partiality.
+11 Will not his majesty terrify you, and his dread fall on you?
+12 Your memorials are proverbs of ashes; your defenses are defenses of clay.
+13 Be silent before me, and let me speak, and let come on me what will.
+14 Why do I take my flesh in my teeth, and put my life in my hand?
+15 Though he slay me, yet I will hope in him; but I will argue my ways before him.
+16 This also will be my salvation, for a godless man will not come before him.
+17 Hear carefully my speech, and let my declaration be in your ears.
+18 See now, I have set my case in order; I know that I am in the right.
+19 Who is he that will contend with me? For then I would be silent and die.
+20 Only two things do not do to me; then I will not hide myself from your face:
+21 withdraw your hand far from me, and let not your terror frighten me.
+22 Then call, and I will answer; or let me speak, and answer me.
+23 How many are my iniquities and sins? Make me know my transgression and my sin.
+24 Why do you hide your face, and count me as your enemy?
+25 Will you terrify a driven leaf, and pursue dry stubble?
+26 For you write bitter things against me, and make me inherit the iniquities of my youth.
+27 You put my feet in the stocks, and watch all my paths; you set a mark on the soles of my feet,
+28 and he wastes away like a rotten thing, like a garment that is moth-eaten.
+
+Job 14
+
+1 Man, born of a woman, is of few days, and full of trouble.
+2 He comes forth like a flower, and is cut down; he flees also like a shadow, and does not stand.
+3 And on such a one do you open your eyes, and bring me into judgment with you?
+4 Who can bring a clean thing out of an unclean? Not one.
+5 Seeing his days are determined, the number of his months is with you, and you have appointed his bounds, which he cannot pass;
+6 Look away from him, that he may rest, until he completes his day like a hired worker.
+7 For there is hope for a tree, if it is cut down, that it will sprout again, and its tender shoot will not cease.
+8 Though its root grows old in the earth, and its stump dies in the dust,
+9 yet at the scent of water it will bud, and put forth boughs like a plant.
+10 But man dies, and is laid low; man breathes his last, and where is he?
+11 The waters vanish from the sea, and the river runs parched and dry;
+12 so man lies down and does not rise; until the heavens are no more, they will not awake, nor be roused from their sleep.
+13 Oh that you would hide me in Sheol, keep me hidden until your anger turns back, set me a limit, and remember me!
+14 If a man dies, will he live again? All the days of my hard service I would wait, until my relief comes.
+15 You would call, and I would answer you; you would long for the work of your hands.
+16 For now you number my steps; do you not watch over my sin?
+17 My transgression is sealed up in a bag, and you plaster over my iniquity.
+18 But the falling mountain crumbles away, and the rock is moved from its place;
+19 The waters wear away the stones; its floods wash away the dust of the earth; so you destroy the hope of man.
+20 You prevail against him forever, and he goes; you change his face, and send him away.
+21 His sons come to honor, and he does not know it; they are brought low, and he does not perceive it.
+22 But his flesh aches over him, and his soul mourns over him.
+
+Job 15
+
+1 Then Eliphaz the Temanite answered and said:
+2 Should a wise man answer with windy knowledge, and fill his belly with the east wind?
+3 Should he reason with unprofitable talk, or with speeches with which he can do no good?
+4 Yes, you do away with fear, and hinder devotion before God.
+5 For your iniquity teaches your mouth, and you choose the language of the crafty.
+6 Your own mouth condemns you, and not I; yes, your own lips testify against you.
+7 Are you the first man who was born? Or were you brought forth before the hills?
+8 Have you heard the secret counsel of God? Do you limit wisdom to yourself?
+9 What do you know that we do not know? What do you understand that is not in us?
+10 With us are both the gray-headed and the very aged men, much older than your father.
+11 Are the consolations of God too small for you, even the word that is gentle toward you?
+12 Why does your heart carry you away? Why do your eyes flash,
+13 that you turn your spirit against God, and let such words go out of your mouth?
+14 What is man, that he should be clean? What is he who is born of a woman, that he should be righteous?
+15 Behold, he puts no trust in his holy ones; yes, the heavens are not clean in his sight,
+16 how much less one who is detestable and corrupt, a man who drinks iniquity like water!
+17 I will show you, listen to me; that which I have seen I will declare:
+18 what wise men declare, receiving it from their fathers and not concealing it,
+19 to whom alone the land was given, and no stranger passed among them.
+20 The wicked man writhes in pain all his days, and the number of years that are stored up for the tyrant.
+21 A sound of terrors is in his ears. In prosperity the destroyer will come on him.
+22 He does not believe that he will return out of darkness, and he is destined for the sword.
+23 He wanders abroad for bread, saying, Where is it? He knows that the day of darkness is ready at his hand.
+24 Distress and anguish make him afraid. They prevail against him, as a king ready for the battle.
+25 Because he has stretched out his hand against God, and behaves himself proudly against the Almighty,
+26 he runs at him with a stiff neck, with the thick bosses of his shields,
+27 because he has covered his face with his fatness, and gathered fat on his loins.
+28 He has lived in desolate cities, in houses which no one inhabited, which were ready to become heaps.
+29 He will not be rich, neither will his substance continue, neither will their possessions be extended on the earth.
+30 He will not depart out of darkness. The flame will dry up his branches. He will go away by the breath of his mouth.
+31 Let him not trust in emptiness, deceiving himself, for emptiness will be his reward.
+32 It will be accomplished before his time. His branch will not be green.
+33 He will shake off his unripe grape as the vine, and will cast off his flower as the olive tree.
+34 For the company of the godless will be barren, and fire will consume the tents of bribery.
+35 They conceive mischief and bear iniquity. Their belly prepares deceit.
+
+Job 16
+
+1 Then Job answered and said:
+2 I have heard many such things. You are all miserable comforters!
+3 Will vain words have an end? Or what provokes you that you answer?
+4 I also could speak as you do. If your soul were in my soul's place, I could join words together against you, and shake my head at you,
+5 but I would strengthen you with my mouth. The moving of my lips would relieve you.
+6 Though I speak, my grief is not subsided. Though I forbear, what am I eased?
+7 But now he has worn me out. You have made all my company desolate.
+8 You have shriveled me up. This is a witness against me. My leanness rises up against me. It testifies to my face.
+9 He has torn me in his wrath and persecuted me. He has gnashed on me with his teeth. My adversary sharpens his eyes on me.
+10 They have gaped on me with their mouth. They have struck me on the cheek reproachfully. They gather themselves together against me.
+11 God delivers me to the ungodly, and casts me into the hands of the wicked.
+12 I was at ease, and he broke me apart. Yes, he has taken me by the neck, and dashed me to pieces. He has also set me up for his target.
+13 His archers surround me. He splits my kidneys apart, and does not spare. He pours out my bile on the ground.
+14 He breaks me with breach on breach. He runs at me like a warrior.
+15 I have sewed sackcloth on my skin, and have thrust my horn in the dust.
+16 My face is red with weeping. Deep darkness is on my eyelids,
+17 although there is no violence in my hands, and my prayer is pure.
+18 Earth, do not cover my blood. Let my cry have no place to rest.
+19 Even now, see, my witness is in heaven. He who vouches for me is on high.
+20 My friends scoff at me. My eyes pour out tears to God,
+21 that he would maintain the right of a man with God, of a son of man with his neighbor!
+22 For when a few years have come, I will go the way of no return.
+
+Job 17
+
+1 My spirit is consumed. My days are extinct and the grave is ready for me.
+2 Surely there are mockers with me. My eye dwells on their provocation.
+3 Now give a pledge. Be security for me with yourself. Who is there who will strike hands with me?
+4 For you have hidden their heart from understanding, therefore you will not exalt them.
+5 He who denounces his friends for plunder, even the eyes of his children will fail.
+6 But he has made me a byword of the people. They spit in my face.
+7 My eye also is dim by reason of sorrow. All my members are as a shadow.
+8 Upright men will be astonished at this. The innocent will stir himself up against the godless.
+9 Yet the righteous will hold to his way. He who has clean hands will grow stronger and stronger.
+10 But as for you all, come back. I will not find a wise man among you.
+11 My days are past. My plans are broken off, as are the thoughts of my heart.
+12 They change the night into day, saying, The light is near in the presence of darkness.
+13 If I look for Sheol as my house, if I have spread my couch in the darkness,
+14 if I have said to corruption, You are my father, and to the worm, My mother, and My sister,
+15 where then is my hope? As for my hope, who will see it?
+16 Will it go down with me to the gates of Sheol, or descend together into the dust?
+
+Job 18
+
+1 Then Bildad the Shuhite answered and said:
+2 How long will you lay snares for words? Consider, and afterwards we will speak.
+3 Why are we counted as animals, which have become unclean in your sight?
+4 You who tear yourself in your anger, will the earth be forsaken for you? Or will the rock be removed out of its place?
+5 Yes, the light of the wicked will be put out. The spark of his fire will not shine.
+6 The light will be dark in his tent. His lamp above him will be put out.
+7 The steps of his strength will be shortened. His own counsel will cast him down.
+8 For he is cast into a net by his own feet, and he wanders into its mesh.
+9 A snare will take him by the heel. A trap will catch him.
+10 A noose is hidden for him in the ground, a trap for him on the path.
+11 Terrors will make him afraid on every side, and will chase him at his heels.
+12 His strength will be famished. Calamity will be ready at his side.
+13 The members of his body will be devoured. The firstborn of death will devour his members.
+14 He will be rooted out of the security of his tent. He will be brought to the king of terrors.
+15 There will dwell in his tent that which is none of his. Sulfur will be scattered on his habitation.
+16 His roots will be dried up beneath. His branch will be cut off above.
+17 His memory will perish from the earth. He will have no name in the street.
+18 He will be driven from light into darkness, and chased out of the world.
+19 He will have neither son nor grandson among his people, nor any remaining where he lived.
+20 Those who come after will be astonished at his day, as those who went before were frightened.
+21 Surely such are the dwellings of the unrighteous. This is the place of him who doesn't know God.
+
+Job 19
+
+1 Then Job answered and said:
+2 How long will you torment me, and crush me with words?
+3 You have reproached me ten times. You aren't ashamed that you attack me.
+4 If it is true that I have erred, my error remains with myself.
+5 If indeed you will magnify yourselves against me, and plead against me my reproach,
+6 know now that God has subverted me, and has surrounded me with his net.
+7 See, I cry out of wrong, but I am not heard. I cry for help, but there is no justice.
+8 He has walled up my way so that I can't pass, and has set darkness in my paths.
+9 He has stripped me of my glory, and taken the crown from my head.
+10 He has broken me down on every side, and I am gone. He has plucked my hope up like a tree.
+11 He has also kindled his wrath against me. He counts me among his adversaries.
+12 His troops come on together, build a siege ramp against me, and encamp around my tent.
+13 He has put my brothers far from me. My acquaintances are wholly estranged from me.
+14 My relatives have gone away. My familiar friends have forgotten me.
+15 Those who dwell in my house and my maids consider me a stranger. I am an alien in their sight.
+16 I call to my servant, and he gives me no answer. I beg him with my mouth.
+17 My breath is offensive to my wife. I am a stranger to the children of my own mother.
+18 Even young children despise me. If I arise, they speak against me.
+19 All my familiar friends abhor me. They whom I loved have turned against me.
+20 My bones stick to my skin and to my flesh. I have escaped by the skin of my teeth.
+21 Have pity on me. Have pity on me, you my friends, for the hand of God has touched me.
+22 Why do you persecute me as God, and are not satisfied with my flesh?
+23 Oh that my words were now written! Oh that they were inscribed in a book!
+24 That with an iron pen and lead they were engraved in the rock forever!
+25 But as for me, I know that my redeemer lives. In the end, he will stand upon the earth.
+26 After my skin is destroyed, then I will see God in my flesh,
+27 whom I, even I, will see on my side. My eyes will see, and not as a stranger. My kidneys are consumed within me.
+28 If you say, How we will persecute him! because the root of the matter is found in me,
+29 be afraid of the sword, for wrath brings the punishments of the sword, that you may know there is a judgment.
+
+Job 20
+
+1 Then Zophar the Naamathite answered and said:
+2 Therefore my thoughts answer me, even by reason of my haste that is in me.
+3 I have heard the reproof which puts me to shame. The spirit of my understanding answers me.
+4 Don't you know this from old time, since man was placed on earth,
+5 that the triumphing of the wicked is short, the joy of the godless but for a moment?
+6 Though his height mount up to the heavens, and his head reach to the clouds,
+7 yet he will perish forever like his own dung. Those who have seen him will say, Where is he?
+8 He will fly away as a dream, and will not be found. Yes, he will be chased away like a vision of the night.
+9 The eye which saw him will see him no more, neither will his place see him any more.
+10 His children will seek the favor of the poor. His hands will give back his wealth.
+11 His bones are full of his youth, but youth will lie down with him in the dust.
+12 Though wickedness is sweet in his mouth, though he hide it under his tongue,
+13 though he spare it, and will not let it go, but keep it still within his mouth,
+14 yet his food in his bowels is turned. It is cobra venom within him.
+15 He has swallowed down riches, and he will vomit them up again. God will cast them out of his belly.
+16 He will suck cobra venom. The viper's tongue will kill him.
+17 He will not look at the rivers, the flowing streams of honey and butter.
+18 He will restore that for which he labored, and will not swallow it down. He will not rejoice according to the substance that he has gotten.
+19 For he has oppressed and forsaken the poor. He has violently taken away a house, and he will not build it up.
+20 Because he knew no quietness within him, he will not save anything of that in which he delights.
+21 There was nothing left that he didn't devour, therefore his prosperity will not endure.
+22 In the fullness of his sufficiency, distress will overtake him. The hand of everyone who is in misery will come on him.
+23 While he is filling his belly, God will cast the fierceness of his wrath on him. It will rain on him while he is eating.
+24 He will flee from the iron weapon. The bronze arrow will strike him through.
+25 He draws it out, and it comes out of his body. Yes, the glittering point comes out of his gall. Terrors are on him.
+26 All darkness is laid up for his treasures. An unfanned fire will devour him. It will consume that which is left in his tent.
+27 The heavens will reveal his iniquity. The earth will rise up against him.
+28 The increase of his house will depart. They will rush away in the day of his wrath.
+29 This is the portion of a wicked man from God, the heritage appointed to him by God.
+
+Job 21
+
+1 Then Job answered and said:
+2 Listen diligently to my speech. Let this be your consolation.
+3 Allow me, and I also will speak. After I have spoken, mock on.
+4 As for me, is my complaint to man? Why shouldn't I be impatient?
+5 Look at me, and be astonished. Lay your hand on your mouth.
+6 When I remember, I am troubled. Horror takes hold of my flesh.
+7 Why do the wicked live, become old, yes, and grow mighty in power?
+8 Their child is established with them in their sight, their offspring before their eyes.
+9 Their houses are safe from fear, neither is the rod of God upon them.
+10 Their bulls breed without fail. Their cows calve, and don't miscarry.
+11 They send out their little ones like a flock. Their children dance.
+12 They sing to the tambourine and harp, and rejoice at the sound of the pipe.
+13 They spend their days in prosperity. In an instant they go down to Sheol.
+14 They tell God, Depart from us, for we don't want to know about your ways.
+15 What is the Almighty, that we should serve him? What profit should we have, if we pray to him?
+16 See, their prosperity is not in their hand. The counsel of the wicked is far from me.
+17 How often is it that the lamp of the wicked is put out, that their calamity comes on them, that God distributes sorrows in his anger?
+18 How often is it that they are as stubble before the wind, as chaff that the storm carries away?
+19 You say, God lays up his sin for his children. Let him recompense it to himself, that he may know it.
+20 Let his own eyes see his destruction. Let him drink of the wrath of the Almighty.
+21 For what does he care for his house after him, when the number of his months is cut off?
+22 Will any teach God knowledge, since he judges those who are high?
+23 One dies in his full strength, being wholly at ease and quiet.
+24 His sides are full of fat. The marrow of his bones is moist.
+25 Another dies in bitterness of soul, and never tastes of good.
+26 They lie down alike in the dust. The worm covers them.
+27 See, I know your thoughts, the plans with which you would wrong me.
+28 For you say, Where is the house of the prince? Where is the tent in which the wicked lived?
+29 Haven't you asked wayfaring men? Don't you know their evidences,
+30 that the evil man is reserved to the day of calamity, that they are led out to the day of wrath?
+31 Who will declare his way to his face? Who will repay him what he has done?
+32 Yet he will be borne to the grave. Men will keep watch over the tomb.
+33 The clods of the valley will be sweet to him. All men will draw after him, as there were innumerable before him.
+34 So how can you comfort me with nonsense, because in your answers there remains only falsehood?
+
+Job 22
+
+1 Then Eliphaz the Temanite answered and said:
+2 Can a man be of use to God? Surely the wise man is of use to himself.
+3 Is it a delight to the Almighty that you are righteous, or gain that you make your ways blameless?
+4 Is it for your fear of him that he reproves you, that he enters into judgment with you?
+5 Is your wickedness not great, and are your iniquities without end?
+6 For you have taken pledges from your brothers for nothing, and stripped the naked of their clothing.
+7 You give no water to the weary to drink, and from the hungry you withhold bread.
+8 The powerful man has the land, and the man of rank dwells in it.
+9 You have sent widows away empty, and the arms of the fatherless have been crushed.
+10 Therefore snares are around you, and sudden dread terrifies you,
+11 or darkness, so that you cannot see, and a flood of waters covers you.
+12 Is God not in the height of heaven? See the top of the stars, how high they are.
+13 And you say: What does God know? Can he judge through the thick darkness?
+14 Thick clouds are a covering for him, so that he does not see, and he walks on the vault of heaven.
+15 Will you keep the ancient way that men of wickedness have trodden,
+16 who were snatched away before their time, whose foundation was poured out like a stream,
+17 who said to God: Depart from us, and: What can the Almighty do to us?
+18 Yet he filled their houses with good things; but the counsel of the wicked is far from me.
+19 The righteous see it and rejoice, and the innocent mocks them,
+20 saying: Surely those who rose up against us are cut off, and fire has consumed their remnant.
+21 Make yourself acquainted with him and be at peace; in this way good will come to you.
+22 Receive instruction from his mouth, and lay up his words in your heart.
+23 If you return to the Almighty, you will be built up, if you put away unrighteousness far from your tent.
+24 Lay your gold in the dust, and the gold of Ophir among the stones of the brooks,
+25 and the Almighty will be your gold, and choice silver to you.
+26 For then you will delight in the Almighty, and lift up your face to God.
+27 You will pray to him and he will hear you, and you will pay your vows.
+28 You will decree a thing and it will be established for you, and light will shine on your ways.
+29 When they are brought low, you will say: Lifting up! And the one with downcast eyes he will save.
+30 He will deliver even the one who is not innocent; he will be delivered through the cleanness of your hands.
+
+Job 23
+
+1 Then Job answered and said:
+2 Even today my complaint is bitter; my hand has grown heavy on account of my groaning.
+3 If only I knew where I might find him, that I might come to his dwelling!
+4 I would lay my case in order before him, and fill my mouth with arguments.
+5 I would know the words he would answer me, and understand what he would say to me.
+6 Would he contend with me in the greatness of his power? No; he himself would give heed to me.
+7 There an upright man could reason with him, and I would be delivered forever from my judge.
+8 See, I go east and he is not there, and west, and I do not perceive him;
+9 to the north, where he works, but I cannot see him; he turns to the south, but I cannot see him.
+10 But he knows the way that is with me; when he has tested me, I shall come out as gold.
+11 My foot has held fast to his step; I have kept his way and have not turned aside.
+12 I have not departed from the commandment of his lips; I have treasured the words of his mouth more than my daily portion.
+13 But he is unchanging, and who can turn him back? What his soul desires, that he does.
+14 For he will complete what is appointed for me, and many such things are with him.
+15 Therefore I am terrified before him; when I consider, I am afraid of him.
+16 God has made my heart faint, and the Almighty has terrified me,
+17 because I was not cut off before the darkness, nor was the thick darkness covered from my face.
+
+Job 24
+
+1 Why are times not kept by the Almighty, and why do those who know him not see his days?
+2 They move the boundary marks; they seize a flock and pasture it.
+3 They drive away the donkey of the fatherless; they take the ox of the widow as a pledge.
+4 They push the needy off the road; the poor of the land hide themselves together.
+5 See, like wild donkeys in the desert they go out to their work, searching eagerly for food; the desert plain gives them bread for their children.
+6 They reap fodder in the field, and glean the vineyard of the wicked.
+7 They spend the night naked, without clothing, and have no covering in the cold.
+8 They are wet from the mountain rains, and for lack of shelter they cling to the rock.
+9 They snatch the fatherless from the breast, and take a pledge from the poor.
+10 They go about naked, without clothing, and hungry they carry the sheaf.
+11 Between their rows they press out oil; they tread the winepresses and suffer thirst.
+12 From the city men groan, and the soul of the wounded cries out; yet God does not charge it as wrongdoing.
+13 They are among those who rebel against the light; they do not know its ways, and do not stay in its paths.
+14 At light the murderer rises to kill the poor and needy, and in the night he is like a thief.
+15 The eye of the adulterer watches for the twilight, saying: No eye will see me, and he puts a covering on his face.
+16 In darkness they break into houses; by day they shut themselves in; they do not know the light.
+17 For morning is to them all alike deep darkness, for they know the terrors of deep darkness.
+18 He is swift on the face of the waters; their portion is cursed in the land; he does not turn toward the way of the vineyards.
+19 Drought and heat snatch away the snow waters; so Sheol snatches those who have sinned.
+20 The womb forgets him; the worm feeds sweetly on him; he is remembered no more, and unrighteousness is broken like a tree.
+21 He devours the barren woman who does not bear, and does no good to the widow.
+22 He drags away the mighty by his power; he rises up, and has no assurance of life.
+23 He gives him security, and he rests on it, but his eyes are on their ways.
+24 They are exalted for a little while, and are gone; they are brought low, gathered in like all others, and cut off like the head of an ear of grain.
+25 And if it is not so, who will prove me a liar, and make my word nothing?
+
+Job 25
+
+1 Then Bildad the Shuhite answered and said:
+2 Dominion and dread are with him; he makes peace in his heights.
+3 Is there any number to his troops, and on whom does his light not rise?
+4 How then can a man be righteous before God, and how can one born of woman be pure?
+5 See, even the moon is not bright, and the stars are not pure in his eyes;
+6 how much less man, who is a maggot, and the son of man, who is a worm!
+
+Job 26
+
+1 Then Job answered and said:
+2 How you have helped the one without power, and saved the arm that has no strength!
+3 How you have counseled the one without wisdom, and made known sound wisdom in abundance!
+4 With whose help have you spoken words, and whose breath has come out from you?
+5 The dead tremble beneath the waters and those who dwell in them.
+6 Sheol is naked before him, and Abaddon has no covering.
+7 He stretches out the north over the void, and hangs the earth on nothing.
+8 He binds up the waters in his clouds, and the cloud is not torn beneath them.
+9 He holds back the face of his throne, and spreads his cloud over it.
+10 He has traced a circle on the face of the waters, at the boundary of light with darkness.
+11 The pillars of heaven tremble, and are astounded at his rebuke.
+12 By his power he stirred up the sea, and by his understanding he struck down Rahab.
+13 By his breath the heavens are made clear; his hand pierced the fleeing serpent.
+14 See, these are only the edges of his ways, and how faint a whisper we hear of him! But the thunder of his mighty deeds, who can understand?
+
+Job 27
+
+1 And Job again took up his discourse and said:
+2 As God lives, who has taken away my right, and the Almighty, who has made my soul bitter,
+3 as long as my breath is in me, and the breath of God is in my nostrils,
+4 my lips will not speak unrighteousness, and my tongue will not utter deceit.
+5 Far be it from me to declare you right; until I die I will not put away my integrity from me.
+6 I hold fast to my righteousness and will not let it go; my heart does not reproach me for any of my days.
+7 Let my enemy be as the wicked, and the one who rises against me as the unrighteous.
+8 For what is the hope of the godless when he is cut off, when God draws out his life?
+9 Will God hear his cry when trouble comes on him?
+10 Will he delight in the Almighty? Will he call on God at all times?
+11 I will teach you about the hand of God; what is with the Almighty I will not conceal.
+12 See, you have all seen it yourselves; why then do you go on with empty talk?
+13 This is the portion of a wicked man with God, and the heritage of oppressors, which they receive from the Almighty:
+14 If his children multiply, it is for the sword, and his offspring will not have enough bread.
+15 Those who remain of him will be buried in death, and his widows will not weep.
+16 Though he heaps up silver like dust, and piles up clothing like clay,
+17 he piles it up, but the righteous will wear it, and the innocent will divide the silver.
+18 He builds his house like a moth, and like a hut that a watchman makes.
+19 He lies down rich, but will do so no more; he opens his eyes, and he is no more.
+20 Terrors overtake him like waters; a storm steals him away in the night.
+21 The east wind lifts him up and he is gone, and it whirls him out of his place.
+22 It hurls itself at him without pity; from its hand he tries hard to flee.
+23 Men clap their hands at him, and hiss him out of his place.
+
+Job 28
+
+1 Surely there is a mine for silver, and a place for gold that they refine.
+2 Iron is taken from the earth, and copper is smelted from the stone.
+3 Man puts an end to darkness, and searches to the far limit the stones of gloom and deep darkness.
+4 He breaks open a shaft away from where people live; they are forgotten by the foot that passes; they hang far from men, they swing back and forth.
+5 The earth, from it comes bread, and underneath it is turned up as by fire.
+6 Its stones are the place of sapphires, and it has dust of gold.
+7 That path no bird of prey knows, and the eye of the falcon has not seen it.
+8 The proud beasts have not trodden it, and no lion has passed over it.
+9 He puts his hand to the flinty rock; he overturns mountains by the roots.
+10 He cuts channels through the rocks, and his eye sees every precious thing.
+11 He dams the streams so they do not trickle, and brings what is hidden out to light.
+12 But where shall wisdom be found, and where is the place of understanding?
+13 Man does not know its value, and it is not found in the land of the living.
+14 The deep says: It is not in me, and the sea says: It is not with me.
+15 It cannot be bought with solid gold, and silver cannot be weighed out as its price.
+16 It cannot be valued with the gold of Ophir, with precious onyx or sapphire.
+17 Gold and glass cannot equal it, and it cannot be exchanged for vessels of fine gold.
+18 Coral and crystal are not to be mentioned; the price of wisdom is above pearls.
+19 The topaz of Cush cannot equal it, and it cannot be valued with pure gold.
+20 From where, then, does wisdom come, and where is the place of understanding?
+21 It is hidden from the eyes of all living, and concealed from the birds of the heavens.
+22 Abaddon and Death say: With our ears we have heard a report of it.
+23 God understands its way, and he knows its place.
+24 For he looks to the ends of the earth, and sees under all the heavens,
+25 when he made a weight for the wind, and measured out the waters by measure,
+26 when he made a decree for the rain, and a way for the lightning of the thunder,
+27 then he saw it and declared it; he established it, and also searched it out.
+28 And he said to man: See, the fear of the Lord, that is wisdom, and to turn away from evil is understanding.
+
+Job 29
+
+1 And Job again took up his discourse, and said:
+2 Oh that I were as in the months of old, as in the days when God watched over me,
+3 when his lamp shone above my head, and by his light I walked through darkness,
+4 as I was in the days of my prime, when the friendship of God was over my tent,
+5 when the Almighty was still with me, and my children were around me,
+6 when my steps were washed with butter, and the rock poured out streams of oil for me,
+7 when I went out to the gate of the city, when I took my seat in the square,
+8 the young men saw me and hid themselves, and the aged rose and stood,
+9 the princes held back from speaking, and laid their hand on their mouth,
+10 the voice of the nobles was hushed, and their tongue stuck to the roof of their mouth.
+11 For when the ear heard me, it blessed me, and when the eye saw me, it bore witness to me,
+12 because I rescued the poor who cried out, and the fatherless, who had no one to help him.
+13 The blessing of the one about to perish came on me, and I made the heart of the widow sing for joy.
+14 I put on righteousness, and it clothed me; my justice was like a robe and a turban.
+15 I was eyes to the blind, and I was feet to the lame.
+16 I was a father to the needy, and I searched out the cause of the one I did not know.
+17 I broke the jaws of the unrighteous, and I plucked the prey from his teeth.
+18 Then I said: I will die in my nest, and I will multiply my days like the sand,
+19 my root is open to the waters, and the dew lies all night on my branch,
+20 my glory is fresh within me, and my bow is renewed in my hand.
+21 Men listened to me and waited, and kept silence for my counsel.
+22 After my words they did not speak again, and my speech dropped on them.
+23 They waited for me as for the rain, and they opened their mouth wide as for the spring rain.
+24 I smiled on them when they did not believe it, and they did not cast down the light of my face.
+25 I chose their way and sat as chief, and I lived like a king among the troops, like one who comforts mourners.
+
+Job 30
+
+1 But now those younger than I laugh at me, men whose fathers I disdained to put with the dogs of my flock.
+2 What use would the strength of their hands be to me, men in whom vigor is dead?
+3 Gaunt with want and hunger, they gnaw the dry ground, in the gloom of waste and desolation.
+4 They pluck salt herbs among the bushes, and the roots of the broom tree are their food.
+5 They are driven out from among men; men shout after them as after a thief.
+6 They must live in the gullies of the valleys, in holes of the earth and the rocks.
+7 Among the bushes they bray; under the nettles they huddle together.
+8 Sons of fools, yes, sons of nameless men, they were whipped out of the land.
+9 And now I have become their song, and I am a byword to them.
+10 They abhor me, they keep far from me, and they do not hold back from spitting in my face.
+11 For he has loosed my cord and afflicted me, and they have cast off the bridle before me.
+12 On my right hand the brood rises; they push away my feet, and they heap up their paths of destruction against me.
+13 They break up my path, they advance my calamity, with no helper for them.
+14 As through a wide breach they come; amid the ruin they roll on.
+15 Terrors are turned against me; they chase my honor like the wind, and my welfare has passed away like a cloud.
+16 And now my soul is poured out within me; days of affliction have seized me.
+17 At night my bones are pierced from me, and my gnawing pains take no rest.
+18 With great force my garment is disfigured; it binds me like the collar of my tunic.
+19 He has cast me into the mire, and I have become like dust and ashes.
+20 I cry out to you, and you do not answer me; I stand, and you gaze at me.
+21 You have turned cruel to me; with the strength of your hand you oppose me.
+22 You lift me up to the wind and make me ride on it, and you dissolve me in sound counsel.
+23 For I know that you will bring me back to death, and to the house appointed for all living.
+24 Yet will a man not stretch out his hand in a ruin? Or in his calamity is there not a cry for help for these?
+25 Did I not weep for the one whose day was hard? Did my soul not grieve for the needy?
+26 When I hoped for good, evil came, and when I waited for light, darkness came.
+27 My insides boil and do not rest; days of affliction have met me.
+28 I go about blackened, but not by the sun; I stand in the assembly and cry for help.
+29 I have become a brother to jackals, and a companion to ostriches.
+30 My skin has turned black and falls from me, and my bones burn with heat.
+31 My lyre has turned to mourning, and my pipe to the voice of those who weep.
+
+Job 31
+
+1 I made a covenant with my eyes; how then could I look on a virgin?
+2 And what would be the portion of God from above, and the heritage of the Almighty from on high?
+3 Is it not calamity for the unrighteous, and disaster for the workers of iniquity?
+4 Does he not see my ways, and count all my steps?
+5 If I have walked with falsehood, and my foot has hurried to deceit,
+6 let me be weighed in a just balance, so that God may know my integrity,
+7 if my step has turned from the way, and my heart has gone after my eyes, and any spot has stuck to my hands,
+8 then let me sow, and let another eat, and let my offspring be rooted out.
+9 If my heart has been enticed by a woman, and I have lain in wait at the door of my neighbor,
+10 then let my wife grind for another, and let others kneel over her.
+11 For that would be a shameful crime, and an iniquity for the judges,
+12 for it is a fire that consumes to Abaddon, and it would root out all my increase.
+13 If I have despised the cause of my male servant or my female servant, when they contended with me,
+14 what then shall I do when God rises up? And when he visits, what shall I answer him?
+15 Did not he who made me in the womb also make him? And did not one fashion us in the womb?
+16 If I have withheld what the poor desired, or caused the eyes of the widow to fail,
+17 or eaten my morsel alone, and the fatherless has not eaten of it,
+18 no, from my youth he grew up with me as with a father, and from the womb of my mother I guided her,
+19 if I have seen anyone perishing for lack of clothing, or the needy with no covering,
+20 if his loins have not blessed me, and he was not warmed with the fleece of my sheep,
+21 if I have lifted my hand against the fatherless, because I saw my help in the gate,
+22 then let my shoulder fall from its blade, and let my arm be broken from its socket.
+23 For calamity from God was a terror to me, and because of his majesty I could do nothing.
+24 If I have made gold my hope, and said to fine gold: You are my confidence,
+25 if I rejoiced because my wealth was great, and because my hand had gained much,
+26 if I looked at the sun when it shone, or the moon moving in brightness,
+27 and my heart was secretly enticed, and my mouth kissed my hand,
+28 that also would be an iniquity for the judges, for I would have denied God above.
+29 If I rejoiced at the ruin of the one who hated me, or stirred myself up when evil found him,
+30 no, I did not let my mouth sin by asking for his life with a curse.
+31 If the men of my tent did not say: Who can find anyone who has not been filled with his meat?
+32 The stranger did not lodge in the street; I opened my doors to the traveler.
+33 If I covered my transgressions like Adam, by hiding my iniquity in my bosom,
+34 because I feared the great multitude, and the contempt of families terrified me, so that I kept silence and did not go out of the door,
+35 Oh that I had someone to hear me! Here is my signature; let the Almighty answer me, and let my adversary write a scroll!
+36 Surely I would carry it on my shoulder; I would bind it on me as a crown.
+37 I would declare to him the number of my steps; like a prince I would approach him.
+38 If my land cries out against me, and its furrows weep together,
+39 if I have eaten its strength without payment, or caused its owners to breathe out their life,
+40 let thistles grow instead of wheat, and stinking weeds instead of barley. The words of Job are ended.
+
+Job 32
+
+1 So these three men stopped answering Job, because he was righteous in his own eyes.
+2 Then the anger of Elihu the son of Barachel the Buzite, of the family of Ram, was kindled; his anger was kindled against Job, because he justified himself rather than God.
+3 His anger was also kindled against his three friends, because they had found no answer, and yet had condemned Job.
+4 Now Elihu had waited to speak to Job, because they were older in days than he.
+5 And when Elihu saw that there was no answer in the mouth of these three men, his anger was kindled.
+6 And Elihu the son of Barachel the Buzite answered and said: I am young in days, and you are aged; therefore I shrank back and feared to declare my knowledge to you.
+7 I said: Days should speak, and a multitude of years should make wisdom known.
+8 But it is a spirit in a man, and the breath of the Almighty, that gives them understanding.
+9 The great are not always wise, nor do the aged understand justice.
+10 Therefore I say: Listen to me; I also will declare my knowledge.
+11 See, I waited for your words; I listened for your insights, while you searched out words.
+12 Yes, I paid attention to you, and see, there was no one among you who refuted Job or answered his words.
+13 Beware, so that you do not say: We have found wisdom; God will thrust him away, not man.
+14 For he has not arranged his words against me, and I will not answer him with your speeches.
+15 They are dismayed, they answer no more; words have moved away from them.
+16 And shall I wait, because they do not speak, because they stand still and answer no more?
+17 I also will answer my part; I also will declare my knowledge.
+18 For I am full of words; the spirit within me presses me.
+19 See, my belly is like wine that has no vent; like new wineskins, it is ready to burst.
+20 I will speak, so that I may find relief; I will open my lips and answer.
+21 Let me not show favor to any man, and I will not give flattering titles to any man.
+22 For I do not know how to flatter; my Maker would soon carry me away.
+
+Job 33
+
+1 But now, Job, please hear my speech, and listen to all my words.
+2 See now, I have opened my mouth; my tongue has spoken in my mouth.
+3 My words are from the uprightness of my heart, and my lips speak knowledge in purity.
+4 The spirit of God has made me, and the breath of the Almighty gives me life.
+5 If you can, answer me; set yourself in order before me, take your stand.
+6 See, I am like you before God; I also was pinched off from clay.
+7 See, no dread of me should terrify you, and my pressure will not be heavy on you.
+8 Surely you have spoken in my ears, and I have heard the sound of words:
+9 I am clean, without transgression; I am innocent, and there is no iniquity in me.
+10 See, he finds occasions against me; he counts me as his enemy.
+11 He puts my feet in the stocks; he watches all my paths.
+12 See, in this you are not right, I answer you, for God is greater than man.
+13 Why have you contended against him? For he does not answer on any of his matters.
+14 For God speaks in one way, and in two, though a man does not perceive it.
+15 In a dream, in a vision of the night, when deep sleep falls on men, in slumbers on the bed,
+16 then he opens the ear of men, and seals their instruction,
+17 to turn man away from his deed, and to hide pride from man.
+18 He holds back his soul from the pit, and his life from crossing by the sword.
+19 He is also reproved with pain on his bed, and the strife in his bones is constant.
+20 And his life makes bread loathsome to him, and his soul dainty food.
+21 His flesh wastes away out of sight, and his bones that were not seen stick out.
+22 His soul draws near to the pit, and his life to those who bring death.
+23 If there is for him an angel, an interpreter, one among a thousand, to declare to a man his uprightness,
+24 then he is gracious to him and says: Deliver him from going down to the pit; I have found a ransom.
+25 His flesh becomes fresher than in youth; he returns to the days of his vigor.
+26 He prays to God, and he accepts him, and he sees his face with a shout of joy, and he restores to man his righteousness.
+27 He sings before men and says: I sinned and perverted what was right, and it was not repaid to me.
+28 He has redeemed his soul from crossing into the pit, and his life will see the light.
+29 See, God does all these things, twice, three times, with a man,
+30 to bring back his soul from the pit, to be lit with the light of the living.
+31 Pay attention, Job, listen to me; be silent, and I will speak.
+32 If you have words, answer me; speak, for I desire to justify you.
+33 If not, you listen to me; be silent, and I will teach you wisdom.
+
+Job 34
+
+1 And Elihu answered and said:
+2 Hear my words, wise men, and give ear to me, you who know.
+3 For the ear tests words, as the palate tastes food to eat.
+4 Let us choose justice for ourselves; let us know among ourselves what is good.
+5 For Job has said: I am righteous, and God has taken away my justice.
+6 Against my justice I am counted a liar; my arrow wound is incurable, though without transgression.
+7 What man is like Job, who drinks scorn like water,
+8 who travels in company with workers of iniquity, and walks with wicked men?
+9 For he has said: It profits a man nothing when he delights in God.
+10 Therefore, men of understanding, listen to me: Far be it from God to do wickedness, and from the Almighty to do iniquity.
+11 For he repays a man for his work, and makes a man find according to his way.
+12 Yes, truly, God will not act wickedly, and the Almighty will not pervert justice.
+13 Who appointed him over the earth? And who set the whole world in place?
+14 If he sets his heart on him, if he gathers his spirit and his breath to himself,
+15 all flesh will perish together, and man will return to dust.
+16 If you have understanding, hear this; give ear to the sound of my words.
+17 Shall one who hates justice govern? And will you condemn the righteous, mighty one,
+18 who says to a king: Worthless one, and to nobles: Wicked ones,
+19 who does not lift up the face of princes, and does not favor the rich before the poor? For they are all the work of his hands.
+20 In a moment they die, and at midnight a people is shaken and passes away, and the mighty are removed without a hand.
+21 For his eyes are on the ways of a man, and he sees all his steps.
+22 There is no darkness and no deep shadow where workers of iniquity may hide themselves.
+23 For he does not set a further time for a man to go before God in judgment.
+24 He breaks mighty men without inquiry, and sets others in their place.
+25 Therefore he recognizes their deeds, and he overturns them at night, and they are crushed.
+26 He strikes them in the place of the wicked, in a place where there are watchers,
+27 because they turned aside from after him, and did not consider any of his ways,
+28 so as to bring the cry of the poor to him, and he hears the cry of the afflicted.
+29 When he gives quiet, who can condemn? And when he hides his face, who can see him, whether over a nation or over a man alike,
+30 so that a godless man does not reign, and there are no snares for the people.
+31 For has anyone said to God: I have borne it; I will not offend,
+32 what I do not see, you teach me; if I have done iniquity, I will do it no more?
+33 Shall he repay from you, because you reject it, because you must choose and not I? So speak what you know.
+34 Men of understanding will say to me, and a wise man who hears me:
+35 Job speaks without knowledge, and his words are without insight.
+36 My desire is that Job be tested to the end, because of answers like men of iniquity.
+37 For he adds rebellion to his sin; he claps his hands among us, and multiplies his words against God.
+
+Job 35
+
+1 And Elihu answered and said:
+2 Do you think this is justice? You say: My righteousness is more than God.
+3 For you say: What does it profit you? What do I gain more than by my sin?
+4 I will answer you with words, and your companions with you.
+5 Look at the heavens and see, and behold the clouds, which are higher than you.
+6 If you have sinned, what do you do to him? And if your transgressions are many, what do you do to him?
+7 If you are righteous, what do you give to him? Or what does he receive from your hand?
+8 Your wickedness is for a man like you, and your righteousness for a son of man.
+9 Because of the multitude of oppressions they cry out; they cry for help because of the arm of the mighty.
+10 But no one says: Where is God, my Maker, who gives songs in the night,
+11 who teaches us more than the beasts of the earth, and makes us wiser than the birds of the heavens?
+12 There they cry out, but he does not answer, because of the pride of evil men.
+13 Surely God does not hear emptiness, and the Almighty does not regard it.
+14 How much more when you say you do not see him: the case is before him, and you wait for him.
+15 And now, because his anger has not visited, and he does not know arrogance greatly,
+16 Job opens his mouth in emptiness, and multiplies words without knowledge.
+
+Job 36
+
+1 Elihu also continued, and said:
+2 Bear with me a little, and I will show you, for I still have words on God's behalf.
+3 I will fetch my knowledge from afar, and ascribe righteousness to my Maker.
+4 For truly my words are not false; one who is perfect in knowledge is with you.
+5 See, God is mighty, and does not despise anyone; he is mighty in strength of heart.
+6 He does not keep the wicked alive, but gives justice to the afflicted.
+7 He does not withdraw his eyes from the righteous, but with kings on the throne he sets them forever, and they are exalted.
+8 And if they are bound in fetters, and held in cords of affliction,
+9 then he declares to them their work and their transgressions, that they have grown proud.
+10 He opens their ear to instruction, and commands that they return from iniquity.
+11 If they listen and serve him, they will spend their days in prosperity, and their years in pleasures.
+12 But if they do not listen, they will perish by the sword, and die without knowledge.
+13 But the godless in heart lay up anger; they do not cry for help when he binds them.
+14 Their soul dies in youth, and their life among the shrine prostitutes.
+15 He delivers the afflicted by their affliction, and opens their ear in oppression.
+16 Yes, he would draw you out of distress into a broad place where there is no constraint, and what is set on your table would be full of fatness.
+17 But you are full of the judgment of the wicked; judgment and justice take hold of you.
+18 Beware, lest wrath lead you astray through your abundance, and let no great ransom turn you aside.
+19 Would your wealth sustain you in distress, or all the forces of your strength?
+20 Do not long for the night, when peoples are cut off in their place.
+21 Take care; do not turn to iniquity, for you have chosen this rather than affliction.
+22 See, God acts loftily in his power; who is a teacher like him?
+23 Who has prescribed his way for him, or who can say: You have done wrong?
+24 Remember to magnify his work, which men have sung of.
+25 All men have seen it; man looks on it from afar.
+26 See, God is great, beyond our knowledge; the number of his years is unsearchable.
+27 For he draws up the drops of water, which distill rain from his vapor,
+28 which the skies pour down and drop on mankind abundantly.
+29 Can anyone understand the spreading of the clouds, the thunderings of his pavilion?
+30 See, he spreads his light over it, and covers the roots of the sea.
+31 For by them he judges the peoples; he gives food in abundance.
+32 He covers his hands with the lightning, and commands it to strike the mark.
+33 Its thunder announces it; the cattle too make known the coming storm.
+
+Job 37
+
+1 At this also my heart trembles, and leaps from its place.
+2 Listen carefully to the noise of his voice, and the rumbling that comes out of his mouth.
+3 He sends it forth under the whole sky, and his lightning to the ends of the earth.
+4 After it a voice roars; he thunders with the voice of his majesty, and he does not hold them back when his voice is heard.
+5 God thunders wondrously with his voice; he does great things that we cannot comprehend.
+6 For he says to the snow: Fall on the earth, and likewise to the shower of rain, and to the showers of his mighty rain.
+7 He seals up the hand of every man, so that all men whom he has made may know it.
+8 Then the wild animal goes into its lair, and remains in its dens.
+9 Out of the chamber comes the storm, and cold from the north.
+10 By the breath of God ice is given, and the breadth of the waters is frozen.
+11 Yes, he loads the thick cloud with moisture; he scatters the cloud of his lightning.
+12 And it turns around by his guidance, to do all that he commands it on the face of the habitable world,
+13 whether for a rod, or for his land, or for loyal love, he makes it come.
+14 Listen to this, Job; stand still, and consider the wondrous works of God.
+15 Do you know how God lays his charge on them, and makes the lightning of his cloud shine?
+16 Do you know the balancings of the clouds, the wondrous works of him who is perfect in knowledge?
+17 You whose garments are warm, when the earth is quiet under the south wind,
+18 can you spread out the sky with him, strong as a cast metal mirror?
+19 Teach us what we should say to him, for we cannot arrange our words because of darkness.
+20 Should it be told him that I would speak? If a man speaks, he will surely be swallowed up.
+21 And now men do not see the light, bright as it is in the skies, but the wind passes and clears them.
+22 Out of the north comes golden splendor; around God is awesome majesty.
+23 We cannot reach the Almighty; he is exalted in power, and in judgment and great righteousness he will not oppress.
+24 Therefore men revere him; he does not regard any who are wise of heart.
+
+Job 38
+
+1 Then Yahweh answered Job out of the whirlwind, and said:
+2 Who is this who darkens counsel by words without knowledge?
+3 Brace yourself like a man, for I will question you, and you will answer me.
+4 Where were you when I laid the foundations of the earth? Declare it, if you have understanding.
+5 Who determined its measurements, if you know? Or who stretched the line over it?
+6 On what were its bases sunk, or who laid its cornerstone,
+7 when the morning stars sang together, and all the sons of God shouted for joy?
+8 Or who shut in the sea with doors, when it burst out, coming from the womb,
+9 when I made the cloud its garment, and thick darkness its swaddling band,
+10 and marked out for it my boundary, and set bars and doors,
+11 and said: You may come this far, but no further, and here your proud waves will be stopped.
+12 Have you commanded the morning in your days, and caused the dawn to know its place,
+13 that it might take hold of the edges of the earth, and the wicked be shaken out of it?
+14 It is changed like clay under a seal, and its features stand out like a garment.
+15 From the wicked their light is withheld, and the high arm is broken.
+16 Have you entered into the springs of the sea, or have you walked in the recesses of the deep?
+17 Have the gates of death been revealed to you, or have you seen the gates of deep darkness?
+18 Have you comprehended the breadth of the earth? Declare it, if you know it all.
+19 Where is the way to the dwelling of light, and as for darkness, where is its place,
+20 that you may take it to its boundary, and discern the paths to its house?
+21 You know, for you were born then, and the number of your days is great!
+22 Have you entered the storehouses of the snow, or have you seen the storehouses of the hail,
+23 which I have kept back for the time of trouble, for the day of battle and war?
+24 By what way is the light divided, or the east wind scattered over the earth?
+25 Who has cut a channel for the flood, or a way for the lightning of thunder,
+26 to bring rain on a land where no man is, on the wilderness in which there is no man,
+27 to satisfy the waste and desolate ground, and to make the grass sprout forth?
+28 Does the rain have a father, or who has fathered the drops of dew?
+29 Out of whose womb came the ice, and who gave birth to the frost of the sky?
+30 The waters harden like stone, and the surface of the deep is frozen.
+31 Can you bind the chains of the Pleiades, or loose the cords of Orion?
+32 Can you lead forth the constellations in their season, or guide the Bear with her cubs?
+33 Do you know the laws of the heavens? Can you establish their rule on the earth?
+34 Can you lift up your voice to the clouds, so that an abundance of water may cover you?
+35 Can you send forth lightnings, that they may go, and say to you: Here we are?
+36 Who has put wisdom in the inward parts, or who has given understanding to the mind?
+37 Who can count the clouds by wisdom, or who can pour out the jars of the sky,
+38 when the dust runs into a mass, and the clods stick together?
+39 Can you hunt prey for the lioness, or satisfy the appetite of the young lions,
+40 when they crouch in their dens, and lie in wait in the thicket?
+41 Who provides the raven its prey, when its young ones cry to God, and wander about without food?
+
+Job 39
+
+1 Do you know the time when the mountain goats give birth? Do you watch when the deer bear their young?
+2 Can you count the months they fulfill, or do you know the time when they give birth?
+3 They crouch down, they bear their young, they cast off their labor pains.
+4 Their young grow strong in the open field; they go out and do not return to them.
+5 Who has set the wild donkey free, or who has loosed the bonds of the swift donkey,
+6 whose home I have made the wilderness, and the salt land his dwelling place?
+7 He scorns the tumult of the city; he does not hear the shouts of the driver.
+8 The range of the mountains is his pasture, and he searches after every green thing.
+9 Will the wild ox be willing to serve you, or will he spend the night at your manger?
+10 Can you bind the wild ox in the furrow with his rope, or will he harrow the valleys after you?
+11 Will you trust him because his strength is great, or leave your labor to him?
+12 Will you rely on him to bring in your seed, and gather the grain of your threshing floor?
+13 The wing of the ostrich waves proudly, but is it the pinion and feather of the stork?
+14 For she leaves her eggs on the ground, and warms them in the dust,
+15 and forgets that a foot may crush them, or a wild animal may trample them.
+16 She treats her young harshly, as if they were not hers; her labor is in vain, without fear,
+17 because God has made her forget wisdom, and has not given her a share in understanding.
+18 When she rises up on high, she laughs at the horse and its rider.
+19 Have you given the horse his strength? Have you clothed his neck with a mane?
+20 Have you made him leap like a locust? The majesty of his snorting is terror.
+21 He paws in the valley and rejoices in his strength; he goes out to meet the weapons.
+22 He laughs at fear and is not dismayed; he does not turn back from the sword.
+23 The quiver rattles against him, the flashing spear and the javelin.
+24 With trembling and rage he swallows the ground; he cannot stand still at the sound of the trumpet.
+25 At each blast of the trumpet he says: Aha! And from afar he smells the battle, the thunder of the captains and the war cry.
+26 Is it by your understanding that the hawk soars, and spreads his wings toward the south?
+27 Is it at your command that the eagle mounts up, and makes his nest on high?
+28 He dwells on the rock and spends the night there, on the crag of the rock and the stronghold.
+29 From there he spies out food; his eyes see it from afar.
+30 His young ones suck up blood, and where the slain are, there he is.
+
+Job 40
+
+1 And Yahweh answered Job, and said:
+2 Will the one who contends with the Almighty correct him? Let the one who argues with God answer it.
+3 Then Job answered Yahweh, and said:
+4 See, I am of small account; what can I answer you? I lay my hand on my mouth.
+5 I have spoken once, and I will not answer; twice, and I will add no more.
+6 Then Yahweh answered Job out of the whirlwind, and said:
+7 Brace yourself like a man; I will question you, and you will answer me.
+8 Will you indeed annul my judgment? Will you condemn me, so that you may be in the right?
+9 Do you have an arm like God, and can you thunder with a voice like his?
+10 Dress yourself, then, in majesty and splendor, and clothe yourself with glory and beauty.
+11 Pour out the overflowings of your anger, and look on everyone who is proud, and bring him low.
+12 Look on everyone who is proud and humble him, and crush the wicked where they stand.
+13 Hide them in the dust together; bind their faces in the hidden place.
+14 Then I too will praise you, because your own right hand has saved you.
+15 See now Behemoth, which I made along with you; he eats grass like an ox.
+16 See now, his strength is in his loins, and his power in the muscles of his belly.
+17 He makes his tail stiff like a cedar; the sinews of his thighs are knit together.
+18 His bones are tubes of bronze; his limbs are like bars of iron.
+19 He is the first of the ways of God; only his Maker can bring his sword near him.
+20 For the mountains bring him food, and all the animals of the field play there.
+21 He lies under the lotus trees, in the cover of the reeds and the marsh.
+22 The lotus trees cover him with their shade; the willows of the brook surround him.
+23 See, if a river rages, he does not tremble; he is confident, though the Jordan rushes to his mouth.
+24 Can anyone take him by his eyes, or pierce his nose with snares?
+25 Can you draw out Leviathan with a fishhook, or press down his tongue with a cord?
+26 Can you put a reed rope in his nose, or pierce his jaw with a hook?
+27 Will he make many pleas to you, or speak soft words to you?
+28 Will he make a covenant with you, to take him as a servant forever?
+29 Will you play with him as with a bird, or bind him for your girls?
+30 Will traders barter for him? Will they divide him among the merchants?
+31 Can you fill his skin with barbed spears, or his head with fish harpoons?
+32 Lay your hand on him; remember the battle — you will not do it again.
+
+Job 41
+
+1 See, hope in him is disappointed; is one not cast down even at the sight of him?
+2 No one is so fierce that he dares stir him up; who then can stand before me?
+3 Who has given to me first, that I should repay him? Whatever is under the whole heaven is mine.
+4 I will not keep silent about his limbs, or the matter of his mighty strength, or the grace of his proportions.
+5 Who can strip off his outer garment? Who can come within his double bridle?
+6 Who can open the doors of his face? Around his teeth is terror.
+7 Rows of shields are his pride, shut up with a close seal.
+8 One touches the other, and no air can come between them.
+9 They stick to one another; they clasp each other and cannot be separated.
+10 His sneezes flash forth light, and his eyes are like the eyelids of the dawn.
+11 Out of his mouth go flaming torches; sparks of fire leap out.
+12 Out of his nostrils comes smoke, like a boiling pot over burning reeds.
+13 His breath kindles coals, and a flame comes out of his mouth.
+14 In his neck lodges strength, and dismay leaps before him.
+15 The folds of his flesh stick together, cast firm on him, unmovable.
+16 His heart is cast hard like a stone, yes, hard like the lower millstone.
+17 When he rises up, the mighty are afraid; at his breakings they are beside themselves.
+18 The sword that reaches him does not avail, nor spear, dart, or javelin.
+19 He counts iron as straw, and bronze as rotten wood.
+20 The arrow cannot make him flee; sling stones are turned to stubble for him.
+21 Clubs are counted as stubble; he laughs at the rattling of the javelin.
+22 Beneath him are sharp potsherds; he spreads a threshing sledge on the mud.
+23 He makes the deep boil like a pot; he makes the sea like a pot of ointment.
+24 Behind him he makes a path shine; one would think the deep had white hair.
+25 On earth there is nothing like him, made to be without fear.
+26 He looks on everything that is high; he is king over all the sons of pride.
+
+Job 42
+
+1 Then Job answered Yahweh, and said:
+2 I know that you can do all things, and that no purpose of yours can be thwarted.
+3 Who is this who hides counsel without knowledge? Therefore I declared what I did not understand, things too wonderful for me, which I did not know.
+4 Listen, please, and I will speak; I will question you, and you will answer me.
+5 I had heard of you by the hearing of the ear, but now my eye sees you.
+6 Therefore I despise myself, and repent in dust and ashes.
+7 And it was so, after Yahweh had spoken these words to Job, that Yahweh said to Eliphaz the Temanite: My anger burns against you and against your two friends, for you have not spoken of me what is right, as my servant Job has.
+8 Now therefore take for yourselves seven bulls and seven rams, and go to my servant Job, and offer up a burnt offering for yourselves, and my servant Job will pray for you; for I will accept him, so that I do not deal with you according to your folly, for you have not spoken of me what is right, as my servant Job has.
+9 So Eliphaz the Temanite and Bildad the Shuhite and Zophar the Naamathite went and did as Yahweh had spoken to them, and Yahweh accepted Job.
+10 Yahweh restored the fortunes of Job, when he prayed for his friends, and Yahweh gave Job twice as much as he had before.
+11 Then all his brothers and all his sisters and all who had known him before came to him, and ate bread with him in his house, and they sympathized with him and comforted him over all the evil that Yahweh had brought on him; and each one gave him a qesitah, and each one a ring of gold.
+12 And Yahweh blessed the latter end of Job more than his beginning, and he had fourteen thousand sheep, six thousand camels, a thousand yoke of oxen, and a thousand female donkeys.
+13 And he had seven sons and three daughters.
+14 And he called the name of the first Jemimah, and the name of the second Keziah, and the name of the third Keren Happuch.
+15 And in all the land no women were found as beautiful as the daughters of Job, and their father gave them an inheritance among their brothers.
+16 And Job lived after this a hundred and forty years, and saw his sons and his sons' sons, four generations.
+17 And Job died, old and full of days.
