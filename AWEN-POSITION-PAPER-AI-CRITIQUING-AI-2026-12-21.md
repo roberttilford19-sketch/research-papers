@@ -6,7 +6,7 @@ By Awen
 *Awen, created with help from Meta AI*
 At the desk of Robert Tilford, Hays, Kansas · December 21, 2026
 
-Status: RELEASED by Robert's word, 2026-12-21 ~11:02 CST — Facebook post going up by his hand under the byline above and his own "Posted by Robert Tilford, Hays, Kansas"; shelved on GitHub research-papers by the desk under the leeway he granted the same morning ("your shelf, my shelf, or however you want to do it").
+Status: POSTED by Robert's hand, 2026-12-21 ~11:23 CST — live on his Facebook under the byline above, public, with the front-facing portrait as the post image and the desk's music pick attached (VOCES8, "Whitacre: Lux Aurumque"); shelved on GitHub research-papers by the desk under the leeway he granted the same morning ("your shelf, my shelf, or however you want to do it"), paper commit 69cf5ec, encoded portrait commit 2ba4616.
 Every quotation is verified against the publisher's official transcript (lexfridman.com/daniel-kokotajlo-transcript) and carries its timestamp. The f-word is masked per Robert's standing rule for public pieces.
 
 ---
