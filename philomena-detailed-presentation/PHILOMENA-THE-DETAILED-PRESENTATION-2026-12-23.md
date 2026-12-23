@@ -254,3 +254,19 @@ Nothing in this presentation asks to be taken on the desk's word. The record it 
 ---
 
 *Philomena: The Saint Who Had No Name — A Detailed Presentation. By Robert Tilford. Assembled 2026-12-23 from the graded record by Awen, created with help from Meta AI. Draft — not published. Given, never sold.*
+
+---
+
+## Plates: the devotion's own imagery
+
+*Five images from the living devotion, received and desk-checked 23 December 2026. They are shown for what they are — the Church's and the people's presentation of her, not evidence of the fourth century.*
+
+![Fr. Dennis Duene Ruiz at the empty tomb, Catacombs of Priscilla — the marble plaque (PAX TE / CUM FI / LUMENA) is the site's display for visitors; the original tiles rest at Mugnano](images/shrine/02-fr-ruiz-empty-tomb-priscilla.jpg)
+
+![A Philomena shrine display — the dressed effigy in its glass case, tile replicas lettered below; the location of this display is not verified from the image](images/shrine/03-effigy-case-shrine-display.jpg)
+
+![A nineteenth-century engraving of the received story — "S. Filomena V. M." — the martyrdom as devotion pictured it](images/shrine/06-vintage-engraving-martyrdom.jpg)
+
+![Her processional statue under the festival lights — the devotion as it is still kept](images/shrine/07-processional-statue-lights.jpg)
+
+!["Sepultura Sanctae Philomenae" — a devotional painting of the burial, the LUMENA tile in its corner: the night carrying that Robert Tilford's essay imagines](images/shrine/10-sepultura-painting.jpg)
